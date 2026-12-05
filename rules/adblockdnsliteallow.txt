@@ -3,9 +3,9 @@
 ! Description: 适用于 AdGuard、AdGuardHome 的放行（白名单/误杀修复）规则，每 12 小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、jiekouAD、AWAvenue Ads Rule、anti-AD、HalfLife、DD-AD、晴雅广告拦截规则、SMAdHosts、那个谁520规则、TTDNS、茯苓广告规则、HG、DNS-Kuner拦截列表、SmartTV、DNS-Blocklists PRO mini、茯苓允许列表、DD-AD允许列表、那个谁520广告白名单、DNS-Kuner放行列表、HG放行列表。 Lite 版仅针对国内域名放行。
 ! Homepage: https://github.com/dongone33/adblockfilters-modified
 ! Source: https://raw.githubusercontent.com/dongone33/adblockfilters-modified/main/rules/adblockdnsliteallow.txt
-! Version: 20261204100145
-! Last modified: 2026/12/04 10:01:45
-! Unblocked domains: 2094
+! Version: 20261205165757
+! Last modified: 2026/12/05 16:57:57
+! Unblocked domains: 2118
 ! Regex rules: 0
 !
 @@||res.mall.10010.cn^
@@ -108,6 +108,8 @@
 @@||qy.163.com^
 @@||reg.163.com^
 @@||s.163.com^
+@@||service.mkey.163.com^
+@@||sf.163.com^
 @@||sports.163.com^
 @@||study.163.com^
 @@||tom.163.com^
@@ -192,6 +194,7 @@
 @@||sd.360.cn^
 @@||sdk.live.360.cn^
 @@||sdk.s.360.cn^
+@@||se.360.cn^
 @@||smart.360.cn^
 @@||soft.360.cn^
 @@||speed.live.360.cn^
@@ -202,8 +205,10 @@
 @@||dl.360safe.com^
 @@||down.360safe.com^
 @@||msedown.360safe.com^
+@@||sfdl.360safe.com^
 @@||update.360safe.com^
 @@||wsdl.360safe.com^
+@@||se2.360simg.com^
 @@||www.360simg.com^
 @@||bs1.360sres.com^
 @@||mm1.365dmp.com^
@@ -410,6 +415,8 @@
 @@||p3.bdxiguaimg.com^
 @@||p3-sign.bdxiguaimg.com^
 @@||lf3-cdn-tos.bdxiguastatic.com^
+@@||sf3-cdn-tos.bdxiguastatic.com^
+@@||sf6-cdn-tos.bdxiguastatic.com^
 @@||sdk-api.beizi.biz^
 @@||grpc.biliapi.net^
 @@||api.bilibili.com^
@@ -644,6 +651,7 @@
 @@||chat.doubao.com^
 @@||doc.doubao.com^
 @@||ime-igw.doubao.com^
+@@||search.doubao.com^
 @@||ad.doubleclick.net^
 @@||docs.doudou.fun^
 @@||www.doudou.fun^
@@ -886,6 +894,7 @@
 @@||console-intl.huaweicloud.com^
 @@||marketplace.huaweicloud.com^
 @@||mirrors.huaweicloud.com^
+@@||searchrec.marketplace-intl.huaweicloud.com^
 @@||support.huaweicloud.com^
 @@||www.huaweicloud.com^
 @@||huluxia.com^
@@ -987,6 +996,7 @@
 @@||capi.jingjianx.vip^
 @@||m.jingxi.com^
 @@||st.jingxi.com^
+@@||sdk.jinrishici.com^
 @@||v1.jinrishici.com^
 @@||v2.jinrishici.com^
 @@||haohuo.jinritemai.com^
@@ -1028,6 +1038,7 @@
 @@||live.kuaishou.com^
 @@||m.kuaishou.com^
 @@||nebula.kuaishou.com^
+@@||sentry.kuaishou.com^
 @@||tube.e.kuaishou.com^
 @@||www.kuaishou.com^
 @@||kspay-activity.kuaishoupay.com^
@@ -1072,6 +1083,7 @@
 @@||link.mcmod.cn^
 @@||modfile.mcmod.cn^
 @@||play.mcmod.cn^
+@@||search.mcmod.cn^
 @@||static.mcmod.cn^
 @@||www.mcmod.cn^
 @@||imgx.mediav.com^
@@ -1242,7 +1254,6 @@
 @@||a1.mzstatic.com^
 @@||a2.mzstatic.com^
 @@||a3.mzstatic.com^
-@@||a5.mzstatic.com^
 @@||is1-ssl.mzstatic.com^
 @@||www.n.cn^
 @@||pool.v6.bt.n0808.com^
@@ -1266,6 +1277,7 @@
 @@||forums.oneplus.com^
 @@||id.oneplus.com^
 @@||oxygenos.oneplus.com^
+@@||service.oneplus.com^
 @@||support.oneplus.com^
 @@||h5-box.onethingpcs.com^
 @@||v1-mllqsv.onewsvod.com^
@@ -1307,6 +1319,7 @@
 @@||video2.pddpic.com^
 @@||video3.pddpic.com^
 @@||pepsico.com.cn^
+@@||sf6-fe-tos.pglstatp-toutiao.com^
 @@||pinduoduo.com^
 @@||p0.pipi.cn^
 @@||pixpin.cn^
@@ -1315,6 +1328,8 @@
 @@||android-apps.pp.cn^
 @@||s2.pstatp.com^
 @@||s3.pstatp.com^
+@@||sf3-pitaya-tos.pstatp.com^
+@@||sf3-ttcdn-tos.pstatp.com^
 @@||api.pxb7.com^
 @@||m1.pxb7.com^
 @@||www.pxb7.com^
@@ -1617,6 +1632,7 @@
 @@||img02.sogoucdn.com^
 @@||img03.sogoucdn.com^
 @@||img04.sogoucdn.com^
+@@||search.sogoucdn.com^
 @@||pv.sohu.com^
 @@||track.sohu.com^
 @@||tv.sohu.com^
@@ -1685,6 +1701,7 @@
 @@||retcode.taobao.com^
 @@||risk.taobao.com^
 @@||s.click.taobao.com^
+@@||security.taobao.com^
 @@||sns.m.taobao.com^
 @@||trade-acs.m.taobao.com^
 @@||tunion-api.m.taobao.com^
@@ -1799,6 +1816,7 @@
 @@||aaid.umeng.com^
 @@||errlog.umeng.com^
 @@||cache.umengcn.org^
+@@||search.umengcn.org^
 @@||umiwi.com^
 @@||c.umsns.com^
 @@||cn.unionpay.com^
@@ -1828,6 +1846,8 @@
 @@||ota.vivo.com^
 @@||passport.vivo.com^
 @@||push.vivo.com^
+@@||security.vivo.com^
+@@||service.vivo.com^
 @@||store.vivo.com^
 @@||support.vivo.com^
 @@||update.vivo.com^
@@ -1933,6 +1953,8 @@
 @@||zhuti.xiaomi.com^
 @@||api.device.xiaomi.net^
 @@||resolver.msg.xiaomi.net^
+@@||sec-cdn.static.xiaomi.net^
+@@||sec.resource.xiaomi.net^
 @@||xiaomiev.com^
 @@||www.xiaomiyoupin.com^
 @@||api.ximalaya.com^
@@ -1943,6 +1965,7 @@
 @@||mobile.ximalaya.com^
 @@||passport.ximalaya.com^
 @@||play.ximalaya.com^
+@@||search.ximalaya.com^
 @@||www.ximalaya.com^
 @@||aod.cos.tx.xmcdn.com^
 @@||audio.xmcdn.com^
@@ -2017,6 +2040,7 @@
 @@||player.youku.com^
 @@||push.youku.com^
 @@||s.youku.com^
+@@||search.youku.com^
 @@||v.youku.com^
 @@||vip.youku.com^
 @@||www.youku.com^

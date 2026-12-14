@@ -258,7 +258,7 @@ usca.my903.com#%#//scriptlet('prevent-constructor', 'Promise', '/ats.js')
 @@||anymind360.com/js/*/ats.js$domain=usca.my903.com
 !#endif
 ! https://github.com/AdguardTeam/AdguardFilters/issues/245318
-xchina.co##div[data-block-overlay]
+xchina.co,xchina01.com##div[data-block-overlay]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/234769
 soft8ware.com#%#//scriptlet('prevent-setTimeout', 'triggerAdBlockModal')
 !#if (adguard_app_ios || adguard_ext_android_cb)
@@ -1329,6 +1329,11 @@ $script,xmlhttprequest,third-party,domain=00ksw.com|01zww.com|0biquge.com|114zw.
 !
 ! NOTE: Specific rules
 !
+china.co,xchina01.com##div[id^="core-zone-"]
+xchina01.com##body > div[class$="-root"]
+xchina01.com##body > div[class^="z-"]
+xchina.co,xchina01.com##div.ph:has(> a[rel="nofollow noopener sponsored"])
+xchina01.com#%#//scriptlet('set-constant', '__ad_free', 'true')
 x6d.com##.index-wz-ad
 x6d.com##.index-top-ad
 x6d.com##.dad.addd
@@ -5459,11 +5464,25 @@ newduba.cn###jq_youxi
 ||cnzz.trafficmanager.net^
 ||hash.trafficmanager.net^
 ||trafficmanager.net/o.js
+||dzpk40da28.com^
+||40c0tbqi5f.com^
+||06t61ogyqt.com^
+||nduvmxrh.com^
+||6aerim5udv.com^
+||d7hjyj6s02.com^
+||6mfdtibxf1.com^
 ||xxrcueex1.com^
 ||e5er9tfyh.com^
 ||represent27.com^
 ||ft114i56v.com^
 ||rnzmwexic.com^
+||cfq892pkj.com^
+||p7kgoxrho.com^
+||ehkyqsuth.com^
+||3yj762zel0.com^
+||ii632z81q4.com^
+||reception88.com^
+||rrunion.com^$third-party
 ||ycrzo5n1vj.com^
 ||restroom23.com^
 ||2q09zlupl7.com^
@@ -14361,6 +14380,7 @@ meijutt.*/js/pcjs/
 ||dell.com^$domain=kmh001.com
 ||kmh001.com/images/ad/
 159i.net##.a3
+91porna.com##.ssp-layout
 mousetester.cn##.sb
 mousetester.cn##.promos
 wenshushu.cn##.not-tree > .mer-item

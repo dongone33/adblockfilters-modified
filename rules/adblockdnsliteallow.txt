@@ -3,9 +3,9 @@
 ! Description: 适用于 AdGuard、AdGuardHome 的放行（白名单/误杀修复）规则，每 12 小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、jiekouAD、AWAvenue Ads Rule、anti-AD、HalfLife、DD-AD、晴雅广告拦截规则、SMAdHosts、那个谁520规则、TTDNS、茯苓广告规则、HG、DNS-Kuner拦截列表、SmartTV、DNS-Blocklists PRO mini、茯苓允许列表、DD-AD允许列表、那个谁520广告白名单、DNS-Kuner放行列表、HG放行列表。 Lite 版仅针对国内域名放行。
 ! Homepage: https://github.com/dongone33/adblockfilters-modified
 ! Source: https://raw.githubusercontent.com/dongone33/adblockfilters-modified/main/rules/adblockdnsliteallow.txt
-! Version: 20261214232359
-! Last modified: 2026/12/14 23:23:59
-! Unblocked domains: 2118
+! Version: 20261216043421
+! Last modified: 2026/12/16 04:34:21
+! Unblocked domains: 2009
 ! Regex rules: 0
 !
 @@||res.mall.10010.cn^
@@ -25,14 +25,12 @@
 @@||dx.10086.cn^
 @@||jiguang.coc.10086.cn^
 @@||res.app.coc.10086.cn^
-@@||adm.10jqka.com.cn^
 @@||v.110route.cn^
 @@||oss-asq-static.11222.cn^
 @@||static.122.gov.cn^
 @@||bdad.123pan.cn^
 @@||www.123pan.com^
 @@||www.126.com^
-@@||acstatic-dun.126.net^
 @@||cms-bucket.ws.126.net^
 @@||cstaticdun.126.net^
 @@||cstaticdun-v6.126.net^
@@ -58,8 +56,6 @@
 @@||yanxuan-item.nosdn.127.net^
 @@||yanxuan.nosdn.127.net^
 @@||ydlunacommon-cdn.nosdn.127.net^
-@@||ad.mcloud.139.com^
-@@||3g.163.com^
 @@||api.iplay.163.com^
 @@||api.look.163.com^
 @@||b.163.com^
@@ -128,7 +124,6 @@
 @@||yys.163.com^
 @@||interface.music.163.com.163jiasu.com^
 @@||interface3.music.163.com.163jiasu.com^
-@@||ac.dun.163yun.com^
 @@||dcms.1688.com^
 @@||dj.1688.com^
 @@||widget.1688.com^
@@ -148,9 +143,7 @@
 @@||static.e.189.cn^
 @@||user.e.189.cn^
 @@||xbk.189.cn^
-@@||adverts.1foo.com^
 @@||static.1lan.tv^
-@@||1sapp.com^
 @@||m3m.1vkx.cn^
 @@||mmjs.1vkx.cn^
 @@||api-e189.21cn.com^
@@ -168,7 +161,6 @@
 @@||jstatic.3.cn^
 @@||jstatic2.3.cn^
 @@||jvod.300hu.com^
-@@||321mh.com^
 @@||app.home.360.cn^
 @@||app.huabao.360.cn^
 @@||browser.360.cn^
@@ -199,8 +191,6 @@
 @@||soft.360.cn^
 @@||speed.live.360.cn^
 @@||weishi.360.cn^
-@@||360buyimg.com^
-@@||360kuai.com^
 @@||dl.360safe.com^
 @@||down.360safe.com^
 @@||msedown.360safe.com^
@@ -212,9 +202,7 @@
 @@||bs1.360sres.com^
 @@||mm1.365dmp.com^
 @@||mm3.365dmp.com^
-@@||3975.com^
 @@||js.3conline.com^
-@@||40017.cn^
 @@||www.4399.cn^
 @@||ptlogin.4399.com^
 @@||stat.api.4399.com^
@@ -235,45 +223,31 @@
 @@||ap.6wz.co^
 @@||www.7k7k.com^
 @@||www.7k7kjs.cn^
-@@||7x24s.com^
-@@||admin-oss-xlvip.a.88cdn.com^
 @@||img-vip-ssl.a.88cdn.com^
 @@||xfile2.a.88cdn.com^
 @@||ip.900cha.com^
 @@||pull2.91cloud.net^
 @@||push1.91cloud.net^
-@@||91haoka.cn^
 @@||mai.91kami.com^
-@@||ads.95516.com^
 @@||captcha.95516.com^
 @@||device.95516.com^
 @@||open.95516.com^
-@@||96956.com.cn^
 @@||m.video.9ddm.com^
-@@||9fbank.com^
-@@||a.9game.cn^
 @@||image.9game.cn^
 @@||media.9game.cn^
 @@||ugame.9game.cn^
 @@||www.9game.cn^
-@@||ad-gone.com^
 @@||p1-lm.adbkwai.com^
 @@||p2-lm.adbkwai.com^
-@@||adidasapp.api.adidas.com.cn^
 @@||api-h5.ads66.com^
 @@||h5.ads66.com^
 @@||p1-lm.adukwai.com^
 @@||p2-lm.adukwai.com^
 @@||p4-ad.adukwai.com^
-@@||afdian.com^
-@@||account.agiso.com^
 @@||www.agiso.com^
 @@||api.agora.io^
-@@||aihuishou.com^
-@@||aizhan.com^
 @@||pic6.ajkimg.com^
 @@||login-sh.aki-game.com^
-@@||3g.ali213.net^
 @@||static.ali213.net^
 @@||www.ali213.net^
 @@||cdn.ynuf.aliapp.org^
@@ -301,14 +275,10 @@
 @@||cdn.aligames.com^
 @@||member.aligames.com^
 @@||ynuf.alipay.com^
-@@||ads.console.aliyun.com^
 @@||cf.aliyun.com^
 @@||click.aliyun.com^
 @@||mpush-api.aliyun.com^
 @@||query.aliyun.com^
-@@||adash-emas.cn-hangzhou.aliyuncs.com^
-@@||admg.oss-cn-shanghai.aliyuncs.com^
-@@||alime-customer-upload-cn-hangzhou.oss-cn-hangzhou.aliyuncs.com^
 @@||ap-southeast-1-ga.device.saf.aliyuncs.com^
 @@||ap-southeast-1.device.saf.aliyuncs.com^
 @@||arms-retcode.aliyuncs.com^
@@ -341,7 +311,6 @@
 @@||upload.captcha-open-ga-web-b.aliyuncs.com^
 @@||upload.captcha-open-southeast.aliyuncs.com^
 @@||upload.captcha-open-southeast-b.aliyuncs.com^
-@@||alb-jjexm35p5nv4ven8gt.cn-shenzhen.alb.aliyuncsslb.com^
 @@||weather-api-cn.allawntech.com^
 @@||aps.amap.com^
 @@||dualstack-a.apilocate.amap.com^
@@ -478,8 +447,6 @@
 @@||www.bootcss.com^
 @@||p3-passport.byteacctimg.com^
 @@||lf3-cdn-tos.bytecdntp.com^
-@@||abtestvm.bytedance.com^
-@@||ad-experience.bytedance.com^
 @@||ipolyfill-origin.bytedance.com^
 @@||jobs.bytedance.com^
 @@||pitaya.bytedance.com^
@@ -547,7 +514,6 @@
 @@||cnlogin.cainiao.com^
 @@||my.cainiao.com^
 @@||camscanner.com^
-@@||adv.ccb.com^
 @@||cdn-go.cn^
 @@||novelfm.changdunovel.com^
 @@||analysis.chatglm.cn^
@@ -633,15 +599,12 @@
 @@||status.deepseek.com^
 @@||www.deepseek.com^
 @@||dfcfw.com^
-@@||account.dianping.com^
-@@||accountapi.dianping.com^
 @@||catdot.dianping.com^
 @@||dpmtpush.dianping.com^
 @@||h5.dianping.com^
 @@||m.dianping.com^
 @@||www.dianping.com^
 @@||tracker.didistatic.com^
-@@||adashx.ut.dingtalk.com^
 @@||h-adashx.ut.dingtalk.com^
 @@||report.dingtalk.com^
 @@||click.dji.com^
@@ -652,7 +615,6 @@
 @@||doc.doubao.com^
 @@||ime-igw.doubao.com^
 @@||search.doubao.com^
-@@||ad.doubleclick.net^
 @@||docs.doudou.fun^
 @@||www.doudou.fun^
 @@||content-open.douyin.com^
@@ -692,12 +654,10 @@
 @@||www.dpfile.com^
 @@||dpurl.cn^
 @@||duapps.com^
-@@||ai-cdn.duba.net^
 @@||cd001.www.duba.net^
 @@||wpvip.duba.net^
 @@||young.duba.net^
 @@||dubaji.com^
-@@||48609.activity-42.m.duiba.com.cn^
 @@||home.m.duiba.com.cn^
 @@||yun.duiba.com.cn^
 @@||mobile.controller.duokanbox.com^
@@ -787,7 +747,6 @@
 @@||gitlab.cn^
 @@||gitv.tv^
 @@||ib11.go2yd.com^
-@@||acs.m.goofish.com^
 @@||g-acs.m.goofish.com^
 @@||h5.m.goofish.com^
 @@||h5api.m.goofish.com^
@@ -834,8 +793,6 @@
 @@||portal.hc-cdn.com^
 @@||res.hc-cdn.com^
 @@||res-video.hc-cdn.com^
-@@||activity.hdslb.com^
-@@||aisubtitle.hdslb.com^
 @@||dl.hdslb.com^
 @@||i0.hdslb.com^
 @@||i1.hdslb.com^
@@ -873,8 +830,6 @@
 @@||ns.wg.hismarttv.com^
 @@||unified-ter.hismarttv.com^
 @@||hoopchina.com^
-@@||act.hoyoverse.com^
-@@||act-webstatic.hoyoverse.com^
 @@||api-n0vadp-static.hoyoverse.com^
 @@||fastcdn.hoyoverse.com^
 @@||genshin.hoyoverse.com^
@@ -889,7 +844,6 @@
 @@||appgallery.huawei.com^
 @@||cloud.huawei.com^
 @@||developer.huawei.com^
-@@||activity.huaweicloud.com^
 @@||auth.huaweicloud.com^
 @@||console.huaweicloud.com^
 @@||console-intl.huaweicloud.com^
@@ -980,7 +934,6 @@
 @@||api.jdl.cn^
 @@||api.jdl.com^
 @@||api-pda.jdl.com^
-@@||aks.jdpay.com^
 @@||download-cdn.jetbrains.com.cn^
 @@||download-cdn.clf.jetbrains.com.cn^
 @@||resources.jetbrains.com.cn^
@@ -1004,7 +957,6 @@
 @@||tsis.jpush.cn^
 @@||stat.jseea.cn^
 @@||juejin.cn^
-@@||adapter.juhaolian.cn^
 @@||jxdown.com^
 @@||cm.kalay.net.cn^
 @@||kdocs.cn^
@@ -1012,10 +964,8 @@
 @@||m.ke.com^
 @@||www.ke.com^
 @@||fc.kejiweixun.com^
-@@||advert.kf5.com^
 @@||klpbbs.com^
 @@||knet.cn^
-@@||acs-m.koubei.com^
 @@||cstore.koubei.com^
 @@||apissl.ksapisrv.com^
 @@||log-sdk.ksapisrv.com^
@@ -1029,9 +979,6 @@
 @@||api.kingdata.ksyun.com^
 @@||hdns.ksyun.com^
 @@||apischedule.ksyungslb.com^
-@@||1tian.kuaishou.com^
-@@||activity.e.kuaishou.com^
-@@||ad.e.kuaishou.com^
 @@||api2.e.kuaishou.com^
 @@||captcha-gray.zt.kuaishou.com^
 @@||captcha.zt.kuaishou.com^
@@ -1063,7 +1010,6 @@
 @@||m.lianjia.com^
 @@||www.lianjia.com^
 @@||limestart.cn^
-@@||ads.lingxing.com^
 @@||dl.listary.net^
 @@||www.listary.net^
 @@||littleskin.cn^
@@ -1116,13 +1062,11 @@
 @@||s3.meituan.net^
 @@||s3plus.meituan.net^
 @@||s3plus-img.meituan.net^
-@@||aider.meizu.com^
 @@||api-game.meizu.com^
 @@||api-push.meizu.com^
 @@||care.meizu.com^
 @@||detail.meizu.com^
 @@||game.res.meizu.com^
-@@||m.meizu.com^
 @@||store.meizu.com^
 @@||uxip.meizu.com^
 @@||www.meizu.com^
@@ -1148,10 +1092,7 @@
 @@||vscode.download.prss.microsoft.com^
 @@||apiwz.midukanshu.com^
 @@||s01.mifile.cn^
-@@||aikanlive.miguvideo.com^
-@@||aikanvod.miguvideo.com^
 @@||v.miguvideo.com^
-@@||ad-log-upload.mihoyo.com^
 @@||log-upload.mihoyo.com^
 @@||n0va.mihoyo.com^
 @@||n0va-static.mihoyo.com^
@@ -1163,8 +1104,6 @@
 @@||webapps.mimikko.cn^
 @@||www.mimikko.cn^
 @@||www.mini1.cn^
-@@||activity.browser.intl.miui.com^
-@@||adv.sec.miui.com^
 @@||api.huangye.miui.com^
 @@||api.sec.intl.miui.com^
 @@||bigota.d.miui.com^
@@ -1200,7 +1139,6 @@
 @@||dd.myapp.com^
 @@||pp.myapp.com^
 @@||sqdd.myapp.com^
-@@||3d-platform-pro.obs.cn-south-1.myhuaweicloud.com^
 @@||cdn.myhuaweicloud.com^
 @@||obs.af-north-1.myhuaweicloud.com^
 @@||obs.af-south-1.myhuaweicloud.com^
@@ -1226,7 +1164,6 @@
 @@||obs.sa-brazil-1.myhuaweicloud.com^
 @@||obs.sa-peru-1.myhuaweicloud.com^
 @@||obs.tr-west-1.myhuaweicloud.com^
-@@||16dd-advertise-1252317822.image.myqcloud.com^
 @@||bossaudioandcomic-1252317822.image.myqcloud.com^
 @@||consumerapp-1251779293.image.myqcloud.com^
 @@||cos.ap-bangkok.myqcloud.com^
@@ -1253,11 +1190,6 @@
 @@||moggy-image-1251316161.file.myqcloud.com^
 @@||myquark.cn^
 @@||zkres.myzaker.com^
-@@||a1.mzstatic.com^
-@@||a2.mzstatic.com^
-@@||a3.mzstatic.com^
-@@||a4.mzstatic.com^
-@@||a5.mzstatic.com^
 @@||is1-ssl.mzstatic.com^
 @@||www.n.cn^
 @@||pool.v6.bt.n0808.com^
@@ -1275,7 +1207,6 @@
 @@||www.nuomiphp.com^
 @@||lf-ad-convert-feedback.oceanengine.com^
 @@||onelap.cn^
-@@||account.oneplus.com^
 @@||cloud.oneplus.com^
 @@||community.oneplus.com^
 @@||forums.oneplus.com^
@@ -1286,7 +1217,6 @@
 @@||h5-box.onethingpcs.com^
 @@||v1-mllqsv.onewsvod.com^
 @@||v9-mllqsv.onewsvod.com^
-@@||ac.opapp.cn^
 @@||res.openinstall.com^
 @@||cardservice.openspeech.cn^
 @@||imeclient.openspeech.cn^
@@ -1304,12 +1234,10 @@
 @@||store.oppomobile.com^
 @@||u.oppomobile.com^
 @@||msec.opposhop.cn^
-@@||activity.hsk.oray.com^
 @@||hsk-api.oray.com^
 @@||hsk-api-v2.oray.com^
 @@||push.oray.com^
 @@||slapp-tk.oray.com^
-@@||ad.ourgame.com^
 @@||log-api.pangolin-sdk-toutiao-b.com^
 @@||log-api.pangolin-sdk-toutiao.com^
 @@||www1.pcauto.com.cn^
@@ -1354,7 +1282,6 @@
 @@||s.ssl.qhimg.com^
 @@||s1.ssl.qhimg.com^
 @@||res.qhmsg.com^
-@@||acts.qidian.com^
 @@||book.qidian.com^
 @@||facepic.qidian.com^
 @@||game.qidian.com^
@@ -1383,8 +1310,6 @@
 @@||qiyukf.com^
 @@||res.qiyukf.net^
 @@||ysf.qiyukf.net^
-@@||allcdn.china.qiniu.qnydns.com^
-@@||a1.qpic.cn^
 @@||community.image.video.qpic.cn^
 @@||emoji.qpic.cn^
 @@||m.qpic.cn^
@@ -1401,10 +1326,6 @@
 @@||world.qpic.cn^
 @@||wxpay.qpic.cn^
 @@||wxpaylogo.qpic.cn^
-@@||3gimg.qq.com^
-@@||a.video.qq.com^
-@@||aegis.qq.com^
-@@||aeventlog.beacon.qq.com^
 @@||android.bugly.qq.com^
 @@||android.rqd.qq.com^
 @@||apd-ugcvlive.apdcdn.tc.qq.com^
@@ -1532,7 +1453,6 @@
 @@||store.steamchina.queniuam.com^
 @@||store.cdn.queniuqe.com^
 @@||api.ts.feedback.qy.net^
-@@||account.qzhua.net^
 @@||r11.realme.net^
 @@||www.recaptcha.net^
 @@||ws.ribaoapi.com^
@@ -1555,7 +1475,6 @@
 @@||g.shumafen.cn^
 @@||audio-cdn.shuqireader.com^
 @@||stars.shuqireader.com^
-@@||ad.siemens.com.cn^
 @@||dc.sigmob.cn^
 @@||cre.dp.sina.cn^
 @@||feeds.sina.cn^
@@ -1592,7 +1511,6 @@
 @@||js.t.sinajs.cn^
 @@||zm.sm-tc.cn^
 @@||sm.cn^
-@@||ads.smartmidea.net^
 @@||smartplg.com^
 @@||app-api.smzdm.com^
 @@||aweme.snssdk.com^
@@ -1641,7 +1559,6 @@
 @@||track.sohu.com^
 @@||tv.sohu.com^
 @@||yule.sohu.com^
-@@||39d0825d09f05.cdn.sohucs.com^
 @@||e3f49eaa46b57.cdn.sohucs.com^
 @@||pic.baike.soso.com^
 @@||api.soulapp.cn^
@@ -1660,7 +1577,6 @@
 @@||store.steamchina.com^
 @@||quan.suning.com^
 @@||www.sygjx.com^
-@@||mjson.szaction.cc^
 @@||tagtic.cn^
 @@||bbs.tampermonkey.net.cn^
 @@||i.tancdn.com^
@@ -1668,13 +1584,6 @@
 @@||i.tantanapp.com^
 @@||na61-na62.wagbridge.advertisement.tanx.com^
 @@||na61-na62.wagbridge.alibaba.tanx.com^
-@@||accscdn.m.taobao.com^
-@@||accscdn4public.m.taobao.com^
-@@||acs.m.taobao.com^
-@@||acs4baichuan.m.taobao.com^
-@@||acs4public.m.taobao.com^
-@@||adashx.m.taobao.com^
-@@||advertisement.taobao.com^
 @@||amdcopen.m.taobao.com^
 @@||audid-api.taobao.com^
 @@||audid-api-sg.taobao.com^
@@ -1785,9 +1694,7 @@
 @@||docs.trae.cn^
 @@||forum.trae.cn^
 @@||www.tudou.com^
-@@||activity.tuiapple.com^
 @@||tx163.com^
-@@||alissl.ucdl.pp.uc.cn^
 @@||api.open.uc.cn^
 @@||applog.uc.cn^
 @@||broccoli.uc.cn^
@@ -1818,7 +1725,6 @@
 @@||lf9-apk.ugapk.cn^
 @@||ugapk.com^
 @@||ugurl.cn^
-@@||aaid.umeng.com^
 @@||errlog.umeng.com^
 @@||cache.umengcn.org^
 @@||search.umengcn.org^
@@ -1839,7 +1745,6 @@
 @@||www.vilinko.com^
 @@||api.union.vip.com^
 @@||ms.vipstatic.com^
-@@||account.vivo.com^
 @@||antivirus.vivo.com^
 @@||api.vivo.com^
 @@||appstore.vivo.com^
@@ -1858,7 +1763,6 @@
 @@||update.vivo.com^
 @@||upgrade.vivo.com^
 @@||verify.vivo.com^
-@@||ad.vivo.com.cn^
 @@||appstoreort-stsdk.vivo.com.cn^
 @@||findphone.vivo.com.cn^
 @@||h5.vivo.com.cn^
@@ -1895,7 +1799,6 @@
 @@||weidian.com^
 @@||badjs.weixinbridge.com^
 @@||portal.ik.weiyunjian.com^
-@@||aisite.wejianzhan.com^
 @@||inf-prdapi.wesure.cn^
 @@||resource.wesure100.com^
 @@||ctldl.windowsupdate.com^
@@ -1904,7 +1807,6 @@
 @@||woniu.com^
 @@||static.woozooo.com^
 @@||auth.wosms.cn^
-@@||account.wps.cn^
 @@||wwo.wps.cn^
 @@||qn.cache.wpscdn.cn^
 @@||volcengine-cache-weboffice.wpscdn.cn^
@@ -1918,7 +1820,6 @@
 @@||dxx.wwwtop.top^
 @@||wxaurl.cn^
 @@||pull-m1.wxlivecdn.com^
-@@||account.xfinfr.com^
 @@||ime-res-download.xfinfr.com^
 @@||fe-static.xhscdn.com^
 @@||fe-video-qc.xhscdn.com^
@@ -1933,7 +1834,6 @@
 @@||picasso-static.xiaohongshu.com^
 @@||www.xiaohongshu.com^
 @@||dorado.xiaojukeji.com^
-@@||account.xiaomi.com^
 @@||api.miui.security.xiaomi.com^
 @@||api.video.xiaomi.com^
 @@||app.xiaomi.com^
@@ -1981,7 +1881,6 @@
 @@||vod.xmcdn.com^
 @@||rs.xmeye.net^
 @@||xn--vhq3x51dn9bivas49nfps.com^
-@@||account.xunfei.cn^
 @@||res.xunfei.cn^
 @@||srf.xunfei.cn^
 @@||analysis-acc-ssl.xunlei.com^
@@ -2005,7 +1904,6 @@
 @@||video.xunlei.com^
 @@||vip.xunlei.com^
 @@||www.xunlei.com^
-@@||access.d.xxpkg.com^
 @@||mobile.yangkeduo.com^
 @@||venus.yhd.com^
 @@||vip-pro.m.yhd.com^
@@ -2027,9 +1925,6 @@
 @@||c.youdao.com^
 @@||foundation.youdao.com^
 @@||passport.youdao.com^
-@@||account.youku.com^
-@@||acs.youku.com^
-@@||activity.youku.com^
 @@||api.youku.com^
 @@||data.youku.com^
 @@||dl.youku.com^
@@ -2060,8 +1955,6 @@
 @@||changjiang.yuketang.cn^
 @@||www.yuketang.cn^
 @@||id-card.yun.cn^
-@@||ali2-course.video.yximgs.com^
-@@||ali2.a.yximgs.com^
 @@||static.yximgs.com^
 @@||tx2.a.yximgs.com^
 @@||zazhipu.com^
@@ -2095,7 +1988,6 @@
 @@||s1.zhuanstatic.com^
 @@||zhuanzhuan.com^
 @@||readstatic.zhulang.com^
-@@||abtest3-misc-lf.zijieapi.com^
 @@||auth.zijieapi.com^
 @@||gecko.zijieapi.com^
 @@||mcs.zijieapi.com^
@@ -2117,7 +2009,6 @@
 @@||gl.zle.com^
 @@||detail.zol.com.cn^
 @@||wap.zol.com.cn^
-@@||ad-putting.gw.zt-express.com^
 @@||bd1.zuimeitianqi.com^
 @@||bd2.zuimeitianqi.com^
 @@||honor.zuimeitianqi.com^

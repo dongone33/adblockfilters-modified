@@ -3,9 +3,9 @@
 # Description: 适用于 RouterOS 的去广告合并规则，每 12 小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、jiekouAD、AWAvenue Ads Rule、anti-AD、HalfLife、DD-AD、晴雅广告拦截规则、SMAdHosts、那个谁520规则、TTDNS、茯苓广告规则、HG、DNS-Kuner拦截列表、SmartTV、DNS-Blocklists PRO mini、茯苓允许列表、DD-AD允许列表、那个谁520广告白名单、DNS-Kuner放行列表、HG放行列表。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/dongone33/adblockfilters-modified
 # Source: https://raw.githubusercontent.com/dongone33/adblockfilters-modified/main/rules/adblockrouteroslite.txt
-# Version: 20261227145942
-# Last modified: 2026/12/27 14:59:42
-# Blocked domains: 11983
+# Version: 20261228155256
+# Last modified: 2026/12/28 15:52:56
+# Blocked domains: 11998
 #
 ip dns static add address=240.0.0.1 name=e.0.0.0.0.com.cn
 ip dns static add address=:: name=e.0.0.0.0.com.cn
@@ -235,8 +235,6 @@ ip dns static add address=240.0.0.1 name=bdlm.120askimages.com
 ip dns static add address=:: name=bdlm.120askimages.com
 ip dns static add address=240.0.0.1 name=bdwmhz.120askimages.com
 ip dns static add address=:: name=bdwmhz.120askimages.com
-ip dns static add address=240.0.0.1 name=1227.com
-ip dns static add address=:: name=1227.com
 ip dns static add address=240.0.0.1 name=12291.com
 ip dns static add address=:: name=12291.com
 ip dns static add address=240.0.0.1 name=ad.12306.cn
@@ -249,6 +247,8 @@ ip dns static add address=240.0.0.1 name=tougao.12371.cn
 ip dns static add address=:: name=tougao.12371.cn
 ip dns static add address=240.0.0.1 name=1823296844.share.123865.com
 ip dns static add address=:: name=1823296844.share.123865.com
+ip dns static add address=240.0.0.1 name=123cha.com
+ip dns static add address=:: name=123cha.com
 ip dns static add address=240.0.0.1 name=123lm.com
 ip dns static add address=:: name=123lm.com
 ip dns static add address=240.0.0.1 name=bdad.123pan.cn
@@ -267,6 +267,8 @@ ip dns static add address=240.0.0.1 name=125jia.cn
 ip dns static add address=:: name=125jia.cn
 ip dns static add address=240.0.0.1 name=bqm.125ks.cn
 ip dns static add address=:: name=bqm.125ks.cn
+ip dns static add address=240.0.0.1 name=126.cn
+ip dns static add address=:: name=126.cn
 ip dns static add address=240.0.0.1 name=analytics.126.com
 ip dns static add address=:: name=analytics.126.com
 ip dns static add address=240.0.0.1 name=ir.mail.126.com
@@ -331,6 +333,8 @@ ip dns static add address=240.0.0.1 name=129esrd5q5.com
 ip dns static add address=:: name=129esrd5q5.com
 ip dns static add address=240.0.0.1 name=12i.cn
 ip dns static add address=:: name=12i.cn
+ip dns static add address=240.0.0.1 name=1312204633.xyz
+ip dns static add address=:: name=1312204633.xyz
 ip dns static add address=240.0.0.1 name=1357902.cn
 ip dns static add address=:: name=1357902.cn
 ip dns static add address=240.0.0.1 name=cloudtips.1360.com
@@ -383,6 +387,8 @@ ip dns static add address=240.0.0.1 name=clientlogdep.music.163.com
 ip dns static add address=:: name=clientlogdep.music.163.com
 ip dns static add address=240.0.0.1 name=clientlogsf.music.163.com
 ip dns static add address=:: name=clientlogsf.music.163.com
+ip dns static add address=240.0.0.1 name=clientlogusf.music.163.com
+ip dns static add address=:: name=clientlogusf.music.163.com
 ip dns static add address=240.0.0.1 name=count.mail.163.com
 ip dns static add address=:: name=count.mail.163.com
 ip dns static add address=240.0.0.1 name=countly.mail.163.com
@@ -567,6 +573,8 @@ ip dns static add address=240.0.0.1 name=landing.1lk.cn
 ip dns static add address=:: name=landing.1lk.cn
 ip dns static add address=240.0.0.1 name=1mpi.com
 ip dns static add address=:: name=1mpi.com
+ip dns static add address=240.0.0.1 name=20261201.1mzh6xl3x0he.com
+ip dns static add address=:: name=20261201.1mzh6xl3x0he.com
 ip dns static add address=240.0.0.1 name=1nevsf92q.com
 ip dns static add address=:: name=1nevsf92q.com
 ip dns static add address=240.0.0.1 name=ssp.1nmob.com
@@ -627,8 +635,6 @@ ip dns static add address=240.0.0.1 name=222gallery.com
 ip dns static add address=:: name=222gallery.com
 ip dns static add address=240.0.0.1 name=2265.com
 ip dns static add address=:: name=2265.com
-ip dns static add address=240.0.0.1 name=2266.cc
-ip dns static add address=:: name=2266.cc
 ip dns static add address=240.0.0.1 name=fb1.22h22h.xyz
 ip dns static add address=:: name=fb1.22h22h.xyz
 ip dns static add address=240.0.0.1 name=matomo.22kf.com
@@ -811,10 +817,6 @@ ip dns static add address=240.0.0.1 name=cc.push.dc.360.cn
 ip dns static add address=:: name=cc.push.dc.360.cn
 ip dns static add address=240.0.0.1 name=cdn.daikuan.360.cn
 ip dns static add address=:: name=cdn.daikuan.360.cn
-ip dns static add address=240.0.0.1 name=cdn.weather.hao.360.cn
-ip dns static add address=:: name=cdn.weather.hao.360.cn
-ip dns static add address=240.0.0.1 name=click.stat.hao.360.cn
-ip dns static add address=:: name=click.stat.hao.360.cn
 ip dns static add address=240.0.0.1 name=commercial.shouji.360.cn
 ip dns static add address=:: name=commercial.shouji.360.cn
 ip dns static add address=240.0.0.1 name=conf.wsm.360.cn
@@ -861,6 +863,8 @@ ip dns static add address=240.0.0.1 name=gw.shouji.360.cn
 ip dns static add address=:: name=gw.shouji.360.cn
 ip dns static add address=240.0.0.1 name=h.safe.360.cn
 ip dns static add address=:: name=h.safe.360.cn
+ip dns static add address=240.0.0.1 name=hao.360.cn
+ip dns static add address=:: name=hao.360.cn
 ip dns static add address=240.0.0.1 name=huabao.360.cn
 ip dns static add address=:: name=huabao.360.cn
 ip dns static add address=240.0.0.1 name=huid.ad.360.cn
@@ -939,6 +943,8 @@ ip dns static add address=240.0.0.1 name=tr.p.360.cn
 ip dns static add address=:: name=tr.p.360.cn
 ip dns static add address=240.0.0.1 name=tt.browser.360.cn
 ip dns static add address=:: name=tt.browser.360.cn
+ip dns static add address=240.0.0.1 name=u.360.cn
+ip dns static add address=:: name=u.360.cn
 ip dns static add address=240.0.0.1 name=u.mse.360.cn
 ip dns static add address=:: name=u.mse.360.cn
 ip dns static add address=240.0.0.1 name=ubas.daikuan.360.cn
@@ -1673,8 +1679,6 @@ ip dns static add address=240.0.0.1 name=75ww.com
 ip dns static add address=:: name=75ww.com
 ip dns static add address=240.0.0.1 name=7631.com
 ip dns static add address=:: name=7631.com
-ip dns static add address=240.0.0.1 name=api.76aca206c0e2134956dc03c144fe7ad2.com
-ip dns static add address=:: name=api.76aca206c0e2134956dc03c144fe7ad2.com
 ip dns static add address=240.0.0.1 name=res1.76aca206c0e2134956dc03c144fe7ad2.com
 ip dns static add address=:: name=res1.76aca206c0e2134956dc03c144fe7ad2.com
 ip dns static add address=240.0.0.1 name=77-club.com
@@ -1729,8 +1733,6 @@ ip dns static add address=240.0.0.1 name=game.7youxi.com
 ip dns static add address=:: name=game.7youxi.com
 ip dns static add address=240.0.0.1 name=7zr.cn
 ip dns static add address=:: name=7zr.cn
-ip dns static add address=240.0.0.1 name=a.80982.org
-ip dns static add address=:: name=a.80982.org
 ip dns static add address=240.0.0.1 name=80vn.cn
 ip dns static add address=:: name=80vn.cn
 ip dns static add address=240.0.0.1 name=m1.81312.com
@@ -1905,8 +1907,6 @@ ip dns static add address=240.0.0.1 name=96382zubo66756.com
 ip dns static add address=:: name=96382zubo66756.com
 ip dns static add address=240.0.0.1 name=m.96u.com
 ip dns static add address=:: name=m.96u.com
-ip dns static add address=240.0.0.1 name=977gd0.cn
-ip dns static add address=:: name=977gd0.cn
 ip dns static add address=240.0.0.1 name=97sky.cn
 ip dns static add address=:: name=97sky.cn
 ip dns static add address=240.0.0.1 name=9800.com
@@ -2035,10 +2035,10 @@ ip dns static add address=240.0.0.1 name=nrkfpt2.9zas5.com
 ip dns static add address=:: name=nrkfpt2.9zas5.com
 ip dns static add address=240.0.0.1 name=a0c77.com
 ip dns static add address=:: name=a0c77.com
+ip dns static add address=240.0.0.1 name=a2pfs5k90i.com
+ip dns static add address=:: name=a2pfs5k90i.com
 ip dns static add address=240.0.0.1 name=api.a3733.com
 ip dns static add address=:: name=api.a3733.com
-ip dns static add address=240.0.0.1 name=a3p4.net
-ip dns static add address=:: name=a3p4.net
 ip dns static add address=240.0.0.1 name=a4xvv2g18l.com
 ip dns static add address=:: name=a4xvv2g18l.com
 ip dns static add address=240.0.0.1 name=a5wlr2yplf.com
@@ -2425,8 +2425,6 @@ ip dns static add address=240.0.0.1 name=ai-kit.cn
 ip dns static add address=:: name=ai-kit.cn
 ip dns static add address=240.0.0.1 name=aibantian.cn
 ip dns static add address=:: name=aibantian.cn
-ip dns static add address=240.0.0.1 name=aibeza.com
-ip dns static add address=:: name=aibeza.com
 ip dns static add address=240.0.0.1 name=hk.aicleverly.com
 ip dns static add address=:: name=hk.aicleverly.com
 ip dns static add address=240.0.0.1 name=ll.aicqq.cn
@@ -2435,8 +2433,6 @@ ip dns static add address=240.0.0.1 name=aicydb.com
 ip dns static add address=:: name=aicydb.com
 ip dns static add address=240.0.0.1 name=ad.aidalan.com
 ip dns static add address=:: name=ad.aidalan.com
-ip dns static add address=240.0.0.1 name=aiduoduo.shop
-ip dns static add address=:: name=aiduoduo.shop
 ip dns static add address=240.0.0.1 name=a0.aifabu.com
 ip dns static add address=:: name=a0.aifabu.com
 ip dns static add address=240.0.0.1 name=brc.aigrammar.net
@@ -2453,6 +2449,8 @@ ip dns static add address=240.0.0.1 name=m.aikanok.com
 ip dns static add address=:: name=m.aikanok.com
 ip dns static add address=240.0.0.1 name=log.ailingmao.com
 ip dns static add address=:: name=log.ailingmao.com
+ip dns static add address=240.0.0.1 name=aimaidou.com
+ip dns static add address=:: name=aimaidou.com
 ip dns static add address=240.0.0.1 name=ainb12251zh.com
 ip dns static add address=:: name=ainb12251zh.com
 ip dns static add address=240.0.0.1 name=ocpx.ainiankj.com
@@ -2527,6 +2525,8 @@ ip dns static add address=240.0.0.1 name=launch.aiyouaiyou.cn
 ip dns static add address=:: name=launch.aiyouaiyou.cn
 ip dns static add address=240.0.0.1 name=fnapi.aiysm.com
 ip dns static add address=:: name=fnapi.aiysm.com
+ip dns static add address=240.0.0.1 name=aiyuefu.xyz
+ip dns static add address=:: name=aiyuefu.xyz
 ip dns static add address=240.0.0.1 name=dmm.aizhan.com
 ip dns static add address=:: name=dmm.aizhan.com
 ip dns static add address=240.0.0.1 name=fpbb.aizhan.com
@@ -2801,12 +2801,18 @@ ip dns static add address=240.0.0.1 name=alipansou.com
 ip dns static add address=:: name=alipansou.com
 ip dns static add address=240.0.0.1 name=openmonitor.alipay-eco.com
 ip dns static add address=:: name=openmonitor.alipay-eco.com
+ip dns static add address=240.0.0.1 name=adgw.alipay.com
+ip dns static add address=:: name=adgw.alipay.com
 ip dns static add address=240.0.0.1 name=amdc.alipay.com
 ip dns static add address=:: name=amdc.alipay.com
+ip dns static add address=240.0.0.1 name=amdc-thirdparty.alipay.com
+ip dns static add address=:: name=amdc-thirdparty.alipay.com
 ip dns static add address=240.0.0.1 name=collect.alipay.com
 ip dns static add address=:: name=collect.alipay.com
 ip dns static add address=240.0.0.1 name=datagw-edge.alipay.com
 ip dns static add address=:: name=datagw-edge.alipay.com
+ip dns static add address=240.0.0.1 name=imdap-sea.alipay.com
+ip dns static add address=:: name=imdap-sea.alipay.com
 ip dns static add address=240.0.0.1 name=loggw.alipay.com
 ip dns static add address=:: name=loggw.alipay.com
 ip dns static add address=240.0.0.1 name=loggw-ex.alipay.com
@@ -2819,6 +2825,12 @@ ip dns static add address=240.0.0.1 name=openmonitor.alipay.com
 ip dns static add address=:: name=openmonitor.alipay.com
 ip dns static add address=240.0.0.1 name=ynuf.alipay.com
 ip dns static add address=:: name=ynuf.alipay.com
+ip dns static add address=240.0.0.1 name=amdc.alipay.com.cn
+ip dns static add address=:: name=amdc.alipay.com.cn
+ip dns static add address=240.0.0.1 name=amdc-sibling.alipay.com.cn
+ip dns static add address=:: name=amdc-sibling.alipay.com.cn
+ip dns static add address=240.0.0.1 name=amdc-tb.alipay.com.cn
+ip dns static add address=:: name=amdc-tb.alipay.com.cn
 ip dns static add address=240.0.0.1 name=loggw.alipay.com.cn
 ip dns static add address=:: name=loggw.alipay.com.cn
 ip dns static add address=240.0.0.1 name=loggw.alipaydns.com
@@ -2935,6 +2947,8 @@ ip dns static add address=240.0.0.1 name=market-ad.oss-accelerate.aliyuncs.com
 ip dns static add address=:: name=market-ad.oss-accelerate.aliyuncs.com
 ip dns static add address=240.0.0.1 name=market-ad.oss-cn-shenzhen.aliyuncs.com
 ip dns static add address=:: name=market-ad.oss-cn-shenzhen.aliyuncs.com
+ip dns static add address=240.0.0.1 name=mdap.mpaas.cn-hangzhou.aliyuncs.com
+ip dns static add address=:: name=mdap.mpaas.cn-hangzhou.aliyuncs.com
 ip dns static add address=240.0.0.1 name=mgw.mpaas.cn-hangzhou.aliyuncs.com
 ip dns static add address=:: name=mgw.mpaas.cn-hangzhou.aliyuncs.com
 ip dns static add address=240.0.0.1 name=mm2027.oss-cn-hangzhou.aliyuncs.com
@@ -3171,6 +3185,8 @@ ip dns static add address=240.0.0.1 name=yanjiapi.antutu.net
 ip dns static add address=:: name=yanjiapi.antutu.net
 ip dns static add address=240.0.0.1 name=xy777.anvnjmc.com
 ip dns static add address=:: name=xy777.anvnjmc.com
+ip dns static add address=240.0.0.1 name=event.anycubic.com
+ip dns static add address=:: name=event.anycubic.com
 ip dns static add address=240.0.0.1 name=anydeskchina.cn
 ip dns static add address=:: name=anydeskchina.cn
 ip dns static add address=240.0.0.1 name=anysdk.com
@@ -4367,6 +4383,8 @@ ip dns static add address=240.0.0.1 name=archive.biliimg.com
 ip dns static add address=:: name=archive.biliimg.com
 ip dns static add address=240.0.0.1 name=article.biliimg.com
 ip dns static add address=:: name=article.biliimg.com
+ip dns static add address=240.0.0.1 name=data.biliintl.com
+ip dns static add address=:: name=data.biliintl.com
 ip dns static add address=240.0.0.1 name=d1--tf-gotcha04.bilivideo.com
 ip dns static add address=:: name=d1--tf-gotcha04.bilivideo.com
 ip dns static add address=240.0.0.1 name=proxy-tf-all-ws.bilivideo.com
@@ -4463,8 +4481,6 @@ ip dns static add address=240.0.0.1 name=social.blued.cn
 ip dns static add address=:: name=social.blued.cn
 ip dns static add address=240.0.0.1 name=gg.blueidea.com
 ip dns static add address=:: name=gg.blueidea.com
-ip dns static add address=240.0.0.1 name=iiid.bluescream.cn
-ip dns static add address=:: name=iiid.bluescream.cn
 ip dns static add address=240.0.0.1 name=bmcx.com
 ip dns static add address=:: name=bmcx.com
 ip dns static add address=240.0.0.1 name=s3.bmp.ovh
@@ -4599,8 +4615,6 @@ ip dns static add address=240.0.0.1 name=butou.cn
 ip dns static add address=:: name=butou.cn
 ip dns static add address=240.0.0.1 name=buyalwansolar.shop
 ip dns static add address=:: name=buyalwansolar.shop
-ip dns static add address=240.0.0.1 name=sdn2.buyusdt.me
-ip dns static add address=:: name=sdn2.buyusdt.me
 ip dns static add address=240.0.0.1 name=bvmlt.top
 ip dns static add address=:: name=bvmlt.top
 ip dns static add address=240.0.0.1 name=bvnxsdf.bond
@@ -4617,12 +4631,8 @@ ip dns static add address=240.0.0.1 name=dlogs.bwton.com
 ip dns static add address=:: name=dlogs.bwton.com
 ip dns static add address=240.0.0.1 name=bxsnews.com
 ip dns static add address=:: name=bxsnews.com
-ip dns static add address=240.0.0.1 name=opentelemetry.izzi1m3i.bybanking.com
-ip dns static add address=:: name=opentelemetry.izzi1m3i.bybanking.com
 ip dns static add address=240.0.0.1 name=plausible-izzi1m3i.bybanking.com
 ip dns static add address=:: name=plausible-izzi1m3i.bybanking.com
-ip dns static add address=240.0.0.1 name=posthog.izzi1m3i.bybanking.com
-ip dns static add address=:: name=posthog.izzi1m3i.bybanking.com
 ip dns static add address=240.0.0.1 name=s3a.bytecdn.cn
 ip dns static add address=:: name=s3a.bytecdn.cn
 ip dns static add address=240.0.0.1 name=lf-leads-fe-scm.bytecdn.com
@@ -4763,8 +4773,6 @@ ip dns static add address=240.0.0.1 name=s.c-ctrip.com
 ip dns static add address=:: name=s.c-ctrip.com
 ip dns static add address=240.0.0.1 name=youimg1.c-ctrip.com
 ip dns static add address=:: name=youimg1.c-ctrip.com
-ip dns static add address=240.0.0.1 name=dispatcher.c360dn.com
-ip dns static add address=:: name=dispatcher.c360dn.com
 ip dns static add address=240.0.0.1 name=c51.cn
 ip dns static add address=:: name=c51.cn
 ip dns static add address=240.0.0.1 name=c5f.cn
@@ -5149,6 +5157,8 @@ ip dns static add address=240.0.0.1 name=ceremony79.com
 ip dns static add address=:: name=ceremony79.com
 ip dns static add address=240.0.0.1 name=cftcredit.com
 ip dns static add address=:: name=cftcredit.com
+ip dns static add address=240.0.0.1 name=update.cg100iii.com
+ip dns static add address=:: name=update.cg100iii.com
 ip dns static add address=240.0.0.1 name=mvp.cgdeuvip.com
 ip dns static add address=:: name=mvp.cgdeuvip.com
 ip dns static add address=240.0.0.1 name=cgigc.com.cn
@@ -5171,6 +5181,8 @@ ip dns static add address=240.0.0.1 name=changyi21.cn
 ip dns static add address=:: name=changyi21.cn
 ip dns static add address=240.0.0.1 name=mon.changyou.com
 ip dns static add address=:: name=mon.changyou.com
+ip dns static add address=240.0.0.1 name=znmgk8wb.chaowei-mycdn.com
+ip dns static add address=:: name=znmgk8wb.chaowei-mycdn.com
 ip dns static add address=240.0.0.1 name=learn.chaoxing.com
 ip dns static add address=:: name=learn.chaoxing.com
 ip dns static add address=240.0.0.1 name=chartboost.cn
@@ -5299,6 +5311,8 @@ ip dns static add address=240.0.0.1 name=adq.chinaso.com
 ip dns static add address=:: name=adq.chinaso.com
 ip dns static add address=240.0.0.1 name=ads.chinaums.com
 ip dns static add address=:: name=ads.chinaums.com
+ip dns static add address=240.0.0.1 name=a2put.chinaz.com
+ip dns static add address=:: name=a2put.chinaz.com
 ip dns static add address=240.0.0.1 name=ip.chinaz.com
 ip dns static add address=:: name=ip.chinaz.com
 ip dns static add address=240.0.0.1 name=stats.chinaz.com
@@ -5343,8 +5357,6 @@ ip dns static add address=240.0.0.1 name=tc.ci123.com
 ip dns static add address=:: name=tc.ci123.com
 ip dns static add address=240.0.0.1 name=hpplay.cdn.cibn.cc
 ip dns static add address=:: name=hpplay.cdn.cibn.cc
-ip dns static add address=240.0.0.1 name=cig.com.cn
-ip dns static add address=:: name=cig.com.cn
 ip dns static add address=240.0.0.1 name=metrics.citi.cn
 ip dns static add address=:: name=metrics.citi.cn
 ip dns static add address=240.0.0.1 name=metrics.citi.com.cn
@@ -5385,6 +5397,8 @@ ip dns static add address=240.0.0.1 name=wxa79ef55c1a84e284.wx.ckjr001.com
 ip dns static add address=:: name=wxa79ef55c1a84e284.wx.ckjr001.com
 ip dns static add address=240.0.0.1 name=ate.cklou.com
 ip dns static add address=:: name=ate.cklou.com
+ip dns static add address=240.0.0.1 name=1e3q.cl.app
+ip dns static add address=:: name=1e3q.cl.app
 ip dns static add address=240.0.0.1 name=fs.cl2009.com
 ip dns static add address=:: name=fs.cl2009.com
 ip dns static add address=240.0.0.1 name=sy.cl2009.com
@@ -5557,6 +5571,8 @@ ip dns static add address=240.0.0.1 name=cntingyun.com
 ip dns static add address=:: name=cntingyun.com
 ip dns static add address=240.0.0.1 name=ad.cntv.cn
 ip dns static add address=:: name=ad.cntv.cn
+ip dns static add address=240.0.0.1 name=cnxad.com
+ip dns static add address=:: name=cnxad.com
 ip dns static add address=240.0.0.1 name=cnzz.cn
 ip dns static add address=:: name=cnzz.cn
 ip dns static add address=240.0.0.1 name=cnzz.com
@@ -5593,6 +5609,8 @@ ip dns static add address=240.0.0.1 name=code222.com
 ip dns static add address=:: name=code222.com
 ip dns static add address=240.0.0.1 name=codenow.cn
 ip dns static add address=:: name=codenow.cn
+ip dns static add address=240.0.0.1 name=1.codesdq.com
+ip dns static add address=:: name=1.codesdq.com
 ip dns static add address=240.0.0.1 name=codesoftchina.com
 ip dns static add address=:: name=codesoftchina.com
 ip dns static add address=240.0.0.1 name=reportwest-midas.codmwest.com
@@ -6835,8 +6853,6 @@ ip dns static add address=240.0.0.1 name=bigdata.downza.com
 ip dns static add address=:: name=bigdata.downza.com
 ip dns static add address=240.0.0.1 name=res.doyea.cn
 ip dns static add address=:: name=res.doyea.cn
-ip dns static add address=240.0.0.1 name=s.doyo.cn
-ip dns static add address=:: name=s.doyo.cn
 ip dns static add address=240.0.0.1 name=dpjzzgw.cn
 ip dns static add address=:: name=dpjzzgw.cn
 ip dns static add address=240.0.0.1 name=dpurl.cn
@@ -7111,6 +7127,8 @@ ip dns static add address=240.0.0.1 name=w2.eckwai.com
 ip dns static add address=:: name=w2.eckwai.com
 ip dns static add address=240.0.0.1 name=eclicktech.com.cn
 ip dns static add address=:: name=eclicktech.com.cn
+ip dns static add address=240.0.0.1 name=ecommstats.s3.amazonaws.com
+ip dns static add address=:: name=ecommstats.s3.amazonaws.com
 ip dns static add address=240.0.0.1 name=wds.ecsxs.com
 ip dns static add address=:: name=wds.ecsxs.com
 ip dns static add address=240.0.0.1 name=p3-ec.ecukwai.com
@@ -7121,8 +7139,6 @@ ip dns static add address=240.0.0.1 name=p5-ec.ecukwai.com
 ip dns static add address=:: name=p5-ec.ecukwai.com
 ip dns static add address=240.0.0.1 name=p.ecwan77.net
 ip dns static add address=:: name=p.ecwan77.net
-ip dns static add address=240.0.0.1 name=hkg-pre.edge-cluster-hk-pre.com
-ip dns static add address=:: name=hkg-pre.edge-cluster-hk-pre.com
 ip dns static add address=240.0.0.1 name=edgeone.app
 ip dns static add address=:: name=edgeone.app
 ip dns static add address=240.0.0.1 name=balanced-red-emhnkdfj-dp7g2kvqxx8n.edgeone.dev
@@ -7275,8 +7291,6 @@ ip dns static add address=240.0.0.1 name=epaes.com.cn
 ip dns static add address=:: name=epaes.com.cn
 ip dns static add address=240.0.0.1 name=epernn.cn
 ip dns static add address=:: name=epernn.cn
-ip dns static add address=240.0.0.1 name=epicone.top
-ip dns static add address=:: name=epicone.top
 ip dns static add address=240.0.0.1 name=eavs02.eqifa.com
 ip dns static add address=:: name=eavs02.eqifa.com
 ip dns static add address=240.0.0.1 name=eqlidke.cn
@@ -7467,8 +7481,6 @@ ip dns static add address=240.0.0.1 name=img.fanuchdf.com
 ip dns static add address=:: name=img.fanuchdf.com
 ip dns static add address=240.0.0.1 name=ad.fanxingnet.cn
 ip dns static add address=:: name=ad.fanxingnet.cn
-ip dns static add address=240.0.0.1 name=fanyi-youdao.com.cn
-ip dns static add address=:: name=fanyi-youdao.com.cn
 ip dns static add address=240.0.0.1 name=fanyi100.com.cn
 ip dns static add address=:: name=fanyi100.com.cn
 ip dns static add address=240.0.0.1 name=fanzhuang.net.cn
@@ -7481,6 +7493,8 @@ ip dns static add address=240.0.0.1 name=fastapi.net
 ip dns static add address=:: name=fastapi.net
 ip dns static add address=240.0.0.1 name=fastcache.com.cn
 ip dns static add address=:: name=fastcache.com.cn
+ip dns static add address=240.0.0.1 name=fastchong.top
+ip dns static add address=:: name=fastchong.top
 ip dns static add address=240.0.0.1 name=17f769980.cc.fastliii.com
 ip dns static add address=:: name=17f769980.cc.fastliii.com
 ip dns static add address=240.0.0.1 name=cdn-264-cdn-264-a18-ws.fastliii.com
@@ -7605,8 +7619,6 @@ ip dns static add address=240.0.0.1 name=fenqile.com
 ip dns static add address=:: name=fenqile.com
 ip dns static add address=240.0.0.1 name=fenshaolu.com.cn
 ip dns static add address=:: name=fenshaolu.com.cn
-ip dns static add address=240.0.0.1 name=fentanylfacta.com
-ip dns static add address=:: name=fentanylfacta.com
 ip dns static add address=240.0.0.1 name=fenxi.com
 ip dns static add address=:: name=fenxi.com
 ip dns static add address=240.0.0.1 name=ferlafamilybikesshop.shop
@@ -7671,8 +7683,6 @@ ip dns static add address=240.0.0.1 name=ad-track.fliggy.com
 ip dns static add address=:: name=ad-track.fliggy.com
 ip dns static add address=240.0.0.1 name=monitor.flourish-fs.com
 ip dns static add address=:: name=monitor.flourish-fs.com
-ip dns static add address=240.0.0.1 name=tianji.flowgpt.com
-ip dns static add address=:: name=tianji.flowgpt.com
 ip dns static add address=240.0.0.1 name=flstudiochina.com
 ip dns static add address=:: name=flstudiochina.com
 ip dns static add address=240.0.0.1 name=flunion.cn
@@ -7697,8 +7707,6 @@ ip dns static add address=240.0.0.1 name=flyye.cn
 ip dns static add address=:: name=flyye.cn
 ip dns static add address=240.0.0.1 name=fm120.cn
 ip dns static add address=:: name=fm120.cn
-ip dns static add address=240.0.0.1 name=fmkm.cn
-ip dns static add address=:: name=fmkm.cn
 ip dns static add address=240.0.0.1 name=fnwenjuan.cn
 ip dns static add address=:: name=fnwenjuan.cn
 ip dns static add address=240.0.0.1 name=adv-sv-show.focus.cn
@@ -8067,8 +8075,6 @@ ip dns static add address=240.0.0.1 name=86p-api1.hxzcwl4.top.gccdn.net
 ip dns static add address=:: name=86p-api1.hxzcwl4.top.gccdn.net
 ip dns static add address=240.0.0.1 name=86pgjson2.hjhqqx.top.gccdn.net
 ip dns static add address=:: name=86pgjson2.hjhqqx.top.gccdn.net
-ip dns static add address=240.0.0.1 name=csax.helan.ltd.gccdn.net
-ip dns static add address=:: name=csax.helan.ltd.gccdn.net
 ip dns static add address=240.0.0.1 name=dbmj.shbbyyn.cn.gccdn.net
 ip dns static add address=:: name=dbmj.shbbyyn.cn.gccdn.net
 ip dns static add address=240.0.0.1 name=download.ahgdlz.top.gccdn.net
@@ -9005,8 +9011,6 @@ ip dns static add address=240.0.0.1 name=s.haoma.com
 ip dns static add address=:: name=s.haoma.com
 ip dns static add address=240.0.0.1 name=bd.haomagujia.com
 ip dns static add address=:: name=bd.haomagujia.com
-ip dns static add address=240.0.0.1 name=photo.haoquangou.cn
-ip dns static add address=:: name=photo.haoquangou.cn
 ip dns static add address=240.0.0.1 name=haosf.com
 ip dns static add address=:: name=haosf.com
 ip dns static add address=240.0.0.1 name=mbrowser.news.haosou.com
@@ -9083,8 +9087,6 @@ ip dns static add address=240.0.0.1 name=res.hduofen.cn
 ip dns static add address=:: name=res.hduofen.cn
 ip dns static add address=240.0.0.1 name=hdxxpp.com
 ip dns static add address=:: name=hdxxpp.com
-ip dns static add address=240.0.0.1 name=hdyj168.com.cn
-ip dns static add address=:: name=hdyj168.com.cn
 ip dns static add address=240.0.0.1 name=hth.heartchat.top
 ip dns static add address=:: name=hth.heartchat.top
 ip dns static add address=240.0.0.1 name=0h0s8lfyyxj8jlzp.7kv5kqq7k77g.hebeisaixin.com
@@ -9757,6 +9759,8 @@ ip dns static add address=240.0.0.1 name=huafu88.com
 ip dns static add address=:: name=huafu88.com
 ip dns static add address=240.0.0.1 name=ad.huajiao.com
 ip dns static add address=:: name=ad.huajiao.com
+ip dns static add address=240.0.0.1 name=25mh5.huakaifugui2.top
+ip dns static add address=:: name=25mh5.huakaifugui2.top
 ip dns static add address=240.0.0.1 name=api-analytics-cn.huami.com
 ip dns static add address=:: name=api-analytics-cn.huami.com
 ip dns static add address=240.0.0.1 name=app-analytics-ru.huami.com
@@ -10245,6 +10249,8 @@ ip dns static add address=240.0.0.1 name=appadapi.ihuman.com
 ip dns static add address=:: name=appadapi.ihuman.com
 ip dns static add address=240.0.0.1 name=umami.ihuyi.com
 ip dns static add address=:: name=umami.ihuyi.com
+ip dns static add address=240.0.0.1 name=d288c140b.n.iiauuw.com
+ip dns static add address=:: name=d288c140b.n.iiauuw.com
 ip dns static add address=240.0.0.1 name=fd70eae1.n.iiauuw.com
 ip dns static add address=:: name=fd70eae1.n.iiauuw.com
 ip dns static add address=240.0.0.1 name=iimedia.cn
@@ -10269,8 +10275,8 @@ ip dns static add address=240.0.0.1 name=e.ik20nd.cn
 ip dns static add address=:: name=e.ik20nd.cn
 ip dns static add address=240.0.0.1 name=m.ik20nd.cn
 ip dns static add address=:: name=m.ik20nd.cn
-ip dns static add address=240.0.0.1 name=a4.ikafan.com
-ip dns static add address=:: name=a4.ikafan.com
+ip dns static add address=240.0.0.1 name=a3.ikafan.com
+ip dns static add address=:: name=a3.ikafan.com
 ip dns static add address=240.0.0.1 name=www.ikesepsckslp.cn
 ip dns static add address=:: name=www.ikesepsckslp.cn
 ip dns static add address=240.0.0.1 name=posthog.ikuai8.com
@@ -10411,6 +10417,8 @@ ip dns static add address=240.0.0.1 name=mall6.iotrui.com
 ip dns static add address=:: name=mall6.iotrui.com
 ip dns static add address=240.0.0.1 name=ad.ipadview.com
 ip dns static add address=:: name=ad.ipadview.com
+ip dns static add address=240.0.0.1 name=c81.ipanocloud.com
+ip dns static add address=:: name=c81.ipanocloud.com
 ip dns static add address=240.0.0.1 name=ipinyou.com
 ip dns static add address=:: name=ipinyou.com
 ip dns static add address=240.0.0.1 name=ipinyou.com.cn
@@ -10731,6 +10739,8 @@ ip dns static add address=240.0.0.1 name=iynad.com
 ip dns static add address=:: name=iynad.com
 ip dns static add address=240.0.0.1 name=iyoubei.cn
 ip dns static add address=:: name=iyoubei.cn
+ip dns static add address=240.0.0.1 name=ssp.iytcdn.com
+ip dns static add address=:: name=ssp.iytcdn.com
 ip dns static add address=240.0.0.1 name=dev.iyuba.cn
 ip dns static add address=:: name=dev.iyuba.cn
 ip dns static add address=240.0.0.1 name=wan.ngx.bdy.gray.jcss.iyunxiao.com
@@ -10759,6 +10769,8 @@ ip dns static add address=240.0.0.1 name=eventlog.jackpot.de
 ip dns static add address=:: name=eventlog.jackpot.de
 ip dns static add address=240.0.0.1 name=s.jandan.com
 ip dns static add address=:: name=s.jandan.com
+ip dns static add address=240.0.0.1 name=a3.jandan.net
+ip dns static add address=:: name=a3.jandan.net
 ip dns static add address=240.0.0.1 name=b3.jandan.net
 ip dns static add address=:: name=b3.jandan.net
 ip dns static add address=240.0.0.1 name=japheth.com.cn
@@ -11035,6 +11047,8 @@ ip dns static add address=240.0.0.1 name=ad.open.api.jihuoniao.com
 ip dns static add address=:: name=ad.open.api.jihuoniao.com
 ip dns static add address=240.0.0.1 name=target.ads.jihuoniao.com
 ip dns static add address=:: name=target.ads.jihuoniao.com
+ip dns static add address=240.0.0.1 name=jikewan.com
+ip dns static add address=:: name=jikewan.com
 ip dns static add address=240.0.0.1 name=jinghuazhijia.com
 ip dns static add address=:: name=jinghuazhijia.com
 ip dns static add address=240.0.0.1 name=st.jingxi.com
@@ -11123,8 +11137,12 @@ ip dns static add address=240.0.0.1 name=v.jntxst.cn
 ip dns static add address=:: name=v.jntxst.cn
 ip dns static add address=240.0.0.1 name=jt.jnydyfd.com
 ip dns static add address=:: name=jt.jnydyfd.com
+ip dns static add address=240.0.0.1 name=tp.jnydyfd.com
+ip dns static add address=:: name=tp.jnydyfd.com
 ip dns static add address=240.0.0.1 name=jnyngg.cn
 ip dns static add address=:: name=jnyngg.cn
+ip dns static add address=240.0.0.1 name=job592.com
+ip dns static add address=:: name=job592.com
 ip dns static add address=240.0.0.1 name=bd3.jobui.com
 ip dns static add address=:: name=bd3.jobui.com
 ip dns static add address=240.0.0.1 name=hiorange1.jobui.com
@@ -11355,8 +11373,6 @@ ip dns static add address=240.0.0.1 name=dm.kantsuu.com
 ip dns static add address=:: name=dm.kantsuu.com
 ip dns static add address=240.0.0.1 name=kanuomei.com
 ip dns static add address=:: name=kanuomei.com
-ip dns static add address=240.0.0.1 name=img.kanuxian.cn
-ip dns static add address=:: name=img.kanuxian.cn
 ip dns static add address=240.0.0.1 name=download.kaobeitu.com
 ip dns static add address=:: name=download.kaobeitu.com
 ip dns static add address=240.0.0.1 name=kaoyan365.cn
@@ -11469,8 +11485,6 @@ ip dns static add address=240.0.0.1 name=service-api.kingsoft-office-service.com
 ip dns static add address=:: name=service-api.kingsoft-office-service.com
 ip dns static add address=240.0.0.1 name=up.wps.kingsoft.com
 ip dns static add address=:: name=up.wps.kingsoft.com
-ip dns static add address=240.0.0.1 name=kinleung.cn
-ip dns static add address=:: name=kinleung.cn
 ip dns static add address=240.0.0.1 name=metrics.kioxia.com.cn
 ip dns static add address=:: name=metrics.kioxia.com.cn
 ip dns static add address=240.0.0.1 name=smetrics.kioxia.com.cn
@@ -11653,6 +11667,8 @@ ip dns static add address=240.0.0.1 name=nb.ksnbfuwu.com
 ip dns static add address=:: name=nb.ksnbfuwu.com
 ip dns static add address=240.0.0.1 name=wc.ksnbfuwu.com
 ip dns static add address=:: name=wc.ksnbfuwu.com
+ip dns static add address=240.0.0.1 name=ap-dw-collect.ksord.com
+ip dns static add address=:: name=ap-dw-collect.ksord.com
 ip dns static add address=240.0.0.1 name=us-dw-collect.ksord.com
 ip dns static add address=:: name=us-dw-collect.ksord.com
 ip dns static add address=240.0.0.1 name=counter.ksosoft.com
@@ -12883,8 +12899,6 @@ ip dns static add address=240.0.0.1 name=umami.mao.fan
 ip dns static add address=:: name=umami.mao.fan
 ip dns static add address=240.0.0.1 name=ad.maoyan.com
 ip dns static add address=:: name=ad.maoyan.com
-ip dns static add address=240.0.0.1 name=league1.maoyuncloud.cn
-ip dns static add address=:: name=league1.maoyuncloud.cn
 ip dns static add address=240.0.0.1 name=maplehaze.cn
 ip dns static add address=:: name=maplehaze.cn
 ip dns static add address=240.0.0.1 name=markiapp.com
@@ -12963,6 +12977,8 @@ ip dns static add address=240.0.0.1 name=meitegou.com
 ip dns static add address=:: name=meitegou.com
 ip dns static add address=240.0.0.1 name=sentry.meitu-int.com
 ip dns static add address=:: name=sentry.meitu-int.com
+ip dns static add address=240.0.0.1 name=api-1.data.meitu.com
+ip dns static add address=:: name=api-1.data.meitu.com
 ip dns static add address=240.0.0.1 name=api.data.meitu.com
 ip dns static add address=:: name=api.data.meitu.com
 ip dns static add address=240.0.0.1 name=corp.meitu.com
@@ -13725,6 +13741,8 @@ ip dns static add address=240.0.0.1 name=ad-api.morefreegame.com
 ip dns static add address=:: name=ad-api.morefreegame.com
 ip dns static add address=240.0.0.1 name=ads.morefreegame.com
 ip dns static add address=:: name=ads.morefreegame.com
+ip dns static add address=240.0.0.1 name=132f8fbb.morencdn1.com
+ip dns static add address=:: name=132f8fbb.morencdn1.com
 ip dns static add address=240.0.0.1 name=mores.motowoo.com
 ip dns static add address=:: name=mores.motowoo.com
 ip dns static add address=240.0.0.1 name=motuopj.cn
@@ -13869,6 +13887,8 @@ ip dns static add address=240.0.0.1 name=umami.mybizbuddy.cn
 ip dns static add address=:: name=umami.mybizbuddy.cn
 ip dns static add address=240.0.0.1 name=mycleanmymac.com
 ip dns static add address=:: name=mycleanmymac.com
+ip dns static add address=240.0.0.1 name=trace.mydramawave.com
+ip dns static add address=:: name=trace.mydramawave.com
 ip dns static add address=240.0.0.1 name=icons.mydrivers.com
 ip dns static add address=:: name=icons.mydrivers.com
 ip dns static add address=240.0.0.1 name=myfeng.cn
@@ -14341,6 +14361,8 @@ ip dns static add address=240.0.0.1 name=ntfsformac.cc
 ip dns static add address=:: name=ntfsformac.cc
 ip dns static add address=240.0.0.1 name=ntfsformac.cn
 ip dns static add address=:: name=ntfsformac.cn
+ip dns static add address=240.0.0.1 name=2.android.pool.ntp.org
+ip dns static add address=:: name=2.android.pool.ntp.org
 ip dns static add address=240.0.0.1 name=hk.pool.ntp.org
 ip dns static add address=:: name=hk.pool.ntp.org
 ip dns static add address=240.0.0.1 name=m3ukb6sy0p.ntpeovv.cn
@@ -14715,6 +14737,8 @@ ip dns static add address=240.0.0.1 name=passagethruindia.com
 ip dns static add address=:: name=passagethruindia.com
 ip dns static add address=240.0.0.1 name=passwordrecovery.cn
 ip dns static add address=:: name=passwordrecovery.cn
+ip dns static add address=240.0.0.1 name=pasurbanl.shop
+ip dns static add address=:: name=pasurbanl.shop
 ip dns static add address=240.0.0.1 name=bt1.patexplorer.com
 ip dns static add address=:: name=bt1.patexplorer.com
 ip dns static add address=240.0.0.1 name=pavoboxapp.com
@@ -16713,8 +16737,6 @@ ip dns static add address=240.0.0.1 name=xyx-app-ad.raink.com.cn
 ip dns static add address=:: name=xyx-app-ad.raink.com.cn
 ip dns static add address=240.0.0.1 name=luaqxb.rainso.com
 ip dns static add address=:: name=luaqxb.rainso.com
-ip dns static add address=240.0.0.1 name=7ab53178.ujfzfi.ramwojlfe.cn
-ip dns static add address=:: name=7ab53178.ujfzfi.ramwojlfe.cn
 ip dns static add address=240.0.0.1 name=rasenalong.com
 ip dns static add address=:: name=rasenalong.com
 ip dns static add address=240.0.0.1 name=eventv1.leidong.rayenergytech.com
@@ -16755,6 +16777,8 @@ ip dns static add address=240.0.0.1 name=apm-native.redbascket.com
 ip dns static add address=:: name=apm-native.redbascket.com
 ip dns static add address=240.0.0.1 name=ablink.em.redmart.com
 ip dns static add address=:: name=ablink.em.redmart.com
+ip dns static add address=240.0.0.1 name=v22.kwaicdn.com.wsdvs.com.redmid.com
+ip dns static add address=:: name=v22.kwaicdn.com.wsdvs.com.redmid.com
 ip dns static add address=240.0.0.1 name=crash.rednote.life
 ip dns static add address=:: name=crash.rednote.life
 ip dns static add address=240.0.0.1 name=a8cv.jp.redodopower.com
@@ -16815,6 +16839,8 @@ ip dns static add address=240.0.0.1 name=wusangui919.rj2345.com
 ip dns static add address=:: name=wusangui919.rj2345.com
 ip dns static add address=240.0.0.1 name=rkcfmfm97.com
 ip dns static add address=:: name=rkcfmfm97.com
+ip dns static add address=240.0.0.1 name=rljjt.cn
+ip dns static add address=:: name=rljjt.cn
 ip dns static add address=240.0.0.1 name=rlri.cn
 ip dns static add address=:: name=rlri.cn
 ip dns static add address=240.0.0.1 name=mo.rltk.com.cn
@@ -17589,8 +17615,6 @@ ip dns static add address=240.0.0.1 name=update01.skyworth-cloud.com
 ip dns static add address=:: name=update01.skyworth-cloud.com
 ip dns static add address=240.0.0.1 name=analytics.skywt.cn
 ip dns static add address=:: name=analytics.skywt.cn
-ip dns static add address=240.0.0.1 name=csax.helan.ltd.slowdark.com
-ip dns static add address=:: name=csax.helan.ltd.slowdark.com
 ip dns static add address=240.0.0.1 name=bh131em0.slsddw.com
 ip dns static add address=:: name=bh131em0.slsddw.com
 ip dns static add address=240.0.0.1 name=sm-tc.cn
@@ -17659,6 +17683,8 @@ ip dns static add address=240.0.0.1 name=misc.api.snaptube.app
 ip dns static add address=:: name=misc.api.snaptube.app
 ip dns static add address=240.0.0.1 name=sensors.snaptube.app
 ip dns static add address=:: name=sensors.snaptube.app
+ip dns static add address=240.0.0.1 name=app.snipastekn.cn
+ip dns static add address=:: name=app.snipastekn.cn
 ip dns static add address=240.0.0.1 name=snmi.cn
 ip dns static add address=:: name=snmi.cn
 ip dns static add address=240.0.0.1 name=snssdk.com
@@ -17845,8 +17871,6 @@ ip dns static add address=240.0.0.1 name=images.sooyooj.com
 ip dns static add address=:: name=images.sooyooj.com
 ip dns static add address=240.0.0.1 name=img158.sooyooj.com
 ip dns static add address=:: name=img158.sooyooj.com
-ip dns static add address=240.0.0.1 name=sooyun-hongkong.com.cn
-ip dns static add address=:: name=sooyun-hongkong.com.cn
 ip dns static add address=240.0.0.1 name=bd1.sosg.net
 ip dns static add address=:: name=bd1.sosg.net
 ip dns static add address=240.0.0.1 name=tj.sosomp.com
@@ -17957,6 +17981,8 @@ ip dns static add address=240.0.0.1 name=srgnmsrg.com
 ip dns static add address=:: name=srgnmsrg.com
 ip dns static add address=240.0.0.1 name=srqxnvjdd.com
 ip dns static add address=:: name=srqxnvjdd.com
+ip dns static add address=240.0.0.1 name=tracking.ssab.cn
+ip dns static add address=:: name=tracking.ssab.cn
 ip dns static add address=240.0.0.1 name=www.ssgltl.cn
 ip dns static add address=:: name=www.ssgltl.cn
 ip dns static add address=240.0.0.1 name=data.ssports.com
@@ -18619,6 +18645,8 @@ ip dns static add address=240.0.0.1 name=790brv32.sched.vodtylego.tdnsvod1.cn
 ip dns static add address=:: name=790brv32.sched.vodtylego.tdnsvod1.cn
 ip dns static add address=240.0.0.1 name=cfae5defeae32003.eo.sched.vodtylego-dk.tdnsvod1.cn
 ip dns static add address=:: name=cfae5defeae32003.eo.sched.vodtylego-dk.tdnsvod1.cn
+ip dns static add address=240.0.0.1 name=271766ghtsj.tdtgawc.com
+ip dns static add address=:: name=271766ghtsj.tdtgawc.com
 ip dns static add address=240.0.0.1 name=js.static.tebaidu.cn
 ip dns static add address=:: name=js.static.tebaidu.cn
 ip dns static add address=240.0.0.1 name=tg.tebiezhuan.com
@@ -18791,8 +18819,6 @@ ip dns static add address=240.0.0.1 name=conn.webpush.theengagelab.com
 ip dns static add address=:: name=conn.webpush.theengagelab.com
 ip dns static add address=240.0.0.1 name=advert.api.thejoyrun.com
 ip dns static add address=:: name=advert.api.thejoyrun.com
-ip dns static add address=240.0.0.1 name=m.themee.cn
-ip dns static add address=:: name=m.themee.cn
 ip dns static add address=240.0.0.1 name=adpai.thepaper.cn
 ip dns static add address=:: name=adpai.thepaper.cn
 ip dns static add address=240.0.0.1 name=imgadpai.thepaper.cn
@@ -19187,6 +19213,8 @@ ip dns static add address=240.0.0.1 name=tubatoolbox.cn
 ip dns static add address=:: name=tubatoolbox.cn
 ip dns static add address=240.0.0.1 name=ad.api.3g.tudou.com
 ip dns static add address=:: name=ad.api.3g.tudou.com
+ip dns static add address=240.0.0.1 name=tudouai.shop
+ip dns static add address=:: name=tudouai.shop
 ip dns static add address=240.0.0.1 name=go.tuev.cn
 ip dns static add address=:: name=go.tuev.cn
 ip dns static add address=240.0.0.1 name=mkt-advertisement.tuhu.cn
@@ -19221,6 +19249,8 @@ ip dns static add address=240.0.0.1 name=pic-ad-ld.tupian1234.com
 ip dns static add address=:: name=pic-ad-ld.tupian1234.com
 ip dns static add address=240.0.0.1 name=unpkg.byted-static.com.w.alikunlun.com.t.tushuokeji.net
 ip dns static add address=:: name=unpkg.byted-static.com.w.alikunlun.com.t.tushuokeji.net
+ip dns static add address=240.0.0.1 name=smetrics.tuvsud.cn
+ip dns static add address=:: name=smetrics.tuvsud.cn
 ip dns static add address=240.0.0.1 name=tuxi.com.cn
 ip dns static add address=:: name=tuxi.com.cn
 ip dns static add address=240.0.0.1 name=bmglb.tuyoo.com
@@ -19791,6 +19821,8 @@ ip dns static add address=240.0.0.1 name=in.vipliangmei.com
 ip dns static add address=:: name=in.vipliangmei.com
 ip dns static add address=240.0.0.1 name=stats.visaphotofast.com
 ip dns static add address=:: name=stats.visaphotofast.com
+ip dns static add address=240.0.0.1 name=smetrics.visitsingapore.com.cn
+ip dns static add address=:: name=smetrics.visitsingapore.com.cn
 ip dns static add address=240.0.0.1 name=visvn.cn
 ip dns static add address=:: name=visvn.cn
 ip dns static add address=240.0.0.1 name=visvn.com
@@ -20059,6 +20091,8 @@ ip dns static add address=240.0.0.1 name=asia-vpushonrt-stsdk.vivoglobal.com
 ip dns static add address=:: name=asia-vpushonrt-stsdk.vivoglobal.com
 ip dns static add address=240.0.0.1 name=asia-vpushort-stsdk.vivoglobal.com
 ip dns static add address=:: name=asia-vpushort-stsdk.vivoglobal.com
+ip dns static add address=240.0.0.1 name=attr-asia.vivoglobal.com
+ip dns static add address=:: name=attr-asia.vivoglobal.com
 ip dns static add address=240.0.0.1 name=br-p.vivoglobal.com
 ip dns static add address=:: name=br-p.vivoglobal.com
 ip dns static add address=240.0.0.1 name=cl-vcode-api.vivoglobal.com
@@ -20433,8 +20467,6 @@ ip dns static add address=240.0.0.1 name=a.vmll.cn
 ip dns static add address=:: name=a.vmll.cn
 ip dns static add address=240.0.0.1 name=service.vmos.cn
 ip dns static add address=:: name=service.vmos.cn
-ip dns static add address=240.0.0.1 name=tags.voatibetan.com
-ip dns static add address=:: name=tags.voatibetan.com
 ip dns static add address=240.0.0.1 name=vodone.com
 ip dns static add address=:: name=vodone.com
 ip dns static add address=240.0.0.1 name=mini-prog-drm.vodplayvideo.net
@@ -20567,8 +20599,6 @@ ip dns static add address=240.0.0.1 name=medad.med.wanfangdata.com.cn
 ip dns static add address=:: name=medad.med.wanfangdata.com.cn
 ip dns static add address=240.0.0.1 name=wanfeng1.com
 ip dns static add address=:: name=wanfeng1.com
-ip dns static add address=240.0.0.1 name=wangbiaowangzhan.cn
-ip dns static add address=:: name=wangbiaowangzhan.cn
 ip dns static add address=240.0.0.1 name=light-client-log.pro.wangdahn.com
 ip dns static add address=:: name=light-client-log.pro.wangdahn.com
 ip dns static add address=240.0.0.1 name=mlog.wangsu.com
@@ -20909,6 +20939,8 @@ ip dns static add address=240.0.0.1 name=wjgglm.com
 ip dns static add address=:: name=wjgglm.com
 ip dns static add address=240.0.0.1 name=wjxcdn.com
 ip dns static add address=:: name=wjxcdn.com
+ip dns static add address=240.0.0.1 name=h1.wk2.com
+ip dns static add address=:: name=h1.wk2.com
 ip dns static add address=240.0.0.1 name=kandian.wkandian.com
 ip dns static add address=:: name=kandian.wkandian.com
 ip dns static add address=240.0.0.1 name=wkanx.com
@@ -20987,8 +21019,6 @@ ip dns static add address=240.0.0.1 name=unipayupg.wostore.cn
 ip dns static add address=:: name=unipayupg.wostore.cn
 ip dns static add address=240.0.0.1 name=www.wowostar.cn
 ip dns static add address=:: name=www.wowostar.cn
-ip dns static add address=240.0.0.1 name=wp-youdao.com.cn
-ip dns static add address=:: name=wp-youdao.com.cn
 ip dns static add address=240.0.0.1 name=qn1file.wpengapp.com
 ip dns static add address=:: name=qn1file.wpengapp.com
 ip dns static add address=240.0.0.1 name=ad.docer.wps.cn
@@ -21833,8 +21863,6 @@ ip dns static add address=240.0.0.1 name=seeds-open.xinqiucc.com
 ip dns static add address=:: name=seeds-open.xinqiucc.com
 ip dns static add address=240.0.0.1 name=xinray.com
 ip dns static add address=:: name=xinray.com
-ip dns static add address=240.0.0.1 name=xinshengchuanmei.cn
-ip dns static add address=:: name=xinshengchuanmei.cn
 ip dns static add address=240.0.0.1 name=cdn.xinstall.com
 ip dns static add address=:: name=cdn.xinstall.com
 ip dns static add address=240.0.0.1 name=6i7ecfa.xinstall.net
@@ -21951,6 +21979,10 @@ ip dns static add address=240.0.0.1 name=a1.xn--w9qw2i396a4i5a.xn--fiqs8s
 ip dns static add address=:: name=a1.xn--w9qw2i396a4i5a.xn--fiqs8s
 ip dns static add address=240.0.0.1 name=b8.xn--w9qw2i396a4i5a.xn--fiqs8s
 ip dns static add address=:: name=b8.xn--w9qw2i396a4i5a.xn--fiqs8s
+ip dns static add address=240.0.0.1 name=ts1701801159.xn--w9qw2i396a4i5a.xn--fiqs8s
+ip dns static add address=:: name=ts1701801159.xn--w9qw2i396a4i5a.xn--fiqs8s
+ip dns static add address=240.0.0.1 name=ts1701867796.xn--w9qw2i396a4i5a.xn--fiqs8s
+ip dns static add address=:: name=ts1701867796.xn--w9qw2i396a4i5a.xn--fiqs8s
 ip dns static add address=240.0.0.1 name=img.xn--wxtr44c.live
 ip dns static add address=:: name=img.xn--wxtr44c.live
 ip dns static add address=240.0.0.1 name=xn--wxtr9fwyxk9c.xn--fiqs8s
@@ -22285,8 +22317,6 @@ ip dns static add address=240.0.0.1 name=adpublish.ydstatic.com
 ip dns static add address=:: name=adpublish.ydstatic.com
 ip dns static add address=240.0.0.1 name=oimagea2.ydstatic.com
 ip dns static add address=:: name=oimagea2.ydstatic.com
-ip dns static add address=240.0.0.1 name=oimagea3.ydstatic.com
-ip dns static add address=:: name=oimagea3.ydstatic.com
 ip dns static add address=240.0.0.1 name=oimagea4.ydstatic.com
 ip dns static add address=:: name=oimagea4.ydstatic.com
 ip dns static add address=240.0.0.1 name=oimagea5.ydstatic.com
@@ -22419,6 +22449,8 @@ ip dns static add address=240.0.0.1 name=log.ycapp.yiche.com
 ip dns static add address=:: name=log.ycapp.yiche.com
 ip dns static add address=240.0.0.1 name=api.yidaomobi.com
 ip dns static add address=:: name=api.yidaomobi.com
+ip dns static add address=240.0.0.1 name=0pfw.yide.com
+ip dns static add address=:: name=0pfw.yide.com
 ip dns static add address=240.0.0.1 name=imagelx.yidianzixun.com
 ip dns static add address=:: name=imagelx.yidianzixun.com
 ip dns static add address=240.0.0.1 name=l.yidianzixun.com
@@ -23729,8 +23761,6 @@ ip dns static add address=240.0.0.1 name=zhuxiaobang.zlinkurl.cn
 ip dns static add address=:: name=zhuxiaobang.zlinkurl.cn
 ip dns static add address=240.0.0.1 name=zlongad.com
 ip dns static add address=:: name=zlongad.com
-ip dns static add address=240.0.0.1 name=zmdesf.cn
-ip dns static add address=:: name=zmdesf.cn
 ip dns static add address=240.0.0.1 name=zmg15qfvi.com
 ip dns static add address=:: name=zmg15qfvi.com
 ip dns static add address=240.0.0.1 name=zmhqhuq.cn

@@ -1,11 +1,11 @@
 #
 # Title: AdBlock Surge RULE-SET Lite
-# Description: 适用于 Surge RULE-SET 的去广告合并规则，每 12 小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、jiekouAD、AWAvenue Ads Rule、anti-AD、HalfLife、DD-AD、晴雅广告拦截规则、SMAdHosts、那个谁520规则、TTDNS、茯苓广告规则、HG、DNS-Kuner拦截列表、SmartTV、DNS-Blocklists PRO mini、茯苓允许列表、DD-AD允许列表、那个谁520广告白名单、DNS-Kuner放行列表、HG放行列表。Lite 版仅针对国内域名拦截。
+# Description: 适用于 Surge RULE-SET 的去广告合并规则，每 12 小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、jiekouAD、AWAvenue Ads Rule、anti-AD、HalfLife、DD-AD、晴雅广告拦截规则、SMAdHosts、那个谁520规则、TTDNS、茯苓广告规则、HG、DNS-Kuner拦截列表、SmartTV、DNS-Blocklists PRO mini、茯苓允许列表、不翻车小报告拦截、DD-AD允许列表、那个谁520广告白名单、DNS-Kuner放行列表、HG放行列表。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/dongone33/adblockfilters-modified
 # Source: https://raw.githubusercontent.com/dongone33/adblockfilters-modified/main/rules/adblocksurgerulesetlite.list
-# Version: 20270101161148
-# Last modified: 2027/01/01 16:11:48
-# Blocked domains: 11955
+# Version: 20270101180009
+# Last modified: 2027/01/01 18:00:09
+# Blocked domains: 12149
 #
 DOMAIN,e.0.0.0.0.com.cn
 DOMAIN,sccdn.002lzj.com
@@ -26,6 +26,7 @@ DOMAIN,05198.cn
 DOMAIN,0538ly.cn
 DOMAIN,cdn.0551web.com
 DOMAIN,0575bbs.com
+DOMAIN,sitecount.0577site.com
 DOMAIN,0597kk.com
 DOMAIN,063501.com
 DOMAIN,06362.com
@@ -57,13 +58,16 @@ DOMAIN,1000uc.com
 DOMAIN,enrichgw.10010.com
 DOMAIN,jf.10010.com
 DOMAIN,nishub1.10010.com
+DOMAIN,smartad.10010.com
 DOMAIN,go.10086.cn
+DOMAIN,siphh16.hbq.r.10086.cn
 DOMAIN,1008691.com
 DOMAIN,100fenlm.cn
 DOMAIN,100kuskov.com
 DOMAIN,100tone.com
 DOMAIN,100uc.com
 DOMAIN,1010pic.com
+DOMAIN,sofire.1024tera.com
 DOMAIN,pps.1064m2m.cn
 DOMAIN,107788.com
 DOMAIN,107iwh.cn
@@ -95,6 +99,7 @@ DOMAIN,yyc.10jqka.com.cn
 DOMAIN,zntg.10jqka.com.cn
 DOMAIN,v.110route.cn
 DOMAIN,ytx-file.110route.cn
+DOMAIN,soft.110route.com
 DOMAIN,5519f9.c.1112dns.com
 DOMAIN,1.11130.com.cn
 DOMAIN,oss-asq-download.11222.cn
@@ -123,9 +128,9 @@ DOMAIN,12322app.com
 DOMAIN,matomo4397.123245.com
 DOMAIN,tougao.12371.cn
 DOMAIN,1823296844.share.123865.com
-DOMAIN,123cha.com
 DOMAIN,123lm.com
 DOMAIN,bdad.123pan.cn
+DOMAIN,slavedns.123ths.com
 DOMAIN,12530.com
 DOMAIN,ent1.12584.cn
 DOMAIN,health1.12584.cn
@@ -238,7 +243,6 @@ DOMAIN,165tchuang.com
 DOMAIN,16612.cc
 DOMAIN,cui.m.1688.com
 DOMAIN,match.p4p.1688.com
-DOMAIN,16aq.cn
 DOMAIN,lwxy1.170o.com
 DOMAIN,cvda.17173.com
 DOMAIN,log1.17173.com
@@ -270,6 +274,7 @@ DOMAIN,appupdates.189.cn
 DOMAIN,bkappad.189.cn
 DOMAIN,waphn.189.cn
 DOMAIN,webwebfenxi.189.cn
+DOMAIN,18comic1.art
 DOMAIN,h1.18sd.cn
 DOMAIN,h2.18sd.cn
 DOMAIN,18xtube.com
@@ -284,7 +289,6 @@ DOMAIN,yfks17.1law.vip
 DOMAIN,yfks4.1law.vip
 DOMAIN,landing.1lk.cn
 DOMAIN,1mpi.com
-DOMAIN,20261201.1mzh6xl3x0he.com
 DOMAIN,1nevsf92q.com
 DOMAIN,1o057bolbb.com
 DOMAIN,d1.1ppt.com
@@ -403,6 +407,8 @@ DOMAIN,c.sayhi.360.cn
 DOMAIN,c.ssp.360.cn
 DOMAIN,cc.push.dc.360.cn
 DOMAIN,cdn.daikuan.360.cn
+DOMAIN,cdn.weather.hao.360.cn
+DOMAIN,click.stat.hao.360.cn
 DOMAIN,commercial.shouji.360.cn
 DOMAIN,conf.wsm.360.cn
 DOMAIN,crash.safe.360.cn
@@ -426,7 +432,6 @@ DOMAIN,game.360.cn
 DOMAIN,global-api.grow.360.cn
 DOMAIN,gw.shouji.360.cn
 DOMAIN,h.safe.360.cn
-DOMAIN,hao.360.cn
 DOMAIN,huabao.360.cn
 DOMAIN,huid.ad.360.cn
 DOMAIN,huodong.ios.shouji.360.cn
@@ -456,6 +461,11 @@ DOMAIN,sdk.look.360.cn
 DOMAIN,sdk.s.360.cn
 DOMAIN,se.360.cn
 DOMAIN,service.jiagu.360.cn
+DOMAIN,show.look.360.cn
+DOMAIN,site.browser.360.cn
+DOMAIN,so.360.cn
+DOMAIN,soft.data.weather.360.cn
+DOMAIN,softdl4.360.cn
 DOMAIN,ssl.look.360.cn
 DOMAIN,stat.sd.360.cn
 DOMAIN,tf.360.cn
@@ -500,6 +510,9 @@ DOMAIN,se3.360simg.com
 DOMAIN,p1.360soucha.com
 DOMAIN,display.360totalsecurity.com
 DOMAIN,hot.m.shouji.360tpcdn.com
+DOMAIN,softdl.360tpcdn.com
+DOMAIN,softdl2.360tpcdn.com
+DOMAIN,softdl6.360tpcdn.com
 DOMAIN,36500.com
 DOMAIN,365dmp.com
 DOMAIN,gw.365you.com
@@ -584,7 +597,6 @@ DOMAIN,log3.4399data.com
 DOMAIN,4399logs.4399doc.com
 DOMAIN,mkts.4399sy.com
 DOMAIN,monitor.43wan.com
-DOMAIN,12035589.489543.com
 DOMAIN,4a9.cn
 DOMAIN,a.4aqq.com
 DOMAIN,4d0m.cn
@@ -612,7 +624,6 @@ DOMAIN,trrsv2-web.50bangzh.com
 DOMAIN,web.50bangzh.com
 DOMAIN,51.com
 DOMAIN,51.la
-DOMAIN,511a.cn
 DOMAIN,51240.com
 DOMAIN,res2cbhx.5151app.com
 DOMAIN,amradmin.5173.com
@@ -735,7 +746,6 @@ DOMAIN,595image.com
 DOMAIN,59cn.cn
 DOMAIN,htxcdf.59qnh.com
 DOMAIN,5b0a1c63v9.com
-DOMAIN,dbds.5cp2htwq7tkb.com
 DOMAIN,5enhjla7z.com
 DOMAIN,5etv.com
 DOMAIN,pay.5fbao.com
@@ -751,6 +761,8 @@ DOMAIN,m.5tbiec.cn
 DOMAIN,z.5th.zone
 DOMAIN,ser.5tmovice.com
 DOMAIN,5wapp.com
+DOMAIN,shrek.6.cn
+DOMAIN,simba.6.cn
 DOMAIN,union.6.cn
 DOMAIN,602.com
 DOMAIN,60608787.com
@@ -761,6 +773,7 @@ DOMAIN,ppcds.60ssq.com
 DOMAIN,xzcds.60ssq.com
 DOMAIN,ee.60w3s.cn
 DOMAIN,61165.com
+DOMAIN,623c.cn
 DOMAIN,channel.63yx.cn
 DOMAIN,644446.com
 DOMAIN,64pay.com
@@ -821,10 +834,10 @@ DOMAIN,hollg8023.745c.cn
 DOMAIN,mtg.7477.com
 DOMAIN,ss.7477.com
 DOMAIN,tg.7477.com
-DOMAIN,a55euid.752faka.cn
 DOMAIN,7577.cc
 DOMAIN,75ww.com
 DOMAIN,7631.com
+DOMAIN,api.76aca206c0e2134956dc03c144fe7ad2.com
 DOMAIN,res1.76aca206c0e2134956dc03c144fe7ad2.com
 DOMAIN,77-club.com
 DOMAIN,adsense.7723.com
@@ -853,13 +866,12 @@ DOMAIN,m.7wx8f.cn
 DOMAIN,file.7youxi.com
 DOMAIN,game.7youxi.com
 DOMAIN,7zr.cn
+DOMAIN,a.80982.org
 DOMAIN,80vn.cn
-DOMAIN,l.811yx.com
 DOMAIN,m1.81312.com
 DOMAIN,8181zx.com
 DOMAIN,81bkkx81zd.com
 DOMAIN,81c.cn
-DOMAIN,0tdl.83084.com
 DOMAIN,8315.cn
 DOMAIN,83692.com
 DOMAIN,83yh88.com
@@ -983,7 +995,6 @@ DOMAIN,media.9game.cn
 DOMAIN,sdk.9game.cn
 DOMAIN,sdklog.9game.cn
 DOMAIN,sdkyymsg.9game.cn
-DOMAIN,9ics.cn
 DOMAIN,adsdk.9imobi.com
 DOMAIN,9k.com
 DOMAIN,9kff.com
@@ -1006,12 +1017,13 @@ DOMAIN,adxlog.9zas5.com
 DOMAIN,nrkfpt1.9zas5.com
 DOMAIN,nrkfpt2.9zas5.com
 DOMAIN,a0c77.com
+DOMAIN,a2pfs5k90i.com
 DOMAIN,api.a3733.com
-DOMAIN,a4xvv2g18l.com
+DOMAIN,a3p4.net
 DOMAIN,sdk.a79h.cn
 DOMAIN,aafanke.cc
+DOMAIN,sifa.aak7.cn
 DOMAIN,aaoffice.cn
-DOMAIN,aapz.com
 DOMAIN,business.aasdklaw.com
 DOMAIN,aaxdetect.com
 DOMAIN,cdn.ab365.com
@@ -1024,6 +1036,7 @@ DOMAIN,s.abcache.com
 DOMAIN,wx.abchina.com
 DOMAIN,pro.abctougu.cn
 DOMAIN,metrics.abercrombie.cn
+DOMAIN,smetrics.abercrombie.cn
 DOMAIN,abond.net
 DOMAIN,ac010.cn
 DOMAIN,log.accessflux.com
@@ -1099,7 +1112,6 @@ DOMAIN,m.adsdsu.cn
 DOMAIN,adservme.com
 DOMAIN,adseye.com
 DOMAIN,logrcv.adseyeservice.com
-DOMAIN,adsforindians.com
 DOMAIN,fnapi.adshishi.com
 DOMAIN,adsimg.s3.cn-northwest-1.amazonaws.com.cn
 DOMAIN,gz.adsl.cn
@@ -1260,6 +1272,7 @@ DOMAIN,akrwi.cn
 DOMAIN,akydw.com
 DOMAIN,tracker-prd.aldi.com.cn
 DOMAIN,apis.alenable.com
+DOMAIN,smetrics.alfalaval.cn
 DOMAIN,ali-vg-track.algogear.com
 DOMAIN,alisg-agg-track.algogear.com
 DOMAIN,fk-track.algogear.com
@@ -1476,6 +1489,8 @@ DOMAIN,ruikeja-mobileoffice.oss-cn-hangzhou.aliyuncs.com
 DOMAIN,ry8.oss-cn-shanghai.aliyuncs.com
 DOMAIN,sd17glass3es1s0pan.oss-us-west-1.aliyuncs.com
 DOMAIN,shaquevip.oss-cn-zhangjiakou.aliyuncs.com
+DOMAIN,shuixianry.oss-cn-shenzhen.aliyuncs.com
+DOMAIN,sogo-download.oss-cn-hongkong.aliyuncs.com
 DOMAIN,swwwxww.oss-cn-hangzhou.aliyuncs.com
 DOMAIN,tapad-platform.oss-cn-beijing.aliyuncs.com
 DOMAIN,tci.oss-ap-southeast-1.aliyuncs.com
@@ -1606,6 +1621,7 @@ DOMAIN,appgo.cn
 DOMAIN,feedbackws.fe.apple-dns.cn
 DOMAIN,metrics.fe.apple-dns.cn
 DOMAIN,appldnld.apple.com
+DOMAIN,cstat.apple.com
 DOMAIN,experiments.apple.com
 DOMAIN,iadsdk.apple.com
 DOMAIN,mesu.apple.com
@@ -1655,6 +1671,7 @@ DOMAIN,audioadx.com
 DOMAIN,somni.aussiespecialist.cn
 DOMAIN,omni.australia.cn
 DOMAIN,somni.australia.cn
+DOMAIN,so.auto999.cn
 DOMAIN,m.autobedo.com.cn
 DOMAIN,33.autohome.com.cn
 DOMAIN,activity.app.autohome.com.cn
@@ -1909,6 +1926,10 @@ DOMAIN,sestat.baidu.com
 DOMAIN,sfp.safe.baidu.com
 DOMAIN,shadu.baidu.com
 DOMAIN,share.baidu.com
+DOMAIN,sjh.baidu.com
+DOMAIN,sobar.baidu.com
+DOMAIN,sofire.baidu.com
+DOMAIN,sofire-dr.baidu.com
 DOMAIN,sp0.baidu.com
 DOMAIN,sp1.baidu.com
 DOMAIN,sp2.baidu.com
@@ -2084,6 +2105,7 @@ DOMAIN,mss0.bdstatic.com
 DOMAIN,nspt.bdstatic.com
 DOMAIN,pic.rmb.bdstatic.com
 DOMAIN,s.bdstatic.com
+DOMAIN,sofire.bdstatic.com
 DOMAIN,su.bdstatic.com
 DOMAIN,sv.bdstatic.com
 DOMAIN,youjia.bdstatic.com
@@ -2097,6 +2119,7 @@ DOMAIN,alldomain.fckfyu.com.a.bdydns.com
 DOMAIN,funimg.pddpic.com.a.bdydns.com
 DOMAIN,bear20.com
 DOMAIN,ad1.beareyes.com.cn
+DOMAIN,smetrics.beatsbydre.com.cn
 DOMAIN,beelife.top
 DOMAIN,hk.bei-min.cn
 DOMAIN,operate.bei-min.cn
@@ -2106,6 +2129,7 @@ DOMAIN,beigedi.com
 DOMAIN,ad.beihai365.com
 DOMAIN,beizi.biz
 DOMAIN,bendibao.com
+DOMAIN,smetrics.benefitcosmetics.com.cn
 DOMAIN,assp15cn2w.bensiea.com
 DOMAIN,assp1cn2w.bensiea.com
 DOMAIN,cpcn2.bensiea.com
@@ -2223,6 +2247,7 @@ DOMAIN,bllst.cn
 DOMAIN,blossomfx.cn
 DOMAIN,data.2ask.blue.com.hk
 DOMAIN,blueaff.com
+DOMAIN,social.blued.cn
 DOMAIN,gg.blueidea.com
 DOMAIN,bmcx.com
 DOMAIN,s3.bmp.ovh
@@ -2233,6 +2258,7 @@ DOMAIN,5k43dvwu.bnzvt.com
 DOMAIN,n6q9tvrw.bnzvt.com
 DOMAIN,bobo.com
 DOMAIN,w.bobocn.cn
+DOMAIN,smetrics.boehringer-ingelheim.cn
 DOMAIN,m.bogubogu.cn
 DOMAIN,click.bokecc.com
 DOMAIN,imedia.bokecc.com
@@ -2286,6 +2312,7 @@ DOMAIN,bid.buluken.com
 DOMAIN,burnercombustion.org.cn
 DOMAIN,lyftykpahggn.busss.cn
 DOMAIN,butou.cn
+DOMAIN,sdn2.buyusdt.me
 DOMAIN,bvmlt.top
 DOMAIN,bweqfmuy.shop
 DOMAIN,bwin2808.com
@@ -2294,9 +2321,9 @@ DOMAIN,ad.bwton.com
 DOMAIN,adimage.bwton.com
 DOMAIN,dlogs.bwton.com
 DOMAIN,bxsnews.com
-DOMAIN,analytics.izzi1m3i.bybanking.com
-DOMAIN,matomo.bybanking.com
-DOMAIN,plausible.bybanking.com
+DOMAIN,analytics1.bybanking.com
+DOMAIN,metrics.izzi1m3i.bybanking.com
+DOMAIN,posthog-izzi1m3i.bybanking.com
 DOMAIN,s3a.bytecdn.cn
 DOMAIN,lf-leads-fe-scm.bytecdn.com
 DOMAIN,unpkg.byted-static.com
@@ -2386,11 +2413,13 @@ DOMAIN,apollo.caixin.com
 DOMAIN,gg.caixin.com
 DOMAIN,logstat.caixin.com
 DOMAIN,promote.caixin.com
+DOMAIN,showimg.caixin.com
 DOMAIN,ad.caiyunapp.com
 DOMAIN,meteorology.caiyuncdn.com
 DOMAIN,api.callget.cn
 DOMAIN,httpdns.calorietech.com
 DOMAIN,metrics.calvinklein.cn
+DOMAIN,smetrics.calvinklein.cn
 DOMAIN,camelee.cn
 DOMAIN,applog.camera360.com
 DOMAIN,collect.camera360.com
@@ -2415,6 +2444,7 @@ DOMAIN,cashtoutiao.com
 DOMAIN,super.cat898.com
 DOMAIN,tracking.cat898.com
 DOMAIN,prodapi.catwj.com.cn
+DOMAIN,caziww.shop
 DOMAIN,cb07whvmx.com
 DOMAIN,cbh.hl.cn
 DOMAIN,cbhdmir.cn
@@ -2443,7 +2473,9 @@ DOMAIN,m.cdbfb.net
 DOMAIN,miguvideo.cdbfb.net
 DOMAIN,cdkuaidai.com
 DOMAIN,s.cdluyi.cn
+DOMAIN,sjrank.cdluyi.cn
 DOMAIN,www1.cdluyi.cn
+DOMAIN,cstat.cdn-apple.com
 DOMAIN,updates-http.cdn-apple.com
 DOMAIN,business-ad.cdn-go.cn
 DOMAIN,gamer.cdn-go.cn
@@ -2556,6 +2588,8 @@ DOMAIN,tvuser-ch.cedock.com
 DOMAIN,stats.centbrowser.cn
 DOMAIN,cftcredit.com
 DOMAIN,update.cg100iii.com
+DOMAIN,cgcg01010ht.com
+DOMAIN,cgcg01060ht.com
 DOMAIN,mvp.cgdeuvip.com
 DOMAIN,cgigc.com.cn
 DOMAIN,chabeihu.hl.cn
@@ -2631,7 +2665,6 @@ DOMAIN,analytics.webproxy.idc.chinamobile.com
 DOMAIN,app.m.zj.chinamobile.com
 DOMAIN,adq.chinaso.com
 DOMAIN,ads.chinaums.com
-DOMAIN,a2put.chinaz.com
 DOMAIN,ip.chinaz.com
 DOMAIN,stats.chinaz.com
 DOMAIN,chinazmob.com
@@ -2657,6 +2690,7 @@ DOMAIN,hpplay.cdn.cibn.cc
 DOMAIN,metrics.citi.cn
 DOMAIN,metrics.citi.com.cn
 DOMAIN,metrics.citibank.cn
+DOMAIN,smetrics.citibank.cn
 DOMAIN,metrics.citibank.com.cn
 DOMAIN,tracker.citicsinfo.com
 DOMAIN,cityhuitech.com
@@ -2745,6 +2779,7 @@ DOMAIN,pic.cnmo-img.com.cn
 DOMAIN,icon.cnmo.com
 DOMAIN,js.cnmo.com
 DOMAIN,webcert.cnmstl.net
+DOMAIN,smuc.cnnfootballclub.com
 DOMAIN,cnnic.cn
 DOMAIN,cnnic.net
 DOMAIN,adi.cnool.net
@@ -2779,6 +2814,7 @@ DOMAIN,cobitoy.com
 DOMAIN,coco988.cn
 DOMAIN,code222.com
 DOMAIN,codenow.cn
+DOMAIN,1.codesdq.com
 DOMAIN,codesoftchina.com
 DOMAIN,reportwest-midas.codmwest.com
 DOMAIN,imageads.codoon.com
@@ -2798,6 +2834,7 @@ DOMAIN,log-eap-in.coloros.com
 DOMAIN,log-eap-sg.coloros.com
 DOMAIN,moa-upload-online.coloros.com
 DOMAIN,moa-upload-online-in.coloros.com
+DOMAIN,smartcard.apps.coloros.com
 DOMAIN,com5.com.cn
 DOMAIN,m.comberry.cn
 DOMAIN,comfylink.com
@@ -2870,6 +2907,7 @@ DOMAIN,kunpeng.csdn.net
 DOMAIN,kunyu.csdn.net
 DOMAIN,live.csdn.net
 DOMAIN,medal.blog.csdn.net
+DOMAIN,silkroad.csdn.net
 DOMAIN,statistic.csdn.net
 DOMAIN,zhannei-dm.csdn.net
 DOMAIN,kunpeng-sc.csdnimg.cn
@@ -2887,6 +2925,7 @@ DOMAIN,tyyall.gp2install.w150e.com.ctadns.cn
 DOMAIN,uqaswxey.pelcxxw.com.ctadns.cn
 DOMAIN,ctags.cn
 DOMAIN,ads-marketing-vivofs.vivo.com.cn.ctdns.cn
+DOMAIN,vhs.wwstat.com.ctdns.cn
 DOMAIN,doubleclick.ctfile.com
 DOMAIN,mydisplay.ctfile.com
 DOMAIN,ctjpqg.cn
@@ -2939,7 +2978,6 @@ DOMAIN,ggjs.d17.cc
 DOMAIN,d48paxyhx.com
 DOMAIN,wx.d4t.cn
 DOMAIN,d5092moci.com
-DOMAIN,d60o7fh4h.cc
 DOMAIN,d6883.com
 DOMAIN,m.d6s2pn5t.cn
 DOMAIN,d9836.com
@@ -3037,6 +3075,7 @@ DOMAIN,httpdns.platform.dbankcloud.com
 DOMAIN,huashan-datahub-drcn.emui.dbankcloud.com
 DOMAIN,logservice-dra.platform.dbankcloud.com
 DOMAIN,logservice-dre.platform.dbankcloud.com
+DOMAIN,logservice1.dbankcloud.com
 DOMAIN,metrics-dra.dt.dbankcloud.com
 DOMAIN,metrics-dre.dt.dbankcloud.com
 DOMAIN,metrics1-drcn.dt.dbankcloud.com
@@ -3050,12 +3089,14 @@ DOMAIN,dnkeeper-drru.platform.dbankcloud.ru
 DOMAIN,events-drru.op.dbankcloud.ru
 DOMAIN,grs-iot.platform.dbankcloud.ru
 DOMAIN,grs-pub.platform.dbankcloud.ru
+DOMAIN,0001-metrics1-data-hicloud-com.geac.dbankedge.cn
 DOMAIN,0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 DOMAIN,0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 DOMAIN,adx-dra-op-dbankcloud-com-dra.appacc.dbankedge.cn
 DOMAIN,adx-dra-op-dbankcloud-com-dra.edge.dbankedge.cn
 DOMAIN,adx-dra-op-dbankcloud-com-dra.region.dbankedge.cn
 DOMAIN,adx-dra-op-hicloud-com-dra.appacc.dbankedge.cn
+DOMAIN,adx-dra-op-hicloud-com-dra.edge.dbankedge.cn
 DOMAIN,adx-dra-op-hicloud-com-dra.region.dbankedge.cn
 DOMAIN,events-dra-op-dbankcloud-cn-dra.appacc.dbankedge.cn
 DOMAIN,events-dra-op-dbankcloud-cn-dra.region.dbankedge.cn
@@ -3074,7 +3115,9 @@ DOMAIN,grs-dbankcloud-com-dre.appacc-region.dbankedge.cn
 DOMAIN,grs-dbankcloud-com-dre.region.dbankedge.cn
 DOMAIN,hisearch-dra-dt-dbankcloud-com-dra.appacc.dbankedge.cn
 DOMAIN,hisearch-dra-dt-dbankcloud-com-dra.appacc-region.dbankedge.cn
+DOMAIN,metrics1-data-hicloud-com.ge.dbankedge.cn
 DOMAIN,metrics1-data-hicloud-com.gere.dbankedge.cn
+DOMAIN,metrics1-drcn-dt-dbankcloud-cn.ge.dbankedge.cn
 DOMAIN,metrics1-drcn-dt-dbankcloud-cn.gere.dbankedge.cn
 DOMAIN,adx-dre-op-hicloud-com-dre.appacc.dbankedge.net
 DOMAIN,api5-normal-sinfonlineb.dcarapi.com
@@ -3274,7 +3317,6 @@ DOMAIN,xtyj.lmdbw.com.pages.dnsoe5.com
 DOMAIN,pdns.dnspod.cn
 DOMAIN,2481d401.gjuzgsa.com.cdn.dnsv1.com
 DOMAIN,4fd174f9.tx1.amoywine.com.cdn.dnsv1.com
-DOMAIN,a48162d8.tyzjstzx.cn.cdn.dnsv1.com
 DOMAIN,b9731fb0.openinstalls.net.cdn.dnsv1.com
 DOMAIN,beacon.cdn.qq.com.cdn.dnsv1.com
 DOMAIN,c09735c0.htsc.xn--jc2a749bpa.com.cdn.dnsv1.com
@@ -3393,6 +3435,7 @@ DOMAIN,down-fj.trafficmanager.net
 DOMAIN,downza.cn
 DOMAIN,bigdata.downza.com
 DOMAIN,res.doyea.cn
+DOMAIN,s.doyo.cn
 DOMAIN,dpurl.cn
 DOMAIN,daqi.dqapi.cn
 DOMAIN,ld.dqapi.cn
@@ -3551,7 +3594,6 @@ DOMAIN,ee99654712225.com
 DOMAIN,ee99678923512.com
 DOMAIN,zxz.eeaabb.top
 DOMAIN,eeeqi.cn
-DOMAIN,ad.eepw.com.cn
 DOMAIN,metrics.ef.com.cn
 DOMAIN,ab.efjkva.com
 DOMAIN,efusc.com
@@ -3576,6 +3618,7 @@ DOMAIN,h-adashx.ut.ele.me
 DOMAIN,advert-server.elecfans.com
 DOMAIN,www1.elecfans.com
 DOMAIN,elemecdn.com
+DOMAIN,smetrics.element14.cn
 DOMAIN,target.element14.cn
 DOMAIN,dp-collect.elementagames.com
 DOMAIN,log.elementagames.com
@@ -3622,7 +3665,6 @@ DOMAIN,xjkf1.esszqw.com
 DOMAIN,xjkf3.esszqw.com
 DOMAIN,xjkf7.esszqw.com
 DOMAIN,eteun.cn
-DOMAIN,ethan.wang
 DOMAIN,ad.etnetchina.cn
 DOMAIN,etoolads.cn
 DOMAIN,etoote.com
@@ -3639,6 +3681,7 @@ DOMAIN,evewan.com
 DOMAIN,g.x.evolife.cn
 DOMAIN,evoqueebikeshop.shop
 DOMAIN,mt0348134492.evpfiiq.cn
+DOMAIN,ewclqe.shop
 DOMAIN,a.exam58.com
 DOMAIN,drovs.excelliance.cn
 DOMAIN,reg.expolifestyle.com
@@ -3731,6 +3774,7 @@ DOMAIN,zjkshajm-jopjrtiskd.cn-zhangjiakou.fcapp.run
 DOMAIN,zjkspbjm-gioluvvsqj.cn-zhangjiakou.fcapp.run
 DOMAIN,znhwzima-cmcivoowkr.cn-shenzhen.fcapp.run
 DOMAIN,adtarget.fcbarcelona.cn
+DOMAIN,smetrics.fcbarcelona.cn
 DOMAIN,dsp.fcbox.com
 DOMAIN,hugelog.fcbox.com
 DOMAIN,fccxgjg.com
@@ -3830,6 +3874,8 @@ DOMAIN,fonts.googleapis.com
 DOMAIN,fopsl.cn
 DOMAIN,hsld271.forceffort.top
 DOMAIN,metrics.ford.com
+DOMAIN,smetrics.ford.com
+DOMAIN,smetrics.sandbox.ford.com
 DOMAIN,3zmb53.fordmodels.cn
 DOMAIN,forestseasons.com.cn
 DOMAIN,formedsglobal.shop
@@ -3887,6 +3933,7 @@ DOMAIN,dd1.freep.cn
 DOMAIN,dd2.freep.cn
 DOMAIN,frj8.cn
 DOMAIN,cfdf45241688118004.frmzzjp.cn
+DOMAIN,smetrics.frontline.com.cn
 DOMAIN,frp8r3le9c.com
 DOMAIN,frqzio.cn
 DOMAIN,fsjjrbz.cn
@@ -3927,8 +3974,10 @@ DOMAIN,fxltsbl.com
 DOMAIN,uxaz.fxnfk.cn
 DOMAIN,fy14.cn
 DOMAIN,nr.fymc.space
+DOMAIN,fzeyvg.shop
 DOMAIN,fzqfoil.cn
 DOMAIN,nb.fzyyjy.cn
+DOMAIN,simulatelab-datasink.fzzixun.com
 DOMAIN,router.g263.com
 DOMAIN,kcc.g31hc.cn
 DOMAIN,g4z8712756.com
@@ -4108,6 +4157,7 @@ DOMAIN,push.gifshow.com
 DOMAIN,push3.gifshow.com
 DOMAIN,sec-cdn.gifshow.com
 DOMAIN,sf2018-api.gifshow.com
+DOMAIN,slink.gifshow.com
 DOMAIN,style-browse-openapi.test.gifshow.com
 DOMAIN,ulog.gifshow.com
 DOMAIN,ulog-hb1az2.v4.gifshow.com
@@ -4155,6 +4205,7 @@ DOMAIN,puma-api.ptqy.gitv.tv
 DOMAIN,sdk-cache.video.ptqy.gitv.tv
 DOMAIN,sdk.ptqy.gitv.tv
 DOMAIN,serv.vip.ptqy.gitv.tv
+DOMAIN,si.ptqy.gitv.tv
 DOMAIN,static.dns.ptqy.gitv.tv
 DOMAIN,static.ptqy.gitv.tv
 DOMAIN,store.ptqy.gitv.tv
@@ -4189,6 +4240,7 @@ DOMAIN,mobile-electronics.edm.globalsources.com
 DOMAIN,mobile.tradeshow.globalsources.com
 DOMAIN,premierbuyer.edm.globalsources.com
 DOMAIN,sentry.globalsources.com
+DOMAIN,smkt.edm.globalsources.com
 DOMAIN,summit.edm.globalsources.com
 DOMAIN,techgifts.tradeshow.globalsources.com
 DOMAIN,tradeshow.edm.globalsources.com
@@ -4207,6 +4259,7 @@ DOMAIN,i1.go2yd.com
 DOMAIN,lx-upload-log.go2yd.com
 DOMAIN,o.go2yd.com
 DOMAIN,rl.go2yd.com
+DOMAIN,si1.go2yd.com
 DOMAIN,web-track.go2yd.com
 DOMAIN,godloveme.cn
 DOMAIN,goforandroid.com
@@ -4256,6 +4309,7 @@ DOMAIN,apm.gotokeep.com
 DOMAIN,kad.gotokeep.com
 DOMAIN,cm.goumaoyuanny.com
 DOMAIN,mn.goumaoyuanny.com
+DOMAIN,skn.goumaoyuanny.com
 DOMAIN,gouzhibao.cn
 DOMAIN,govkunming.cn
 DOMAIN,gov.govwza.cn
@@ -4357,6 +4411,8 @@ DOMAIN,ir-sdk.guardease.com
 DOMAIN,ares.guazi.com
 DOMAIN,growth-tracker.guazi.com
 DOMAIN,sempage.guazi.com
+DOMAIN,shuzilm-android.guazi.com
+DOMAIN,shuzilm-android-uni.guazi.com
 DOMAIN,ldy.gudegame.net
 DOMAIN,source.gudegame.net
 DOMAIN,gugulonger.cn
@@ -4388,6 +4444,8 @@ DOMAIN,gxhzv.cn
 DOMAIN,gxtvu.com.cn
 DOMAIN,gxzg.org.cn
 DOMAIN,hm-tjj.gycss.cn
+DOMAIN,sm-api.gycss.cn
+DOMAIN,sm-static.gycss.cn
 DOMAIN,vypfw.gyxbw.cn
 DOMAIN,gz-data.com
 DOMAIN,apiapm.gz4399.com
@@ -4634,6 +4692,7 @@ DOMAIN,hiecheimaetu.com
 DOMAIN,higame123.com
 DOMAIN,apm-ap.yun.hihonor.com
 DOMAIN,apm-eu.yun.hihonor.com
+DOMAIN,apm-fr.yun.hihonor.com
 DOMAIN,apm-ru.yun.hihonor.com
 DOMAIN,apm-sg.yun.hihonor.com
 DOMAIN,apm.yun.hihonor.com
@@ -4730,6 +4789,7 @@ DOMAIN,hjgen.cn
 DOMAIN,hjpqt.cn
 DOMAIN,hkhfg.cn
 DOMAIN,hkt.kim
+DOMAIN,live-api.hktvmall.com
 DOMAIN,hktyp.cn
 DOMAIN,hld9.cn
 DOMAIN,hljbys.org.cn
@@ -4760,6 +4820,7 @@ DOMAIN,dh.holaworld.cn
 DOMAIN,dr.holaworld.cn
 DOMAIN,st.holaworld.cn
 DOMAIN,metrics.hollisterco.cn
+DOMAIN,smetrics.hollisterco.cn
 DOMAIN,bd1.home8080.cn
 DOMAIN,bd2.home8080.cn
 DOMAIN,log.homestyler.com
@@ -4816,6 +4877,7 @@ DOMAIN,g.hsw.cn
 DOMAIN,ht55.cn
 DOMAIN,htftds.com
 DOMAIN,htggcy.com
+DOMAIN,htkhyq.shop
 DOMAIN,htpm.com.cn
 DOMAIN,jklhgfg.htst273h.com
 DOMAIN,httpdns.pro
@@ -4880,6 +4942,7 @@ DOMAIN,uba.huaweicloud.com
 DOMAIN,kdl.huaxinsp.cn
 DOMAIN,huayi.top
 DOMAIN,huayiav.cn
+DOMAIN,snssdk.huazhu.com
 DOMAIN,league-admin.huazhuanapp.com
 DOMAIN,ad.huazirc.com
 DOMAIN,inner-hw.huazirc.com
@@ -5009,6 +5072,7 @@ DOMAIN,info.iciba.com
 DOMAIN,report.iciba.com
 DOMAIN,report2.iciba.com
 DOMAIN,ads.icloseli.cn
+DOMAIN,feedbackws.icloud.com.cn
 DOMAIN,iconworkshop.cn
 DOMAIN,file.icve.com.cn
 DOMAIN,id6.me
@@ -5084,12 +5148,11 @@ DOMAIN,api.ijunhai.com
 DOMAIN,res.ijunhai.com
 DOMAIN,e.ik20nd.cn
 DOMAIN,m.ik20nd.cn
-DOMAIN,a3.ikafan.com
-DOMAIN,a4.ikafan.com
 DOMAIN,www.ikesepsckslp.cn
 DOMAIN,posthog.ikuai8.com
-DOMAIN,static.ilclock.com
+DOMAIN,smetrics.illumina.com.cn
 DOMAIN,metrics.ilovematlab.cn
+DOMAIN,smetrics.ilovematlab.cn
 DOMAIN,imageter.com
 DOMAIN,imazingchina.com
 DOMAIN,log-h5.imdada.cn
@@ -5108,6 +5171,7 @@ DOMAIN,live-api.immomo.com
 DOMAIN,paas-push-api.immomo.com
 DOMAIN,paas-push-api-log.immomo.com
 DOMAIN,schedule-media.immomo.com
+DOMAIN,sla-media.immomo.com
 DOMAIN,atb-stats-api.imolive.tv
 DOMAIN,imop.com
 DOMAIN,m.imusic.cn
@@ -5147,6 +5211,7 @@ DOMAIN,instreet.cn
 DOMAIN,cane.intel.cn
 DOMAIN,dogo.intel.cn
 DOMAIN,intely.cn
+DOMAIN,smetrics.marketing.interact-lighting.com.cn
 DOMAIN,ads.inteyun.cn
 DOMAIN,csbase-sentry-aws-online.intsig.net
 DOMAIN,inveno.com
@@ -5231,6 +5296,7 @@ DOMAIN,qosp.iqiyi.com
 DOMAIN,scs-x.iqiyi.com
 DOMAIN,search.video.iqiyi.com
 DOMAIN,serv.vip.iqiyi.com
+DOMAIN,sns-paopao.iqiyi.com
 DOMAIN,sports.iqiyi.com
 DOMAIN,static-d.iqiyi.com
 DOMAIN,static-s.iqiyi.com
@@ -5331,7 +5397,6 @@ DOMAIN,jab88.com
 DOMAIN,jaccsz.com
 DOMAIN,eventlog.jackpot.de
 DOMAIN,s.jandan.com
-DOMAIN,a3.jandan.net
 DOMAIN,b3.jandan.net
 DOMAIN,japheth.com.cn
 DOMAIN,japps.cn
@@ -5393,6 +5458,9 @@ DOMAIN,qdsdk.jd.com
 DOMAIN,sdkfp.jd.com
 DOMAIN,sgm-w.jd.com
 DOMAIN,sh.jd.com
+DOMAIN,skclick.jd.com
+DOMAIN,skdisplay.jd.com
+DOMAIN,smartopen.jd.com
 DOMAIN,stat.m.jd.com
 DOMAIN,tcd-log.m.jd.com
 DOMAIN,u-x.jd.com
@@ -5458,6 +5526,7 @@ DOMAIN,fasthuyitool.jidiandian.cn
 DOMAIN,huyitool.jidiandian.cn
 DOMAIN,jieanguoji.com
 DOMAIN,jiedaibao.com
+DOMAIN,soft.jiegeng.com
 DOMAIN,jiehunmishu.com
 DOMAIN,ad.jiemian.com
 DOMAIN,jiezibook.cn
@@ -5513,7 +5582,6 @@ DOMAIN,v.jntxst.cn
 DOMAIN,jt.jnydyfd.com
 DOMAIN,tp.jnydyfd.com
 DOMAIN,jnyngg.cn
-DOMAIN,job592.com
 DOMAIN,bd3.jobui.com
 DOMAIN,hiorange1.jobui.com
 DOMAIN,yqg.jobui.com
@@ -5540,6 +5608,7 @@ DOMAIN,jshbbs.cn
 DOMAIN,buocoanhyferyv.jsjmgygs.com
 DOMAIN,jsmxkj.com
 DOMAIN,jspcdn.cn
+DOMAIN,countly.jspp.com
 DOMAIN,fpb1.jsq886.com
 DOMAIN,jstm2m.cn
 DOMAIN,jsxqhr.com
@@ -5608,6 +5677,7 @@ DOMAIN,ad.k98y.cn
 DOMAIN,k9o.cn
 DOMAIN,log.kaayun.com
 DOMAIN,wp.kaboss.cn
+DOMAIN,kabviy.shop
 DOMAIN,ds1.kaijia.com
 DOMAIN,sdk.kaijia.com
 DOMAIN,kaikai168.cn
@@ -5621,6 +5691,7 @@ DOMAIN,chat-platform-open.kakamobi.cn
 DOMAIN,jiaxiao-awd.kakamobi.cn
 DOMAIN,scs.kakamobi.cn
 DOMAIN,short-video.kakamobi.cn
+DOMAIN,smart-789.kakamobi.cn
 DOMAIN,swallow.kakamobi.cn
 DOMAIN,js.kalvinbg.cn
 DOMAIN,kandel.cn
@@ -5632,6 +5703,7 @@ DOMAIN,dm.kantsuu.com
 DOMAIN,kanuomei.com
 DOMAIN,download.kaobeitu.com
 DOMAIN,kaoyan365.cn
+DOMAIN,smetrics.karcher.cn
 DOMAIN,bee.kascend.com
 DOMAIN,kashichang.cn
 DOMAIN,oss.kazhifu.com
@@ -5687,6 +5759,7 @@ DOMAIN,service-api.kingsoft-office-service.com
 DOMAIN,up.wps.kingsoft.com
 DOMAIN,kinleung.cn
 DOMAIN,metrics.kioxia.com.cn
+DOMAIN,smetrics.kioxia.com.cn
 DOMAIN,kissfang.cn
 DOMAIN,kivo.fun
 DOMAIN,umami.kiz.ac.cn
@@ -5738,6 +5811,7 @@ DOMAIN,kswk.kol.top
 DOMAIN,kolisfmy.shop
 DOMAIN,info.kollmorgen.cn
 DOMAIN,dpi.networkorder.komect.com
+DOMAIN,smetrics.kone.cn
 DOMAIN,adsmart.konka.com
 DOMAIN,sdkapi.kookong.com
 DOMAIN,koolearn.com
@@ -5763,6 +5837,7 @@ DOMAIN,lf6-imcloud-file-sign.bytetos.com.download.ks-cdn.com
 DOMAIN,meawn5.innittapp.com.download.ks-cdn.com
 DOMAIN,p3yw7u.innittapp.com.download.ks-cdn.com
 DOMAIN,config-p2p-other.vcloud.ks-live.com
+DOMAIN,slb-p2p.vcloud.ks-live.com
 DOMAIN,ksapisrv.com
 DOMAIN,jsd.v3-otschedule.ksc-test.com
 DOMAIN,jxedtpartner.ksedt.com
@@ -5833,6 +5908,7 @@ DOMAIN,multi-az-ad.kuaishou.com
 DOMAIN,pay.ssl.kuaishou.com
 DOMAIN,promotion-partner.kuaishou.com
 DOMAIN,sentry.kuaishou.com
+DOMAIN,sixinpic.kuaishou.com
 DOMAIN,special.m.kuaishou.com
 DOMAIN,traffic-monitor.kuaishou.com
 DOMAIN,ug-fission.kuaishou.com
@@ -5922,6 +5998,9 @@ DOMAIN,sdn.kugou.com
 DOMAIN,searchrecommend.kugou.com
 DOMAIN,sentry.kugou.com
 DOMAIN,serveraddr.service.kugou.com
+DOMAIN,singerimg.kugou.com
+DOMAIN,singerimgretry.kugou.com
+DOMAIN,softstart.kugou.com
 DOMAIN,splashimgbssdl.yun.kugou.com
 DOMAIN,splashimgretrybssdl.cloud.kugou.com
 DOMAIN,tj.kugou.com
@@ -6329,6 +6408,7 @@ DOMAIN,luping.net.cn
 DOMAIN,luyouxia.net
 DOMAIN,lvxingxian.cn
 DOMAIN,lw6.cn
+DOMAIN,lwdrdu.shop
 DOMAIN,lwfw88.cn
 DOMAIN,lwlqsgr.cn
 DOMAIN,log.lxjjkj.com
@@ -6394,6 +6474,7 @@ DOMAIN,markiapp.com
 DOMAIN,sdk.markmedia.com.cn
 DOMAIN,api3.matangame.com
 DOMAIN,metrics.mathworks.cn
+DOMAIN,smetrics.mathworks.cn
 DOMAIN,max3d.cc
 DOMAIN,maxreturn.cn
 DOMAIN,mm.maxthon.cn
@@ -6588,6 +6669,7 @@ DOMAIN,sa.tv.global.mi.com
 DOMAIN,sdk-anti-addiction.g.mi.com
 DOMAIN,se.tv.global.mi.com
 DOMAIN,sentry.d.mi.com
+DOMAIN,sk.tv.global.mi.com
 DOMAIN,stat.youpin.mi.com
 DOMAIN,th.tv.global.mi.com
 DOMAIN,tk.d.mi.com
@@ -6674,6 +6756,7 @@ DOMAIN,adv.l7.34.sec.miui.com
 DOMAIN,adv.sec.miui.com
 DOMAIN,adv.sec.intl.miui.com
 DOMAIN,ams-howl.api.intl.miui.com
+DOMAIN,analytics.ff.avast.sec.miui.com
 DOMAIN,api-ipv4.browser.miui.com
 DOMAIN,api-rec.stellar.intl.miui.com
 DOMAIN,api.accelerator.intl.miui.com
@@ -6749,6 +6832,7 @@ DOMAIN,r.browser.miui.com
 DOMAIN,r.browser.intl.miui.com
 DOMAIN,reader.browser.miui.com
 DOMAIN,security.browser.miui.com
+DOMAIN,sentry.sec.miui.com
 DOMAIN,sgp-howl.api.intl.miui.com
 DOMAIN,srv.greenguard.sec.miui.com
 DOMAIN,stat.miui.com
@@ -6813,6 +6897,7 @@ DOMAIN,logd.api.moji.com
 DOMAIN,lvwhw.moji.com
 DOMAIN,oss4bpc.moji.com
 DOMAIN,oss4liview.moji.com
+DOMAIN,sns.api.moji.com
 DOMAIN,stat.moji.com
 DOMAIN,uupt.api.moji.com
 DOMAIN,vdo.api.moji.com
@@ -6922,8 +7007,11 @@ DOMAIN,nsp-logservice-hiview-p05-dra.obs.ap-southeast-3.myhuaweicloud.com
 DOMAIN,nsp-logservice-hiview-p06-dra.obs.ap-southeast-3.myhuaweicloud.com
 DOMAIN,nsp-logservice-hiview-p07-dra.obs.ap-southeast-3.myhuaweicloud.com
 DOMAIN,nsp-logservice-hiview-p08-dra.obs.ap-southeast-3.myhuaweicloud.com
+DOMAIN,nsp-logservice-hiview-p40-drcn.obs.cn-north-2.myhuaweicloud.com
+DOMAIN,nsp-logservice-hiview-p41-drcn.obs.cn-north-2.myhuaweicloud.com
 DOMAIN,nsp-logservice-hiview-p43-drcn.obs.cn-north-2.myhuaweicloud.com
 DOMAIN,nsp-logservice-hiview-p50-drcn.obs.cn-north-2.myhuaweicloud.com
+DOMAIN,nsp-logservice-weardevice-p42-drcn.obs.cn-north-2.myhuaweicloud.com
 DOMAIN,nsp-logservice-weardevice-p51-drcn.obs.cn-north-2.myhuaweicloud.com
 DOMAIN,t7qmlfbt1hn9.obs.cn-north-1.myhuaweicloud.com
 DOMAIN,myhug.cn
@@ -7071,6 +7159,8 @@ DOMAIN,sentry.netease.com
 DOMAIN,sentry.epay.ntes53.netease.com
 DOMAIN,sentry2.lx.netease.com
 DOMAIN,shark-tracer.netease.com
+DOMAIN,sigma-agentlog-mumusdk.proxima.nie.netease.com
+DOMAIN,silk.lx.netease.com
 DOMAIN,statis.push.netease.com
 DOMAIN,study-image.nos.netease.com
 DOMAIN,vmonitor.ws.netease.com
@@ -7143,7 +7233,6 @@ DOMAIN,nryqr.cn
 DOMAIN,c.ns8d.com
 DOMAIN,ntfsformac.cc
 DOMAIN,ntfsformac.cn
-DOMAIN,2.android.pool.ntp.org
 DOMAIN,m3ukb6sy0p.ntpeovv.cn
 DOMAIN,ntu6.cn
 DOMAIN,log.ntyy888.com
@@ -7205,9 +7294,11 @@ DOMAIN,oneapm.com
 DOMAIN,oneliner.cn
 DOMAIN,click.oneplus.cn
 DOMAIN,apaff.oneplus.com
+DOMAIN,uc-track-ru.oneplus.com
 DOMAIN,open.oneplus.net
 DOMAIN,data-ads.oneplusmobile.com
 DOMAIN,natdetection.onethingpcs.com
+DOMAIN,sms-account-box.onethingpcs.com
 DOMAIN,adm.oneway.mobi
 DOMAIN,ads.oneway.mobi
 DOMAIN,ag-tk.oneway.mobi
@@ -7270,6 +7361,7 @@ DOMAIN,img.oraohui.cn
 DOMAIN,activity.sunlogin.oray.com
 DOMAIN,hsk-api.oray.com
 DOMAIN,hsk-api-v2.oray.com
+DOMAIN,sl-log.oray.net
 DOMAIN,orcaslicer.cn
 DOMAIN,www.ordedr.com
 DOMAIN,os22.cn
@@ -7384,6 +7476,7 @@ DOMAIN,pepsico.com.cn
 DOMAIN,pfhub.petitfute.cn
 DOMAIN,pexnjio.cn
 DOMAIN,pg88.cn
+DOMAIN,smetrics.marketing.lighting.philips.com.cn
 DOMAIN,phire.cn
 DOMAIN,h5.phone-card.cn
 DOMAIN,photozoomchina.com
@@ -7525,6 +7618,7 @@ DOMAIN,pusidun.cn
 DOMAIN,pusure.com
 DOMAIN,20251217.pvdxy.com
 DOMAIN,bugly.cros.wr.pvp.net
+DOMAIN,smetrics.pwccn.com
 DOMAIN,target.pwccn.com
 DOMAIN,e.px69z.cn
 DOMAIN,m.px69z.cn
@@ -7623,6 +7717,7 @@ DOMAIN,res.qiguoread.com
 DOMAIN,haostat.qihoo.com
 DOMAIN,js.passport.qihucdn.com
 DOMAIN,sdp.qihucdn.com
+DOMAIN,sjws.ssl.qihucdn.com
 DOMAIN,updateleak.qihucdn.com
 DOMAIN,appi.qijizuopin.com
 DOMAIN,qijpaih.cn
@@ -8036,6 +8131,10 @@ DOMAIN,services.xiangji.qq.com
 DOMAIN,setting.snswin.qq.com
 DOMAIN,sh.preview.ftn.qq.com
 DOMAIN,short.weixin.qq.com
+DOMAIN,show-msgch.qq.com
+DOMAIN,sngapm.qq.com
+DOMAIN,sngmta.qq.com
+DOMAIN,snowflake.qq.com
 DOMAIN,soup.v.qq.com
 DOMAIN,spark-static.gamecenter.qq.com
 DOMAIN,sqsh.3g.qq.com
@@ -8309,7 +8408,6 @@ DOMAIN,r6g.cn
 DOMAIN,r7j.cn
 DOMAIN,c.r9uqp.cn
 DOMAIN,a2.rabbitpre.com
-DOMAIN,data-ee807be806.radiokw.de
 DOMAIN,inscname1.rae8438syt.com
 DOMAIN,raeqqe.cn
 DOMAIN,p.raidmedia.com.cn
@@ -8333,6 +8431,8 @@ DOMAIN,iot-eu-logser.realme.com
 DOMAIN,iot-in-logser.realme.com
 DOMAIN,iot-logser.realme.com
 DOMAIN,sentry.realme.net
+DOMAIN,adx-ads.realmemobile.com
+DOMAIN,adx-in-ads.realmemobile.com
 DOMAIN,bdapi-ads.realmemobile.com
 DOMAIN,bdapi-in-ads.realmemobile.com
 DOMAIN,data-ads.realmemobile.com
@@ -8344,6 +8444,7 @@ DOMAIN,a8cv.jp.redodopower.com
 DOMAIN,api.redx.vip
 DOMAIN,images.response.reedexpo.com.cn
 DOMAIN,news.reedexpo.com.cn
+DOMAIN,solutions.refinitiv.cn
 DOMAIN,relish.com.cn
 DOMAIN,www2.info.renesas.cn
 DOMAIN,ebp.renren.com
@@ -8376,6 +8477,7 @@ DOMAIN,crash.rnote.com
 DOMAIN,tags.roberthalf.cn
 DOMAIN,a.rohde-schwarz.com.cn
 DOMAIN,metrics.rolex.cn
+DOMAIN,smetrics.rolex.cn
 DOMAIN,dualstack-collection.rong-edge.com
 DOMAIN,stats.rong-edge.com
 DOMAIN,rong360.com
@@ -8401,7 +8503,6 @@ DOMAIN,sensorsdata.ruguoapp.com
 DOMAIN,rumt-sg.com
 DOMAIN,rumt-zh.com
 DOMAIN,abc.ruodian360.com
-DOMAIN,3pgapi1.ruyishangcheng.top
 DOMAIN,rvbztg.cn
 DOMAIN,rvzlobj.cn
 DOMAIN,rwpt.top
@@ -8425,6 +8526,7 @@ DOMAIN,404.safedog.cn
 DOMAIN,saitef.cn
 DOMAIN,salussaunasonline.shop
 DOMAIN,cn-api.mcsvc.samsung.com.cn
+DOMAIN,smetrics.samsung.com.cn
 DOMAIN,samsungeshop.com.cn
 DOMAIN,analytics-api.samsunghealthcn.com
 DOMAIN,biz5.sandai.net
@@ -8583,6 +8685,7 @@ DOMAIN,ks.shijiaostudy.com
 DOMAIN,shilian168.cn
 DOMAIN,shinedaily.cn
 DOMAIN,ocpc-api.shinet.cn
+DOMAIN,shua-music.shinet.cn
 DOMAIN,metrics-v1.shiyue.com
 DOMAIN,ad-pool.shiyuegame.com
 DOMAIN,name.shkuiying.com
@@ -8590,9 +8693,12 @@ DOMAIN,ad.shobo.cn
 DOMAIN,1.shopit.cn
 DOMAIN,sentry.shoplazza.com
 DOMAIN,shopmaxusersatzteile.shop
+DOMAIN,shoppkk.com
+DOMAIN,shoujiawang.cn
 DOMAIN,ads-shopping.shouqianba.com
 DOMAIN,d1.showself.com
 DOMAIN,colllog.shrkar.com
+DOMAIN,shrobotics.cn
 DOMAIN,res.shryou.com
 DOMAIN,cloud.shtac.cn
 DOMAIN,1178.shucong.com
@@ -8600,22 +8706,36 @@ DOMAIN,common.shuhonggz.com
 DOMAIN,sdk.shuhonggz.com
 DOMAIN,stat.shuhonggz.com
 DOMAIN,stg.shuhonggz.com
+DOMAIN,shuidi5g.com
+DOMAIN,shuiguo.com
+DOMAIN,shujul.cn
 DOMAIN,p2-sh-fdl.shukwai.com
 DOMAIN,ad.shunchangzhixing.com
 DOMAIN,report.shunchangzhixing.com
 DOMAIN,js.shunqi.com
 DOMAIN,imgxxx.shunxincar.cn
 DOMAIN,adashx.ut.shuqi.com
+DOMAIN,shuqw.com
 DOMAIN,img.shurongdai.cn
 DOMAIN,mprs.shurongdai.cn
 DOMAIN,orion.shurongdai.cn
 DOMAIN,adstracking.shuwenkeji.cn
 DOMAIN,cdn-cbd-advert-prod.shuxinyc.com
+DOMAIN,shuzilm.cn
+DOMAIN,shxinjie.cn
 DOMAIN,77rtetsl1uwn4i.shyaoxu.com
 DOMAIN,xingya-ad-track.shytkjgs.com
 DOMAIN,ads-monitoring.shziyi.com
 DOMAIN,t.siemens.com.cn
+DOMAIN,sifugu.cn
+DOMAIN,sifuhe.cn
+DOMAIN,sigmob.com
+DOMAIN,smetrics.marketing.signify.com.cn
+DOMAIN,siguatv.cn
 DOMAIN,sdk.silanggame.com
+DOMAIN,simengadx.com
+DOMAIN,simicloud.com
+DOMAIN,simonzody.com
 DOMAIN,2016.sina.cn
 DOMAIN,9ibbcq2d.sina.cn
 DOMAIN,ad.cj.sina.cn
@@ -8646,6 +8766,7 @@ DOMAIN,sax.sina.cn
 DOMAIN,saxs.sina.cn
 DOMAIN,sdkapp.mobile.sina.cn
 DOMAIN,sdkclick.mobile.sina.cn
+DOMAIN,slog.sina.cn
 DOMAIN,taiji.sina.cn
 DOMAIN,trends.mobile.sina.cn
 DOMAIN,u1.img.mobile.sina.cn
@@ -8698,6 +8819,7 @@ DOMAIN,sax9.sina.com.cn
 DOMAIN,saxn.sina.com.cn
 DOMAIN,saxs.sina.com.cn
 DOMAIN,sbeacon.sina.com.cn
+DOMAIN,slog.sina.com.cn
 DOMAIN,woocall.sina.com.cn
 DOMAIN,s3.pfp.sina.net
 DOMAIN,adimg.gslb.sinaedge.com
@@ -8714,9 +8836,15 @@ DOMAIN,d8.sinaimg.cn
 DOMAIN,newspush.sinajs.cn
 DOMAIN,rs.sinajs.cn
 DOMAIN,tjs.sjs.sinajs.cn
+DOMAIN,sinawap.com
+DOMAIN,sirsplajp.com
 DOMAIN,analytics.sixt.cn
+DOMAIN,siyuanmall.com
 DOMAIN,common.api.siyunyatwo.com
 DOMAIN,1.sj33.net
+DOMAIN,sjdjcn.cn
+DOMAIN,sjds.net
+DOMAIN,sjoy7rq.cn
 DOMAIN,pay1.sjw588.com
 DOMAIN,b4ce3fe9-9.sjxydc.com
 DOMAIN,m.sjzhushou.com
@@ -8734,9 +8862,12 @@ DOMAIN,push.skysrt.com
 DOMAIN,static-us-img.skywork.ai
 DOMAIN,update01.skyworth-cloud.com
 DOMAIN,analytics.skywt.cn
+DOMAIN,sm-tc.cn
+DOMAIN,sm.cn
 DOMAIN,cid-ks-click.smallfighter.com
 DOMAIN,cid-landpage.smallfighter.com
 DOMAIN,cid-materials-cdn.smallfighter.com
+DOMAIN,smart-dmp.com
 DOMAIN,data.aftersales.smart.com
 DOMAIN,data.ajo-dev.notifications.future.smart.com
 DOMAIN,data.ajo-dev.srv.smart.com
@@ -8751,6 +8882,11 @@ DOMAIN,data.stage-notifications.future.smart.com
 DOMAIN,form-submission-workspace.ajo-stage.srv.smart.com
 DOMAIN,form-submission.marketing.smart.com
 DOMAIN,raffle-entry.info.smart.com
+DOMAIN,smetrics.future.smart.com
+DOMAIN,sms.info.smart.com
+DOMAIN,smartadserver.cn
+DOMAIN,smarttrade.cn
+DOMAIN,smucdn.com
 DOMAIN,app-api.smzdm.com
 DOMAIN,res-ga.smzdm.com
 DOMAIN,rtx.smzdm.com
@@ -8760,14 +8896,23 @@ DOMAIN,sensors.snappea.com
 DOMAIN,misc.api.snaptube.app
 DOMAIN,sensors.snaptube.app
 DOMAIN,app.snipastekn.cn
+DOMAIN,snmi.cn
+DOMAIN,snssdk.com
+DOMAIN,sntzq.com
 DOMAIN,ttxyajs.data.snv1.com
+DOMAIN,snyu.com
 DOMAIN,1.snzfj.net
+DOMAIN,snzsb.com
 DOMAIN,mbrowser.news.so.com
 DOMAIN,mbsug.ssl.so.com
 DOMAIN,p.sug.so.com
 DOMAIN,spro.so.com
 DOMAIN,tran.news.so.com
 DOMAIN,wenku.so.com
+DOMAIN,soarfi.cn
+DOMAIN,soarpower.com
+DOMAIN,sobot.com
+DOMAIN,social-touch.com
 DOMAIN,wct.softonic.cn
 DOMAIN,123.sogou.com
 DOMAIN,files2.sogou.com
@@ -8831,6 +8976,9 @@ DOMAIN,yule.sohu.com
 DOMAIN,click.hd.sohu.com.cn
 DOMAIN,pb.hd.sohu.com.cn
 DOMAIN,cdn.sohucs.com
+DOMAIN,smetrics.solidigmtech.com.cn
+DOMAIN,smetrics.solidigmtechnology.cn
+DOMAIN,solitaire47.com
 DOMAIN,rtb-uswest-ak.solomath.com
 DOMAIN,gg.sonhoo.com
 DOMAIN,sc.sonystyle.com.cn
@@ -8892,12 +9040,14 @@ DOMAIN,sdk.spstmind.com
 DOMAIN,sq1005.cn
 DOMAIN,sqcat.cn
 DOMAIN,sr0.cn
+DOMAIN,sracyn.shop
 DOMAIN,srbzw.cn
 DOMAIN,srgnmsrg.com
 DOMAIN,srqxnvjdd.com
 DOMAIN,tracking.ssab.cn
 DOMAIN,www.ssgltl.cn
 DOMAIN,data.ssports.com
+DOMAIN,show.ssports.com
 DOMAIN,3.ssqzj.com
 DOMAIN,s2-111226.ssrcdn.com
 DOMAIN,s2-11583.ssrcdn.com
@@ -8932,7 +9082,6 @@ DOMAIN,suavasua.vn
 DOMAIN,sucaibar.com
 DOMAIN,www.sufeinet.com
 DOMAIN,sugodeku.com
-DOMAIN,a36.suguangxx.com
 DOMAIN,uc9.suinidai.com.cn
 DOMAIN,client-dmp.suishenyun.cn
 DOMAIN,log-dmp.suishenyun.cn
@@ -8966,6 +9115,8 @@ DOMAIN,bdunion1.suxiazai.com
 DOMAIN,analytics.sve.cc
 DOMAIN,api.sve.cc
 DOMAIN,api.taboola.sve.cc
+DOMAIN,181766evnh.svexagl.com
+DOMAIN,181767evnh.svexagl.com
 DOMAIN,ddos-3f992a7e3c604d3d8eef1b4da9aa8c28.svipgulr.com
 DOMAIN,m-mall.svw-volkswagen.com
 DOMAIN,swesz.cn
@@ -9135,6 +9286,11 @@ DOMAIN,rj.m.taobao.com
 DOMAIN,rtb.julang.taobao.com
 DOMAIN,s.click.taobao.com
 DOMAIN,sdkinit.taobao.com
+DOMAIN,simaba.taobao.com
+DOMAIN,simaba.m.taobao.com
+DOMAIN,simba.taobao.com
+DOMAIN,simba.m.taobao.com
+DOMAIN,sjarvis.taobao.com
 DOMAIN,taoquan.taobao.com
 DOMAIN,temai.taobao.com
 DOMAIN,tmallequity.taobao.com
@@ -9156,7 +9312,6 @@ DOMAIN,taofen8.com
 DOMAIN,taojike.com.cn
 DOMAIN,taoroad.com.cn
 DOMAIN,taou.cn
-DOMAIN,app-sentry.taou.com
 DOMAIN,qw2v.taoxiehui.cn
 DOMAIN,adn.tapapis.cn
 DOMAIN,gid.tapapis.cn
@@ -9194,6 +9349,7 @@ DOMAIN,tchkcc.cn
 DOMAIN,mo-8g9pada351d3608b-1370235136.ap-shanghai.app.tcloudbase.com
 DOMAIN,qg-1gw5q2le2e96fbfc-1332757360.tcloudbaseapp.com
 DOMAIN,apk-upgrade.tcsdzz.com
+DOMAIN,snakeupload.tcsdzz.com
 DOMAIN,trace.tctpwebank.com
 DOMAIN,tracev6.tctpwebank.com
 DOMAIN,tctp.tctpwebankcdn.net
@@ -9203,6 +9359,7 @@ DOMAIN,2000.td0000.cn
 DOMAIN,app.td2026.cn
 DOMAIN,sg.tdatamaster.com
 DOMAIN,tdataspace.com
+DOMAIN,site.tdk.cn
 DOMAIN,tracking.tdk.cn
 DOMAIN,tdlop7tsme.com
 DOMAIN,mb65wp01.sched.dma-dk.tdnsdl1.cn
@@ -9284,6 +9441,7 @@ DOMAIN,shop-cdn.tenclass.com.cn
 DOMAIN,wxadd6222c2c79117e.shop.tenclass.com.cn
 DOMAIN,bbg-crm.tenclass.net.cn
 DOMAIN,ip.tenclass.net.cn
+DOMAIN,sj-producer.tenclass.net.cn
 DOMAIN,study.tenclass.net.cn
 DOMAIN,tendata.cn
 DOMAIN,tendata.net
@@ -9356,7 +9514,6 @@ DOMAIN,sdk.tianzongyouxi.com
 DOMAIN,tiaosa.cn
 DOMAIN,tiexing.com
 DOMAIN,tiffany.cn
-DOMAIN,lf0-ad-ba-private-sg.tiktok.com
 DOMAIN,s2f.time.edu.cn
 DOMAIN,lyric.tingmall.com
 DOMAIN,tingmin.com.cn
@@ -9383,6 +9540,7 @@ DOMAIN,tlsgq.cn
 DOMAIN,err.tmall.com
 DOMAIN,fans.m.tmall.com
 DOMAIN,photo.tmrmixer.cn
+DOMAIN,site-p2p-ads.tngdigital.com.my
 DOMAIN,tnjvz.cn
 DOMAIN,pxx.tnklrs.cn
 DOMAIN,hbv.tobeacon.cn
@@ -9486,7 +9644,6 @@ DOMAIN,copyapi.data.tryine.com
 DOMAIN,img.tryineeditor.tryinegroup.com
 DOMAIN,ts166.net
 DOMAIN,001.tscopy.cn
-DOMAIN,tsgyg.cn
 DOMAIN,tslcyh.cn
 DOMAIN,hm.tslyun.com
 DOMAIN,tsyouto.cn
@@ -9522,6 +9679,7 @@ DOMAIN,tumeite.cn
 DOMAIN,analy.tuniu.cn
 DOMAIN,pic-ad-ld.tupian1234.com
 DOMAIN,unpkg.byted-static.com.w.alikunlun.com.t.tushuokeji.net
+DOMAIN,smetrics.tuvsud.cn
 DOMAIN,tuxi.com.cn
 DOMAIN,bmglb.tuyoo.com
 DOMAIN,open-fish3d.tuyoo.com
@@ -9529,6 +9687,7 @@ DOMAIN,fishapp-hw.tuyougame.com
 DOMAIN,tvabqt.cn
 DOMAIN,tvdpebx.cn
 DOMAIN,libs.tvmao.cn
+DOMAIN,slib.tvmao.cn
 DOMAIN,tvrom.cn
 DOMAIN,b.tvsou.com
 DOMAIN,md.tvzhe.com
@@ -9545,6 +9704,7 @@ DOMAIN,m.txtxr.com
 DOMAIN,ty.cn
 DOMAIN,tj.tyanw.cn
 DOMAIN,photo.tycwpx.cn
+DOMAIN,typdm.tydevice.com
 DOMAIN,ld.tyzjstzx.cn
 DOMAIN,tzcfyre.cn
 DOMAIN,tzdmp.com
@@ -9595,6 +9755,7 @@ DOMAIN,navigis.uc.cn
 DOMAIN,partner.uc.cn
 DOMAIN,pixiu-sdk.uc.cn
 DOMAIN,s-adashx.ut.uc.cn
+DOMAIN,site.uc.cn
 DOMAIN,ssp-sdk-config.uc.cn
 DOMAIN,t.uc.cn
 DOMAIN,track.uc.cn
@@ -9626,6 +9787,7 @@ DOMAIN,puds.ucweb.com
 DOMAIN,px-intl.ucweb.com
 DOMAIN,safe.ucweb.com
 DOMAIN,sea.napi.ucweb.com
+DOMAIN,slot.union.ucweb.com
 DOMAIN,uc.ucweb.com
 DOMAIN,uc9.ucweb.com
 DOMAIN,ucads.ucweb.com
@@ -9675,6 +9837,8 @@ DOMAIN,a.umilu.com
 DOMAIN,umiwi.com
 DOMAIN,u.umm6.cn
 DOMAIN,ccb.uncle-ad.com
+DOMAIN,smp.uncletalk.com
+DOMAIN,vhs.wwstat.com.eo.unicomcdn.com.cn
 DOMAIN,unionli.com
 DOMAIN,unionsky.cn
 DOMAIN,unionsy.com
@@ -9720,7 +9884,6 @@ DOMAIN,in1.feed.uu.cc
 DOMAIN,jdlog.uu.cc
 DOMAIN,ms-report.uu.cc
 DOMAIN,sdklog.uu.cc
-DOMAIN,uucm.cn
 DOMAIN,land.uufan.com.cn
 DOMAIN,uulucky.com
 DOMAIN,tj.uuname.cn
@@ -9759,7 +9922,6 @@ DOMAIN,v66v66.com
 DOMAIN,m.v76rk.cn
 DOMAIN,v84tz11w7.com
 DOMAIN,va3yq7si6w.com
-DOMAIN,vai1.top
 DOMAIN,valuesponsor.com
 DOMAIN,vamaker.com
 DOMAIN,m.vandream.com
@@ -9808,6 +9970,7 @@ DOMAIN,m.gdt.vip1790.cn
 DOMAIN,vipads.cn
 DOMAIN,in.vipliangmei.com
 DOMAIN,stats.visaphotofast.com
+DOMAIN,smetrics.visitsingapore.com.cn
 DOMAIN,visvn.cn
 DOMAIN,ppg.viviv.com
 DOMAIN,adlog.vivo.com
@@ -9874,6 +10037,7 @@ DOMAIN,pnrt-stsdk.vivo.com.cn
 DOMAIN,prt-newdev-stsdk.vivo.com.cn
 DOMAIN,prt-stsdk.vivo.com.cn
 DOMAIN,risk-fp-openapi.vivo.com.cn
+DOMAIN,skill-platform-prd.vivo.com.cn
 DOMAIN,ssp.vivo.com.cn
 DOMAIN,st-ads-jssdk.vivo.com.cn
 DOMAIN,st-adsgame.vivo.com.cn
@@ -9942,6 +10106,7 @@ DOMAIN,asia-vpushonrt-stsdk.vivoglobal.com
 DOMAIN,asia-vpushort-stsdk.vivoglobal.com
 DOMAIN,attr-asia.vivoglobal.com
 DOMAIN,br-p.vivoglobal.com
+DOMAIN,cl-monitor-stsdk.vivoglobal.com
 DOMAIN,cl-vcode-api.vivoglobal.com
 DOMAIN,cname-asia-comonrt-stsdk.vivoglobal.com
 DOMAIN,cname-asia-st-exappupgrade.vivoglobal.com
@@ -9953,6 +10118,7 @@ DOMAIN,cname-sin01-stsdk09.vivoglobal.com
 DOMAIN,co-album-api.vivoglobal.com
 DOMAIN,co-cota.vivoglobal.com
 DOMAIN,co-domaincfg.vivoglobal.com
+DOMAIN,co-monitor-stsdk.vivoglobal.com
 DOMAIN,co-onrt-stsdk.vivoglobal.com
 DOMAIN,co-ort-stsdk.vivoglobal.com
 DOMAIN,co-romsp-unifyconfig.vivoglobal.com
@@ -9968,6 +10134,7 @@ DOMAIN,eu-api-stsdk.vivoglobal.com
 DOMAIN,eu-cota.vivoglobal.com
 DOMAIN,eu-domaincfg.vivoglobal.com
 DOMAIN,eu-errup.vivoglobal.com
+DOMAIN,eu-monitor-stsdk.vivoglobal.com
 DOMAIN,eu-nrt-stsdk.vivoglobal.com
 DOMAIN,eu-onrt-stsdk.vivoglobal.com
 DOMAIN,eu-ort-stsdk.vivoglobal.com
@@ -10023,6 +10190,7 @@ DOMAIN,in-vpushort-stsdk.vivoglobal.com
 DOMAIN,kz-cname-sin01-bigdata.vivoglobal.com
 DOMAIN,kz-cota.vivoglobal.com
 DOMAIN,kz-err-up.vivoglobal.com
+DOMAIN,kz-monitor-stsdk.vivoglobal.com
 DOMAIN,kz-onrt-stsdk.vivoglobal.com
 DOMAIN,kz-ort-stsdk.vivoglobal.com
 DOMAIN,kz-p.vivoglobal.com
@@ -10036,6 +10204,7 @@ DOMAIN,kz-timesync.vivoglobal.com
 DOMAIN,kz-vcode-api.vivoglobal.com
 DOMAIN,kz-vcode-od.vivoglobal.com
 DOMAIN,kz-vcode-or.vivoglobal.com
+DOMAIN,monitor-stsdk.vivoglobal.com
 DOMAIN,mx-album-api.vivoglobal.com
 DOMAIN,mx-cota.vivoglobal.com
 DOMAIN,mx-domaincfg.vivoglobal.com
@@ -10052,6 +10221,7 @@ DOMAIN,mx-vcode-api.vivoglobal.com
 DOMAIN,mx-vcode-od.vivoglobal.com
 DOMAIN,mx-vcode-or.vivoglobal.com
 DOMAIN,onrt-stsdk.vivoglobal.com
+DOMAIN,pe-monitor-stsdk.vivoglobal.com
 DOMAIN,ru-album-api.vivoglobal.com
 DOMAIN,ru-analyzer-appstore.vivoglobal.com
 DOMAIN,ru-api-stsdk.vivoglobal.com
@@ -10088,6 +10258,7 @@ DOMAIN,tr-cota.vivoglobal.com
 DOMAIN,tr-domaincfg.vivoglobal.com
 DOMAIN,tr-err-up.vivoglobal.com
 DOMAIN,tr-gdpr-vgc-datacenter.vivoglobal.com
+DOMAIN,tr-monitor-stsdk.vivoglobal.com
 DOMAIN,tr-onrt-stsdk.vivoglobal.com
 DOMAIN,tr-ort-stsdk.vivoglobal.com
 DOMAIN,tr-p.vivoglobal.com
@@ -10099,6 +10270,7 @@ DOMAIN,tr-timesync.vivoglobal.com
 DOMAIN,tr-vcode-api.vivoglobal.com
 DOMAIN,tr-vcode-od.vivoglobal.com
 DOMAIN,tr-vcode-or.vivoglobal.com
+DOMAIN,uk-monitor-stsdk.vivoglobal.com
 DOMAIN,uk-timesync.vivoglobal.com
 DOMAIN,za-p.vivoglobal.com
 DOMAIN,zasc-cota.vivoglobal.com
@@ -10193,6 +10365,7 @@ DOMAIN,wanchuweilai.com
 DOMAIN,adx-fb.wandoujia.com
 DOMAIN,analytics.med.wanfangdata.com.cn
 DOMAIN,wanfeng1.com
+DOMAIN,wangbiaowangzhan.cn
 DOMAIN,light-client-log.pro.wangdahn.com
 DOMAIN,mlog.wangsu.com
 DOMAIN,wangyouxs.cn
@@ -10291,6 +10464,7 @@ DOMAIN,dsp.edm.weibo.cn
 DOMAIN,game.weibo.cn
 DOMAIN,huodong.weibo.cn
 DOMAIN,promote.biz.weibo.cn
+DOMAIN,shorturl.biz.weibo.cn
 DOMAIN,ad.weibo.com
 DOMAIN,alitui.weibo.com
 DOMAIN,game.weibo.com
@@ -10336,6 +10510,7 @@ DOMAIN,mtrace.wetvinfo.com
 DOMAIN,whalecloud.com
 DOMAIN,apix6.occhat1.win.whecloud.com
 DOMAIN,whjzjx.cn
+DOMAIN,whoami.akamai.net
 DOMAIN,ml102.whpnd.cn
 DOMAIN,w.whydqy.cn
 DOMAIN,intl-sdklog.whyrtc.com
@@ -10603,6 +10778,7 @@ DOMAIN,ads-video-al.xhscdn.com
 DOMAIN,ads-video-qc.xhscdn.com
 DOMAIN,ads-vp5.xhscdn.com
 DOMAIN,fe-video-qc.xhscdn.com
+DOMAIN,sns-img-qn.xhscdn.com
 DOMAIN,xhslive-image.xhscdn.com
 DOMAIN,xhxtdjx.com
 DOMAIN,xhydrs.cn
@@ -10691,6 +10867,7 @@ DOMAIN,box.pandora.xiaomi.com
 DOMAIN,br-miuilog.sms.intl.xiaomi.com
 DOMAIN,bsp.sasdc.pandora.xiaomi.com
 DOMAIN,bss.pandora.xiaomi.com
+DOMAIN,bugreport.pt.xiaomi.com
 DOMAIN,c3-bgp.pandora.xiaomi.com
 DOMAIN,c3mini.pandora.xiaomi.com
 DOMAIN,callback.xmpush.xiaomi.com
@@ -10708,6 +10885,7 @@ DOMAIN,dvb.pandora.xiaomi.com
 DOMAIN,emq.xmpush.xiaomi.com
 DOMAIN,extranet.ap-southeast-1.miui-l7-feedback.qkou0akepj.elb.xiaomi.com
 DOMAIN,extranet.ap-southeast-1.miui-l7-feedback.s3hawgekth.elb.xiaomi.com
+DOMAIN,extranet.c3.bigdata-l7-dp-lan.x0x8wmy6im.elb.xiaomi.com
 DOMAIN,extranet.c3.feedback.2ddfrkx42q.elb.xiaomi.com
 DOMAIN,f6.market.xiaomi.com
 DOMAIN,file.cdn.mvideo.xiaomi.com
@@ -10734,6 +10912,8 @@ DOMAIN,in-miuilog.sms.intl.xiaomi.com
 DOMAIN,lg-bgp-misc.pandora.xiaomi.com
 DOMAIN,lite.a.market.xiaomi.com
 DOMAIN,live.miphone.pandora.xiaomi.com
+DOMAIN,log.pt.xiaomi.com
+DOMAIN,logs.n.xiaomi.com
 DOMAIN,mantual.pandora.xiaomi.com
 DOMAIN,media.pre.pandora.xiaomi.com
 DOMAIN,mi4crawler.pandora.xiaomi.com
@@ -10746,6 +10926,7 @@ DOMAIN,mishop.pandora.xiaomi.com
 DOMAIN,mm-miuilog.sms.intl.xiaomi.com
 DOMAIN,mob.pandora.xiaomi.com
 DOMAIN,mon.be.xiaomi.com
+DOMAIN,monitor.scf.pt.xiaomi.com
 DOMAIN,mx-miuilog.sms.intl.xiaomi.com
 DOMAIN,my-miuilog.sms.intl.xiaomi.com
 DOMAIN,netcheck.pandora.xiaomi.com
@@ -10766,6 +10947,7 @@ DOMAIN,pull.mitv.pandora.xiaomi.com
 DOMAIN,qiye.xiaomi.com
 DOMAIN,redirect.pandora.xiaomi.com
 DOMAIN,register.xmpush.global.xiaomi.com
+DOMAIN,report.n.xiaomi.com
 DOMAIN,resolver.mi.xiaomi.com
 DOMAIN,rtmpott.pandora.xiaomi.com
 DOMAIN,ru-api.xmpush.global.xiaomi.com
@@ -10781,12 +10963,14 @@ DOMAIN,sdkconfig.india.xiaomi.com
 DOMAIN,sdkconfig.intl.xiaomi.com
 DOMAIN,sdkconfig.rus.xiaomi.com
 DOMAIN,secure.report.iss.xiaomi.com
+DOMAIN,sentry.be.xiaomi.com
 DOMAIN,sentry.pay.xiaomi.com
 DOMAIN,sf0.market.xiaomi.com
 DOMAIN,sgp-api.xmpush.global.xiaomi.com
 DOMAIN,shoes.app-xae.xiaomi.com
 DOMAIN,shop.pandora.xiaomi.com
 DOMAIN,ssp.xiaomi.com
+DOMAIN,staging.stat.pt.xiaomi.com
 DOMAIN,stat.pandora.xiaomi.com
 DOMAIN,stat.www.xiaomi.com
 DOMAIN,static.game.xiaomi.com
@@ -11021,6 +11205,9 @@ DOMAIN,mou.niu.xunlei.com
 DOMAIN,play-record.lixian.vip.xunlei.com
 DOMAIN,scene.vip.xunlei.com
 DOMAIN,sentry.xunlei.com
+DOMAIN,soa-vip-ssl.xunlei.com
+DOMAIN,soagw-live-ssl.xunlei.com
+DOMAIN,soagw.pw.xunlei.com
 DOMAIN,stat-download-ssl.xunlei.com
 DOMAIN,stat.download.xunlei.com
 DOMAIN,static-xl9-ssl.xunlei.com
@@ -11114,6 +11301,7 @@ DOMAIN,prism.ybaobx.com
 DOMAIN,df101.yblar.cn
 DOMAIN,ybren.com
 DOMAIN,ych168.cn
+DOMAIN,shu1.ycjfpt.com
 DOMAIN,ycxjtd.com
 DOMAIN,yd126.com
 DOMAIN,cfjd8469.yd666cdn.com
@@ -11188,7 +11376,6 @@ DOMAIN,applog.yiche.com
 DOMAIN,d2.yiche.com
 DOMAIN,log.ycapp.yiche.com
 DOMAIN,api.yidaomobi.com
-DOMAIN,0pfw.yide.com
 DOMAIN,imagelx.yidianzixun.com
 DOMAIN,l.yidianzixun.com
 DOMAIN,lx-upload-log.yidianzixun.com
@@ -11404,6 +11591,7 @@ DOMAIN,youzu.com
 DOMAIN,yoyi.tv
 DOMAIN,analysis.yozocloud.cn
 DOMAIN,yppw666.cn
+DOMAIN,yrsktq.shop
 DOMAIN,yrxmr.com
 DOMAIN,xinge3344.ys168.com
 DOMAIN,ys630.com
@@ -11591,6 +11779,7 @@ DOMAIN,zanox.com.cn
 DOMAIN,zantainet.com
 DOMAIN,ads.zaobao.com
 DOMAIN,zapads.zapak.com
+DOMAIN,zaqsfttz.shop
 DOMAIN,zaxdcredit.cn
 DOMAIN,zaxdcredit.com
 DOMAIN,p3.zbjimg.com
@@ -11630,6 +11819,7 @@ DOMAIN,zhangxinzhixun.com
 DOMAIN,push.zhangyue.com
 DOMAIN,sys.zhangyue.com
 DOMAIN,saad.ms.zhangyue.net
+DOMAIN,smad.ms.zhangyue.net
 DOMAIN,zhantai.com
 DOMAIN,zhanzhang.net
 DOMAIN,www.zhaohainan.cn
@@ -11638,11 +11828,14 @@ DOMAIN,api.zhaomishijie.com
 DOMAIN,storage-public.zhaopin.cn
 DOMAIN,mg09.zhaopin.com
 DOMAIN,zhaozecheng.cn
+DOMAIN,slotabrosdev.zharev.com
+DOMAIN,slotabrosuat.zharev.com
 DOMAIN,www.zheguankj.com
 DOMAIN,zhenai.com
 DOMAIN,mh1.zhengdongwuye.cn
 DOMAIN,zhenxinet.com
 DOMAIN,pv.zhiding.cn
+DOMAIN,soft.zhifeng-3.cn
 DOMAIN,zhigao5191.com
 DOMAIN,zhihei.com
 DOMAIN,adstatic.zhihu.com
@@ -11843,6 +12036,7 @@ DOMAIN,zlongad.com
 DOMAIN,zmdesf.cn
 DOMAIN,zmg15qfvi.com
 DOMAIN,zmhqhuq.cn
+DOMAIN,zmoiupbp.shop
 DOMAIN,oss.zmyiot.com
 DOMAIN,5gn.znsker.com
 DOMAIN,qy.znz888.com

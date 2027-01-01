@@ -1,11 +1,11 @@
 !
 ! Title: AdBlock DNS Allowlist Lite
-! Description: 适用于 AdGuard、AdGuardHome 的放行（白名单/误杀修复）规则，每 12 小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、jiekouAD、AWAvenue Ads Rule、anti-AD、HalfLife、DD-AD、晴雅广告拦截规则、SMAdHosts、那个谁520规则、TTDNS、茯苓广告规则、HG、DNS-Kuner拦截列表、SmartTV、DNS-Blocklists PRO mini、茯苓允许列表、DD-AD允许列表、那个谁520广告白名单、DNS-Kuner放行列表、HG放行列表。 Lite 版仅针对国内域名放行。
+! Description: 适用于 AdGuard、AdGuardHome 的放行（白名单/误杀修复）规则，每 12 小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、jiekouAD、AWAvenue Ads Rule、anti-AD、HalfLife、DD-AD、晴雅广告拦截规则、SMAdHosts、那个谁520规则、TTDNS、茯苓广告规则、HG、DNS-Kuner拦截列表、SmartTV、DNS-Blocklists PRO mini、茯苓允许列表、不翻车小报告拦截、DD-AD允许列表、那个谁520广告白名单、DNS-Kuner放行列表、HG放行列表。 Lite 版仅针对国内域名放行。
 ! Homepage: https://github.com/dongone33/adblockfilters-modified
 ! Source: https://raw.githubusercontent.com/dongone33/adblockfilters-modified/main/rules/adblockdnsliteallow.txt
-! Version: 20270101161145
-! Last modified: 2027/01/01 16:11:45
-! Unblocked domains: 2099
+! Version: 20270101180006
+! Last modified: 2027/01/01 18:00:06
+! Unblocked domains: 2120
 ! Regex rules: 0
 !
 @@||res.mall.10010.cn^
@@ -195,6 +195,8 @@
 @@||sdk.live.360.cn^
 @@||sdk.s.360.cn^
 @@||se.360.cn^
+@@||smart.360.cn^
+@@||soft.360.cn^
 @@||speed.live.360.cn^
 @@||weishi.360.cn^
 @@||360buyimg.com^
@@ -406,6 +408,7 @@
 @@||now.bdstatic.com^
 @@||pic.rmb.bdstatic.com^
 @@||pss.bdstatic.com^
+@@||sofire.bdstatic.com^
 @@||vd3.bdstatic.com^
 @@||p1.bdxiguaimg.com^
 @@||p26-sign.bdxiguaimg.com^
@@ -465,6 +468,7 @@
 @@||map.bmcx.com^
 @@||saomiao.bmcx.com^
 @@||shenfenzheng.bmcx.com^
+@@||shouji.bmcx.com^
 @@||wannianrili.bmcx.com^
 @@||www.bmcx.com^
 @@||ftp.bmp.ovh^
@@ -570,6 +574,7 @@
 @@||config.cmpassport.com^
 @@||log1.cmpassport.com^
 @@||onekey1.cmpassport.com^
+@@||smsks1.cmpassport.com^
 @@||verify.cmpassport.com^
 @@||wap.cmpassport.com^
 @@||www.cmpassport.com^
@@ -582,6 +587,7 @@
 @@||s4.cnzz.com^
 @@||z3.cnzz.com^
 @@||h5fs.coloros.com^
+@@||smartcard.apps.coloros.com^
 @@||coolapk.com^
 @@||www.cosama.cn^
 @@||www.crossoverchina.com^
@@ -611,6 +617,8 @@
 @@||appimg.dbankcdn.com^
 @@||appimg-drcn.dbankcdn.com^
 @@||contentcenter-vali-drcn.dbankcdn.com^
+@@||smarthome-drcn.dbankcdn.com^
+@@||smartrobot-drcn.dbankcdn.com^
 @@||metrics1-drcn.dt.dbankcloud.cn^
 @@||p3.dcarimg.com^
 @@||p5-auto.dcarimg.com^
@@ -651,6 +659,7 @@
 @@||live.douyin.com^
 @@||music.douyin.com^
 @@||open.douyin.com^
+@@||so.douyin.com^
 @@||v.douyin.com^
 @@||webcast-open.douyin.com^
 @@||www.douyin.com^
@@ -982,6 +991,7 @@
 @@||upload-images.jianshu.io^
 @@||jiaoyimao.com^
 @@||jiathis.com^
+@@||smartop-sdkapi.jiguang.cn^
 @@||jihulab.com^
 @@||jikipedia.com^
 @@||capi.jingjianx.vip^
@@ -1244,8 +1254,8 @@
 @@||zkres.myzaker.com^
 @@||a1.mzstatic.com^
 @@||a2.mzstatic.com^
+@@||a3.mzstatic.com^
 @@||a4.mzstatic.com^
-@@||a5.mzstatic.com^
 @@||is1-ssl.mzstatic.com^
 @@||www.n.cn^
 @@||pool.v6.bt.n0808.com^
@@ -1296,6 +1306,7 @@
 @@||hsk-api.oray.com^
 @@||hsk-api-v2.oray.com^
 @@||push.oray.com^
+@@||slapp-tk.oray.com^
 @@||ad.ourgame.com^
 @@||log-api.pangolin-sdk-toutiao-b.com^
 @@||log-api.pangolin-sdk-toutiao.com^
@@ -1352,6 +1363,7 @@
 @@||passport.qidian.com^
 @@||qdfepccdn.qidian.com^
 @@||www.qidian.com^
+@@||sjws.ssl.qihucdn.com^
 @@||cdn-audio.qimao.com^
 @@||api.qiniu.com^
 @@||s3.ap-southeast-1.qiniucs.com^
@@ -1479,6 +1491,8 @@
 @@||richmedia.video.qq.com^
 @@||sdk.xyapi.game.qq.com^
 @@||sharechain.qq.com^
+@@||snowflake.qq.com^
+@@||soft.imtt.qq.com^
 @@||soup.v.qq.com^
 @@||sqimg.qq.com^
 @@||static-res.qq.com^
@@ -1551,6 +1565,7 @@
 @@||tousu.sina.cn^
 @@||u1.img.mobile.sina.cn^
 @@||wbapp.mobile.sina.cn^
+@@||sina.com.cn^
 @@||d.sinaimg.cn^
 @@||free.sinaimg.cn^
 @@||g.us.sinaimg.cn^
@@ -1577,7 +1592,9 @@
 @@||img.t.sinajs.cn^
 @@||js.t.sinajs.cn^
 @@||zm.sm-tc.cn^
+@@||sm.cn^
 @@||ads.smartmidea.net^
+@@||smartplg.com^
 @@||app-api.smzdm.com^
 @@||aweme.snssdk.com^
 @@||efe.snssdk.com^
@@ -1606,6 +1623,7 @@
 @@||m.image.so.com^
 @@||qcaptcha.so.com^
 @@||www.so.com^
+@@||sobot.com^
 @@||channel.shouji.sogou.com^
 @@||get.shouji.sogou.com^
 @@||img.shouji.sogou.com^
@@ -1689,6 +1707,7 @@
 @@||risk.taobao.com^
 @@||s.click.taobao.com^
 @@||security.taobao.com^
+@@||sns.m.taobao.com^
 @@||trade-acs.m.taobao.com^
 @@||tunion-api.m.taobao.com^
 @@||uland.taobao.com^
@@ -1735,6 +1754,7 @@
 @@||widget.tianqiapi.com^
 @@||api.tiantiantiaosheng.com^
 @@||cdn.tiantiantiaosheng.com^
+@@||site.tiantiantiaosheng.com^
 @@||www.tiantiantiaosheng.com^
 @@||tj.gov.cn^
 @@||h5api.m.tmall.com^
@@ -1905,6 +1925,7 @@
 @@||ime-res-download.xfinfr.com^
 @@||fe-static.xhscdn.com^
 @@||fe-video-qc.xhscdn.com^
+@@||sns-avatar-qc.xhscdn.com^
 @@||xhslink.com^
 @@||m.xiachufang.com^
 @@||mip.xiachufang.com^

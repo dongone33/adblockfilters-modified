@@ -1,11 +1,11 @@
 !
 ! Title: AdBlock DNS Allowlist
-! Description: 适用于 AdGuard、AdGuardHome 的放行（白名单/误杀修复）规则，每 12 小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、jiekouAD、AWAvenue Ads Rule、anti-AD、HalfLife、DD-AD、晴雅广告拦截规则、SMAdHosts、那个谁520规则、TTDNS、茯苓广告规则、HG、DNS-Kuner拦截列表、SmartTV、DNS-Blocklists PRO mini、茯苓允许列表、DD-AD允许列表、那个谁520广告白名单、DNS-Kuner放行列表、HG放行列表。
+! Description: 适用于 AdGuard、AdGuardHome 的放行（白名单/误杀修复）规则，每 12 小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、jiekouAD、AWAvenue Ads Rule、anti-AD、HalfLife、DD-AD、晴雅广告拦截规则、SMAdHosts、那个谁520规则、TTDNS、茯苓广告规则、HG、DNS-Kuner拦截列表、SmartTV、DNS-Blocklists PRO mini、茯苓允许列表、不翻车小报告拦截、DD-AD允许列表、那个谁520广告白名单、DNS-Kuner放行列表、HG放行列表。
 ! Homepage: https://github.com/dongone33/adblockfilters-modified
 ! Source: https://raw.githubusercontent.com/dongone33/adblockfilters-modified/main/rules/adblockdnsallow.txt
-! Version: 20270101161145
-! Last modified: 2027/01/01 16:11:45
-! Unblocked domains: 2929
+! Version: 20270101180006
+! Last modified: 2027/01/01 18:00:06
+! Unblocked domains: 2956
 ! Regex rules: 3
 !
 @@||res.mall.10010.cn^
@@ -203,6 +203,8 @@
 @@||sdk.live.360.cn^
 @@||sdk.s.360.cn^
 @@||se.360.cn^
+@@||smart.360.cn^
+@@||soft.360.cn^
 @@||speed.live.360.cn^
 @@||weishi.360.cn^
 @@||360buyimg.com^
@@ -499,6 +501,7 @@
 @@||now.bdstatic.com^
 @@||pic.rmb.bdstatic.com^
 @@||pss.bdstatic.com^
+@@||sofire.bdstatic.com^
 @@||vd3.bdstatic.com^
 @@||p1.bdxiguaimg.com^
 @@||p26-sign.bdxiguaimg.com^
@@ -571,6 +574,7 @@
 @@||map.bmcx.com^
 @@||saomiao.bmcx.com^
 @@||shenfenzheng.bmcx.com^
+@@||shouji.bmcx.com^
 @@||wannianrili.bmcx.com^
 @@||www.bmcx.com^
 @@||ftp.bmp.ovh^
@@ -711,6 +715,7 @@
 @@||config.cmpassport.com^
 @@||log1.cmpassport.com^
 @@||onekey1.cmpassport.com^
+@@||smsks1.cmpassport.com^
 @@||verify.cmpassport.com^
 @@||wap.cmpassport.com^
 @@||www.cmpassport.com^
@@ -723,6 +728,7 @@
 @@||s4.cnzz.com^
 @@||z3.cnzz.com^
 @@||h5fs.coloros.com^
+@@||smartcard.apps.coloros.com^
 @@||pages.connect.columbiabank.com^
 @@||info.rewards.commercebank.com^
 @@||om-ssl.consorsbank.de^
@@ -788,6 +794,8 @@
 @@||appimg.dbankcdn.com^
 @@||appimg-drcn.dbankcdn.com^
 @@||contentcenter-vali-drcn.dbankcdn.com^
+@@||smarthome-drcn.dbankcdn.com^
+@@||smartrobot-drcn.dbankcdn.com^
 @@||metrics1-drcn.dt.dbankcloud.cn^
 @@||p3.dcarimg.com^
 @@||p5-auto.dcarimg.com^
@@ -828,6 +836,7 @@
 @@||email.uat.alerts.business.deutsche-bank.de^
 @@||email.uatbusiness.deutsche-bank.de^
 @@||mit.deutsche-bank.de^
+@@||sms.business.deutsche-bank.de^
 @@||mit.deutschebank.be^
 @@||swa.devolksbank.nl^
 @@||devuploads.com^
@@ -871,6 +880,7 @@
 @@||live.douyin.com^
 @@||music.douyin.com^
 @@||open.douyin.com^
+@@||so.douyin.com^
 @@||v.douyin.com^
 @@||webcast-open.douyin.com^
 @@||www.douyin.com^
@@ -1359,6 +1369,7 @@
 @@||upload-images.jianshu.io^
 @@||jiaoyimao.com^
 @@||jiathis.com^
+@@||smartop-sdkapi.jiguang.cn^
 @@||jihulab.com^
 @@||jikipedia.com^
 @@||jimdo.com^
@@ -1472,8 +1483,11 @@
 @@||liuyun.io^
 @@||g.live.com^
 @@||login.live.com^
+@@||skyapi.onedrive.live.com^
 @@||storage.live.com^
 @@||teams.live.com^
+@@||skyapi.live.net^
+@@||skydrivesync.policies.live.net^
 @@||livere.com^
 @@||app.link.livibank.com^
 @@||resfile.lixincsb.com^
@@ -1738,8 +1752,8 @@
 @@||zkres.myzaker.com^
 @@||a1.mzstatic.com^
 @@||a2.mzstatic.com^
+@@||a3.mzstatic.com^
 @@||a4.mzstatic.com^
-@@||a5.mzstatic.com^
 @@||a7.mzstatic.com^
 @@||a8.mzstatic.com^
 @@||is1-ssl.mzstatic.com^
@@ -1839,6 +1853,7 @@
 @@||hsk-api.oray.com^
 @@||hsk-api-v2.oray.com^
 @@||push.oray.com^
+@@||slapp-tk.oray.com^
 @@||www.oreans.com^
 @@||ad.ourgame.com^
 @@||sscapi.outerbanksjeeprentals.com^
@@ -1916,6 +1931,7 @@
 @@||email.news.postbank.de^
 @@||email.uatbusiness.postbank.de^
 @@||mit.postbank.de^
+@@||sms.business.postbank.de^
 @@||app.powerbi.com^
 @@||android-apps.pp.cn^
 @@||privatehomeclips.com^
@@ -1961,6 +1977,7 @@
 @@||passport.qidian.com^
 @@||qdfepccdn.qidian.com^
 @@||www.qidian.com^
+@@||sjws.ssl.qihucdn.com^
 @@||cdn-audio.qimao.com^
 @@||res-r.qingjiaota.com^
 @@||api.qiniu.com^
@@ -2090,6 +2107,8 @@
 @@||richmedia.video.qq.com^
 @@||sdk.xyapi.game.qq.com^
 @@||sharechain.qq.com^
+@@||snowflake.qq.com^
+@@||soft.imtt.qq.com^
 @@||soup.v.qq.com^
 @@||sqimg.qq.com^
 @@||static-res.qq.com^
@@ -2189,6 +2208,7 @@
 @@||stars.shuqireader.com^
 @@||ad.siemens.com.cn^
 @@||dc.sigmob.cn^
+@@||similarweb.com^
 @@||cre.dp.sina.cn^
 @@||feeds.sina.cn^
 @@||gk.sina.cn^
@@ -2223,10 +2243,12 @@
 @@||img.t.sinajs.cn^
 @@||js.t.sinajs.cn^
 @@||www.siyuan-note.club^
+@@||siyuannote.com^
 @@||c1.skype.com^
 @@||zm.sm-tc.cn^
 @@||sm.cn^
 @@||ads.smartmidea.net^
+@@||smartplg.com^
 @@||app-api.smzdm.com^
 @@||ads.snapchat.com^
 @@||click.snapshat.com^
@@ -2253,12 +2275,14 @@
 @@||vas.snssdk.com^
 @@||vcs.snssdk.com^
 @@||verify.snssdk.com^
+@@||snzypic.com^
 @@||baike.so.com^
 @@||m.so.com^
 @@||m.360video.so.com^
 @@||m.image.so.com^
 @@||qcaptcha.so.com^
 @@||www.so.com^
+@@||sobot.com^
 @@||channel.shouji.sogou.com^
 @@||get.shouji.sogou.com^
 @@||img.shouji.sogou.com^
@@ -2384,6 +2408,7 @@
 @@||risk.taobao.com^
 @@||s.click.taobao.com^
 @@||security.taobao.com^
+@@||sns.m.taobao.com^
 @@||trade-acs.m.taobao.com^
 @@||tunion-api.m.taobao.com^
 @@||uland.taobao.com^
@@ -2441,6 +2466,7 @@
 @@||widget.tianqiapi.com^
 @@||api.tiantiantiaosheng.com^
 @@||cdn.tiantiantiaosheng.com^
+@@||site.tiantiantiaosheng.com^
 @@||www.tiantiantiaosheng.com^
 @@||click.mailing.ticketmaster.com^
 @@||info.tidbank.no^
@@ -2686,6 +2712,7 @@
 @@||ime-res-download.xfinfr.com^
 @@||fe-static.xhscdn.com^
 @@||fe-video-qc.xhscdn.com^
+@@||sns-avatar-qc.xhscdn.com^
 @@||xhslink.com^
 @@||m.xiachufang.com^
 @@||mip.xiachufang.com^

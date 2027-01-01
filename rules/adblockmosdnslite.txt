@@ -1,11 +1,11 @@
 #
 # Title: AdBlock MosDNS v5 Lite
-# Description: 适用于 MosDNS v5 的去广告合并规则，每 12 小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、jiekouAD、AWAvenue Ads Rule、anti-AD、HalfLife、DD-AD、晴雅广告拦截规则、SMAdHosts、那个谁520规则、TTDNS、茯苓广告规则、HG、DNS-Kuner拦截列表、SmartTV、DNS-Blocklists PRO mini、茯苓允许列表、DD-AD允许列表、那个谁520广告白名单、DNS-Kuner放行列表、HG放行列表。Lite 版仅针对国内域名拦截。
+# Description: 适用于 MosDNS v5 的去广告合并规则，每 12 小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、jiekouAD、AWAvenue Ads Rule、anti-AD、HalfLife、DD-AD、晴雅广告拦截规则、SMAdHosts、那个谁520规则、TTDNS、茯苓广告规则、HG、DNS-Kuner拦截列表、SmartTV、DNS-Blocklists PRO mini、茯苓允许列表、不翻车小报告拦截、DD-AD允许列表、那个谁520广告白名单、DNS-Kuner放行列表、HG放行列表。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/dongone33/adblockfilters-modified
 # Source: https://raw.githubusercontent.com/dongone33/adblockfilters-modified/main/rules/adblockmosdnslite.txt
-# Version: 20270101161147
-# Last modified: 2027/01/01 16:11:47
-# Blocked domains: 11955
+# Version: 20270101180008
+# Last modified: 2027/01/01 18:00:08
+# Blocked domains: 12149
 #
 full:e.0.0.0.0.com.cn
 full:sccdn.002lzj.com
@@ -26,6 +26,7 @@ full:05198.cn
 full:0538ly.cn
 full:cdn.0551web.com
 full:0575bbs.com
+full:sitecount.0577site.com
 full:0597kk.com
 full:063501.com
 full:06362.com
@@ -57,13 +58,16 @@ full:1000uc.com
 full:enrichgw.10010.com
 full:jf.10010.com
 full:nishub1.10010.com
+full:smartad.10010.com
 full:go.10086.cn
+full:siphh16.hbq.r.10086.cn
 full:1008691.com
 full:100fenlm.cn
 full:100kuskov.com
 full:100tone.com
 full:100uc.com
 full:1010pic.com
+full:sofire.1024tera.com
 full:pps.1064m2m.cn
 full:107788.com
 full:107iwh.cn
@@ -95,6 +99,7 @@ full:yyc.10jqka.com.cn
 full:zntg.10jqka.com.cn
 full:v.110route.cn
 full:ytx-file.110route.cn
+full:soft.110route.com
 full:5519f9.c.1112dns.com
 full:1.11130.com.cn
 full:oss-asq-download.11222.cn
@@ -123,9 +128,9 @@ full:12322app.com
 full:matomo4397.123245.com
 full:tougao.12371.cn
 full:1823296844.share.123865.com
-full:123cha.com
 full:123lm.com
 full:bdad.123pan.cn
+full:slavedns.123ths.com
 full:12530.com
 full:ent1.12584.cn
 full:health1.12584.cn
@@ -238,7 +243,6 @@ full:165tchuang.com
 full:16612.cc
 full:cui.m.1688.com
 full:match.p4p.1688.com
-full:16aq.cn
 full:lwxy1.170o.com
 full:cvda.17173.com
 full:log1.17173.com
@@ -270,6 +274,7 @@ full:appupdates.189.cn
 full:bkappad.189.cn
 full:waphn.189.cn
 full:webwebfenxi.189.cn
+full:18comic1.art
 full:h1.18sd.cn
 full:h2.18sd.cn
 full:18xtube.com
@@ -284,7 +289,6 @@ full:yfks17.1law.vip
 full:yfks4.1law.vip
 full:landing.1lk.cn
 full:1mpi.com
-full:20261201.1mzh6xl3x0he.com
 full:1nevsf92q.com
 full:1o057bolbb.com
 full:d1.1ppt.com
@@ -403,6 +407,8 @@ full:c.sayhi.360.cn
 full:c.ssp.360.cn
 full:cc.push.dc.360.cn
 full:cdn.daikuan.360.cn
+full:cdn.weather.hao.360.cn
+full:click.stat.hao.360.cn
 full:commercial.shouji.360.cn
 full:conf.wsm.360.cn
 full:crash.safe.360.cn
@@ -426,7 +432,6 @@ full:game.360.cn
 full:global-api.grow.360.cn
 full:gw.shouji.360.cn
 full:h.safe.360.cn
-full:hao.360.cn
 full:huabao.360.cn
 full:huid.ad.360.cn
 full:huodong.ios.shouji.360.cn
@@ -456,6 +461,11 @@ full:sdk.look.360.cn
 full:sdk.s.360.cn
 full:se.360.cn
 full:service.jiagu.360.cn
+full:show.look.360.cn
+full:site.browser.360.cn
+full:so.360.cn
+full:soft.data.weather.360.cn
+full:softdl4.360.cn
 full:ssl.look.360.cn
 full:stat.sd.360.cn
 full:tf.360.cn
@@ -500,6 +510,9 @@ full:se3.360simg.com
 full:p1.360soucha.com
 full:display.360totalsecurity.com
 full:hot.m.shouji.360tpcdn.com
+full:softdl.360tpcdn.com
+full:softdl2.360tpcdn.com
+full:softdl6.360tpcdn.com
 full:36500.com
 full:365dmp.com
 full:gw.365you.com
@@ -584,7 +597,6 @@ full:log3.4399data.com
 full:4399logs.4399doc.com
 full:mkts.4399sy.com
 full:monitor.43wan.com
-full:12035589.489543.com
 full:4a9.cn
 full:a.4aqq.com
 full:4d0m.cn
@@ -612,7 +624,6 @@ full:trrsv2-web.50bangzh.com
 full:web.50bangzh.com
 full:51.com
 full:51.la
-full:511a.cn
 full:51240.com
 full:res2cbhx.5151app.com
 full:amradmin.5173.com
@@ -735,7 +746,6 @@ full:595image.com
 full:59cn.cn
 full:htxcdf.59qnh.com
 full:5b0a1c63v9.com
-full:dbds.5cp2htwq7tkb.com
 full:5enhjla7z.com
 full:5etv.com
 full:pay.5fbao.com
@@ -751,6 +761,8 @@ full:m.5tbiec.cn
 full:z.5th.zone
 full:ser.5tmovice.com
 full:5wapp.com
+full:shrek.6.cn
+full:simba.6.cn
 full:union.6.cn
 full:602.com
 full:60608787.com
@@ -761,6 +773,7 @@ full:ppcds.60ssq.com
 full:xzcds.60ssq.com
 full:ee.60w3s.cn
 full:61165.com
+full:623c.cn
 full:channel.63yx.cn
 full:644446.com
 full:64pay.com
@@ -821,10 +834,10 @@ full:hollg8023.745c.cn
 full:mtg.7477.com
 full:ss.7477.com
 full:tg.7477.com
-full:a55euid.752faka.cn
 full:7577.cc
 full:75ww.com
 full:7631.com
+full:api.76aca206c0e2134956dc03c144fe7ad2.com
 full:res1.76aca206c0e2134956dc03c144fe7ad2.com
 full:77-club.com
 full:adsense.7723.com
@@ -853,13 +866,12 @@ full:m.7wx8f.cn
 full:file.7youxi.com
 full:game.7youxi.com
 full:7zr.cn
+full:a.80982.org
 full:80vn.cn
-full:l.811yx.com
 full:m1.81312.com
 full:8181zx.com
 full:81bkkx81zd.com
 full:81c.cn
-full:0tdl.83084.com
 full:8315.cn
 full:83692.com
 full:83yh88.com
@@ -983,7 +995,6 @@ full:media.9game.cn
 full:sdk.9game.cn
 full:sdklog.9game.cn
 full:sdkyymsg.9game.cn
-full:9ics.cn
 full:adsdk.9imobi.com
 full:9k.com
 full:9kff.com
@@ -1006,12 +1017,13 @@ full:adxlog.9zas5.com
 full:nrkfpt1.9zas5.com
 full:nrkfpt2.9zas5.com
 full:a0c77.com
+full:a2pfs5k90i.com
 full:api.a3733.com
-full:a4xvv2g18l.com
+full:a3p4.net
 full:sdk.a79h.cn
 full:aafanke.cc
+full:sifa.aak7.cn
 full:aaoffice.cn
-full:aapz.com
 full:business.aasdklaw.com
 full:aaxdetect.com
 full:cdn.ab365.com
@@ -1024,6 +1036,7 @@ full:s.abcache.com
 full:wx.abchina.com
 full:pro.abctougu.cn
 full:metrics.abercrombie.cn
+full:smetrics.abercrombie.cn
 full:abond.net
 full:ac010.cn
 full:log.accessflux.com
@@ -1099,7 +1112,6 @@ full:m.adsdsu.cn
 full:adservme.com
 full:adseye.com
 full:logrcv.adseyeservice.com
-full:adsforindians.com
 full:fnapi.adshishi.com
 full:adsimg.s3.cn-northwest-1.amazonaws.com.cn
 full:gz.adsl.cn
@@ -1260,6 +1272,7 @@ full:akrwi.cn
 full:akydw.com
 full:tracker-prd.aldi.com.cn
 full:apis.alenable.com
+full:smetrics.alfalaval.cn
 full:ali-vg-track.algogear.com
 full:alisg-agg-track.algogear.com
 full:fk-track.algogear.com
@@ -1476,6 +1489,8 @@ full:ruikeja-mobileoffice.oss-cn-hangzhou.aliyuncs.com
 full:ry8.oss-cn-shanghai.aliyuncs.com
 full:sd17glass3es1s0pan.oss-us-west-1.aliyuncs.com
 full:shaquevip.oss-cn-zhangjiakou.aliyuncs.com
+full:shuixianry.oss-cn-shenzhen.aliyuncs.com
+full:sogo-download.oss-cn-hongkong.aliyuncs.com
 full:swwwxww.oss-cn-hangzhou.aliyuncs.com
 full:tapad-platform.oss-cn-beijing.aliyuncs.com
 full:tci.oss-ap-southeast-1.aliyuncs.com
@@ -1606,6 +1621,7 @@ full:appgo.cn
 full:feedbackws.fe.apple-dns.cn
 full:metrics.fe.apple-dns.cn
 full:appldnld.apple.com
+full:cstat.apple.com
 full:experiments.apple.com
 full:iadsdk.apple.com
 full:mesu.apple.com
@@ -1655,6 +1671,7 @@ full:audioadx.com
 full:somni.aussiespecialist.cn
 full:omni.australia.cn
 full:somni.australia.cn
+full:so.auto999.cn
 full:m.autobedo.com.cn
 full:33.autohome.com.cn
 full:activity.app.autohome.com.cn
@@ -1909,6 +1926,10 @@ full:sestat.baidu.com
 full:sfp.safe.baidu.com
 full:shadu.baidu.com
 full:share.baidu.com
+full:sjh.baidu.com
+full:sobar.baidu.com
+full:sofire.baidu.com
+full:sofire-dr.baidu.com
 full:sp0.baidu.com
 full:sp1.baidu.com
 full:sp2.baidu.com
@@ -2084,6 +2105,7 @@ full:mss0.bdstatic.com
 full:nspt.bdstatic.com
 full:pic.rmb.bdstatic.com
 full:s.bdstatic.com
+full:sofire.bdstatic.com
 full:su.bdstatic.com
 full:sv.bdstatic.com
 full:youjia.bdstatic.com
@@ -2097,6 +2119,7 @@ full:alldomain.fckfyu.com.a.bdydns.com
 full:funimg.pddpic.com.a.bdydns.com
 full:bear20.com
 full:ad1.beareyes.com.cn
+full:smetrics.beatsbydre.com.cn
 full:beelife.top
 full:hk.bei-min.cn
 full:operate.bei-min.cn
@@ -2106,6 +2129,7 @@ full:beigedi.com
 full:ad.beihai365.com
 full:beizi.biz
 full:bendibao.com
+full:smetrics.benefitcosmetics.com.cn
 full:assp15cn2w.bensiea.com
 full:assp1cn2w.bensiea.com
 full:cpcn2.bensiea.com
@@ -2223,6 +2247,7 @@ full:bllst.cn
 full:blossomfx.cn
 full:data.2ask.blue.com.hk
 full:blueaff.com
+full:social.blued.cn
 full:gg.blueidea.com
 full:bmcx.com
 full:s3.bmp.ovh
@@ -2233,6 +2258,7 @@ full:5k43dvwu.bnzvt.com
 full:n6q9tvrw.bnzvt.com
 full:bobo.com
 full:w.bobocn.cn
+full:smetrics.boehringer-ingelheim.cn
 full:m.bogubogu.cn
 full:click.bokecc.com
 full:imedia.bokecc.com
@@ -2286,6 +2312,7 @@ full:bid.buluken.com
 full:burnercombustion.org.cn
 full:lyftykpahggn.busss.cn
 full:butou.cn
+full:sdn2.buyusdt.me
 full:bvmlt.top
 full:bweqfmuy.shop
 full:bwin2808.com
@@ -2294,9 +2321,9 @@ full:ad.bwton.com
 full:adimage.bwton.com
 full:dlogs.bwton.com
 full:bxsnews.com
-full:analytics.izzi1m3i.bybanking.com
-full:matomo.bybanking.com
-full:plausible.bybanking.com
+full:analytics1.bybanking.com
+full:metrics.izzi1m3i.bybanking.com
+full:posthog-izzi1m3i.bybanking.com
 full:s3a.bytecdn.cn
 full:lf-leads-fe-scm.bytecdn.com
 full:unpkg.byted-static.com
@@ -2386,11 +2413,13 @@ full:apollo.caixin.com
 full:gg.caixin.com
 full:logstat.caixin.com
 full:promote.caixin.com
+full:showimg.caixin.com
 full:ad.caiyunapp.com
 full:meteorology.caiyuncdn.com
 full:api.callget.cn
 full:httpdns.calorietech.com
 full:metrics.calvinklein.cn
+full:smetrics.calvinklein.cn
 full:camelee.cn
 full:applog.camera360.com
 full:collect.camera360.com
@@ -2415,6 +2444,7 @@ full:cashtoutiao.com
 full:super.cat898.com
 full:tracking.cat898.com
 full:prodapi.catwj.com.cn
+full:caziww.shop
 full:cb07whvmx.com
 full:cbh.hl.cn
 full:cbhdmir.cn
@@ -2443,7 +2473,9 @@ full:m.cdbfb.net
 full:miguvideo.cdbfb.net
 full:cdkuaidai.com
 full:s.cdluyi.cn
+full:sjrank.cdluyi.cn
 full:www1.cdluyi.cn
+full:cstat.cdn-apple.com
 full:updates-http.cdn-apple.com
 full:business-ad.cdn-go.cn
 full:gamer.cdn-go.cn
@@ -2556,6 +2588,8 @@ full:tvuser-ch.cedock.com
 full:stats.centbrowser.cn
 full:cftcredit.com
 full:update.cg100iii.com
+full:cgcg01010ht.com
+full:cgcg01060ht.com
 full:mvp.cgdeuvip.com
 full:cgigc.com.cn
 full:chabeihu.hl.cn
@@ -2631,7 +2665,6 @@ full:analytics.webproxy.idc.chinamobile.com
 full:app.m.zj.chinamobile.com
 full:adq.chinaso.com
 full:ads.chinaums.com
-full:a2put.chinaz.com
 full:ip.chinaz.com
 full:stats.chinaz.com
 full:chinazmob.com
@@ -2657,6 +2690,7 @@ full:hpplay.cdn.cibn.cc
 full:metrics.citi.cn
 full:metrics.citi.com.cn
 full:metrics.citibank.cn
+full:smetrics.citibank.cn
 full:metrics.citibank.com.cn
 full:tracker.citicsinfo.com
 full:cityhuitech.com
@@ -2745,6 +2779,7 @@ full:pic.cnmo-img.com.cn
 full:icon.cnmo.com
 full:js.cnmo.com
 full:webcert.cnmstl.net
+full:smuc.cnnfootballclub.com
 full:cnnic.cn
 full:cnnic.net
 full:adi.cnool.net
@@ -2779,6 +2814,7 @@ full:cobitoy.com
 full:coco988.cn
 full:code222.com
 full:codenow.cn
+full:1.codesdq.com
 full:codesoftchina.com
 full:reportwest-midas.codmwest.com
 full:imageads.codoon.com
@@ -2798,6 +2834,7 @@ full:log-eap-in.coloros.com
 full:log-eap-sg.coloros.com
 full:moa-upload-online.coloros.com
 full:moa-upload-online-in.coloros.com
+full:smartcard.apps.coloros.com
 full:com5.com.cn
 full:m.comberry.cn
 full:comfylink.com
@@ -2870,6 +2907,7 @@ full:kunpeng.csdn.net
 full:kunyu.csdn.net
 full:live.csdn.net
 full:medal.blog.csdn.net
+full:silkroad.csdn.net
 full:statistic.csdn.net
 full:zhannei-dm.csdn.net
 full:kunpeng-sc.csdnimg.cn
@@ -2887,6 +2925,7 @@ full:tyyall.gp2install.w150e.com.ctadns.cn
 full:uqaswxey.pelcxxw.com.ctadns.cn
 full:ctags.cn
 full:ads-marketing-vivofs.vivo.com.cn.ctdns.cn
+full:vhs.wwstat.com.ctdns.cn
 full:doubleclick.ctfile.com
 full:mydisplay.ctfile.com
 full:ctjpqg.cn
@@ -2939,7 +2978,6 @@ full:ggjs.d17.cc
 full:d48paxyhx.com
 full:wx.d4t.cn
 full:d5092moci.com
-full:d60o7fh4h.cc
 full:d6883.com
 full:m.d6s2pn5t.cn
 full:d9836.com
@@ -3037,6 +3075,7 @@ full:httpdns.platform.dbankcloud.com
 full:huashan-datahub-drcn.emui.dbankcloud.com
 full:logservice-dra.platform.dbankcloud.com
 full:logservice-dre.platform.dbankcloud.com
+full:logservice1.dbankcloud.com
 full:metrics-dra.dt.dbankcloud.com
 full:metrics-dre.dt.dbankcloud.com
 full:metrics1-drcn.dt.dbankcloud.com
@@ -3050,12 +3089,14 @@ full:dnkeeper-drru.platform.dbankcloud.ru
 full:events-drru.op.dbankcloud.ru
 full:grs-iot.platform.dbankcloud.ru
 full:grs-pub.platform.dbankcloud.ru
+full:0001-metrics1-data-hicloud-com.geac.dbankedge.cn
 full:0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 full:0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 full:adx-dra-op-dbankcloud-com-dra.appacc.dbankedge.cn
 full:adx-dra-op-dbankcloud-com-dra.edge.dbankedge.cn
 full:adx-dra-op-dbankcloud-com-dra.region.dbankedge.cn
 full:adx-dra-op-hicloud-com-dra.appacc.dbankedge.cn
+full:adx-dra-op-hicloud-com-dra.edge.dbankedge.cn
 full:adx-dra-op-hicloud-com-dra.region.dbankedge.cn
 full:events-dra-op-dbankcloud-cn-dra.appacc.dbankedge.cn
 full:events-dra-op-dbankcloud-cn-dra.region.dbankedge.cn
@@ -3074,7 +3115,9 @@ full:grs-dbankcloud-com-dre.appacc-region.dbankedge.cn
 full:grs-dbankcloud-com-dre.region.dbankedge.cn
 full:hisearch-dra-dt-dbankcloud-com-dra.appacc.dbankedge.cn
 full:hisearch-dra-dt-dbankcloud-com-dra.appacc-region.dbankedge.cn
+full:metrics1-data-hicloud-com.ge.dbankedge.cn
 full:metrics1-data-hicloud-com.gere.dbankedge.cn
+full:metrics1-drcn-dt-dbankcloud-cn.ge.dbankedge.cn
 full:metrics1-drcn-dt-dbankcloud-cn.gere.dbankedge.cn
 full:adx-dre-op-hicloud-com-dre.appacc.dbankedge.net
 full:api5-normal-sinfonlineb.dcarapi.com
@@ -3274,7 +3317,6 @@ full:xtyj.lmdbw.com.pages.dnsoe5.com
 full:pdns.dnspod.cn
 full:2481d401.gjuzgsa.com.cdn.dnsv1.com
 full:4fd174f9.tx1.amoywine.com.cdn.dnsv1.com
-full:a48162d8.tyzjstzx.cn.cdn.dnsv1.com
 full:b9731fb0.openinstalls.net.cdn.dnsv1.com
 full:beacon.cdn.qq.com.cdn.dnsv1.com
 full:c09735c0.htsc.xn--jc2a749bpa.com.cdn.dnsv1.com
@@ -3393,6 +3435,7 @@ full:down-fj.trafficmanager.net
 full:downza.cn
 full:bigdata.downza.com
 full:res.doyea.cn
+full:s.doyo.cn
 full:dpurl.cn
 full:daqi.dqapi.cn
 full:ld.dqapi.cn
@@ -3551,7 +3594,6 @@ full:ee99654712225.com
 full:ee99678923512.com
 full:zxz.eeaabb.top
 full:eeeqi.cn
-full:ad.eepw.com.cn
 full:metrics.ef.com.cn
 full:ab.efjkva.com
 full:efusc.com
@@ -3576,6 +3618,7 @@ full:h-adashx.ut.ele.me
 full:advert-server.elecfans.com
 full:www1.elecfans.com
 full:elemecdn.com
+full:smetrics.element14.cn
 full:target.element14.cn
 full:dp-collect.elementagames.com
 full:log.elementagames.com
@@ -3622,7 +3665,6 @@ full:xjkf1.esszqw.com
 full:xjkf3.esszqw.com
 full:xjkf7.esszqw.com
 full:eteun.cn
-full:ethan.wang
 full:ad.etnetchina.cn
 full:etoolads.cn
 full:etoote.com
@@ -3639,6 +3681,7 @@ full:evewan.com
 full:g.x.evolife.cn
 full:evoqueebikeshop.shop
 full:mt0348134492.evpfiiq.cn
+full:ewclqe.shop
 full:a.exam58.com
 full:drovs.excelliance.cn
 full:reg.expolifestyle.com
@@ -3731,6 +3774,7 @@ full:zjkshajm-jopjrtiskd.cn-zhangjiakou.fcapp.run
 full:zjkspbjm-gioluvvsqj.cn-zhangjiakou.fcapp.run
 full:znhwzima-cmcivoowkr.cn-shenzhen.fcapp.run
 full:adtarget.fcbarcelona.cn
+full:smetrics.fcbarcelona.cn
 full:dsp.fcbox.com
 full:hugelog.fcbox.com
 full:fccxgjg.com
@@ -3830,6 +3874,8 @@ full:fonts.googleapis.com
 full:fopsl.cn
 full:hsld271.forceffort.top
 full:metrics.ford.com
+full:smetrics.ford.com
+full:smetrics.sandbox.ford.com
 full:3zmb53.fordmodels.cn
 full:forestseasons.com.cn
 full:formedsglobal.shop
@@ -3887,6 +3933,7 @@ full:dd1.freep.cn
 full:dd2.freep.cn
 full:frj8.cn
 full:cfdf45241688118004.frmzzjp.cn
+full:smetrics.frontline.com.cn
 full:frp8r3le9c.com
 full:frqzio.cn
 full:fsjjrbz.cn
@@ -3927,8 +3974,10 @@ full:fxltsbl.com
 full:uxaz.fxnfk.cn
 full:fy14.cn
 full:nr.fymc.space
+full:fzeyvg.shop
 full:fzqfoil.cn
 full:nb.fzyyjy.cn
+full:simulatelab-datasink.fzzixun.com
 full:router.g263.com
 full:kcc.g31hc.cn
 full:g4z8712756.com
@@ -4108,6 +4157,7 @@ full:push.gifshow.com
 full:push3.gifshow.com
 full:sec-cdn.gifshow.com
 full:sf2018-api.gifshow.com
+full:slink.gifshow.com
 full:style-browse-openapi.test.gifshow.com
 full:ulog.gifshow.com
 full:ulog-hb1az2.v4.gifshow.com
@@ -4155,6 +4205,7 @@ full:puma-api.ptqy.gitv.tv
 full:sdk-cache.video.ptqy.gitv.tv
 full:sdk.ptqy.gitv.tv
 full:serv.vip.ptqy.gitv.tv
+full:si.ptqy.gitv.tv
 full:static.dns.ptqy.gitv.tv
 full:static.ptqy.gitv.tv
 full:store.ptqy.gitv.tv
@@ -4189,6 +4240,7 @@ full:mobile-electronics.edm.globalsources.com
 full:mobile.tradeshow.globalsources.com
 full:premierbuyer.edm.globalsources.com
 full:sentry.globalsources.com
+full:smkt.edm.globalsources.com
 full:summit.edm.globalsources.com
 full:techgifts.tradeshow.globalsources.com
 full:tradeshow.edm.globalsources.com
@@ -4207,6 +4259,7 @@ full:i1.go2yd.com
 full:lx-upload-log.go2yd.com
 full:o.go2yd.com
 full:rl.go2yd.com
+full:si1.go2yd.com
 full:web-track.go2yd.com
 full:godloveme.cn
 full:goforandroid.com
@@ -4256,6 +4309,7 @@ full:apm.gotokeep.com
 full:kad.gotokeep.com
 full:cm.goumaoyuanny.com
 full:mn.goumaoyuanny.com
+full:skn.goumaoyuanny.com
 full:gouzhibao.cn
 full:govkunming.cn
 full:gov.govwza.cn
@@ -4357,6 +4411,8 @@ full:ir-sdk.guardease.com
 full:ares.guazi.com
 full:growth-tracker.guazi.com
 full:sempage.guazi.com
+full:shuzilm-android.guazi.com
+full:shuzilm-android-uni.guazi.com
 full:ldy.gudegame.net
 full:source.gudegame.net
 full:gugulonger.cn
@@ -4388,6 +4444,8 @@ full:gxhzv.cn
 full:gxtvu.com.cn
 full:gxzg.org.cn
 full:hm-tjj.gycss.cn
+full:sm-api.gycss.cn
+full:sm-static.gycss.cn
 full:vypfw.gyxbw.cn
 full:gz-data.com
 full:apiapm.gz4399.com
@@ -4634,6 +4692,7 @@ full:hiecheimaetu.com
 full:higame123.com
 full:apm-ap.yun.hihonor.com
 full:apm-eu.yun.hihonor.com
+full:apm-fr.yun.hihonor.com
 full:apm-ru.yun.hihonor.com
 full:apm-sg.yun.hihonor.com
 full:apm.yun.hihonor.com
@@ -4730,6 +4789,7 @@ full:hjgen.cn
 full:hjpqt.cn
 full:hkhfg.cn
 full:hkt.kim
+full:live-api.hktvmall.com
 full:hktyp.cn
 full:hld9.cn
 full:hljbys.org.cn
@@ -4760,6 +4820,7 @@ full:dh.holaworld.cn
 full:dr.holaworld.cn
 full:st.holaworld.cn
 full:metrics.hollisterco.cn
+full:smetrics.hollisterco.cn
 full:bd1.home8080.cn
 full:bd2.home8080.cn
 full:log.homestyler.com
@@ -4816,6 +4877,7 @@ full:g.hsw.cn
 full:ht55.cn
 full:htftds.com
 full:htggcy.com
+full:htkhyq.shop
 full:htpm.com.cn
 full:jklhgfg.htst273h.com
 full:httpdns.pro
@@ -4880,6 +4942,7 @@ full:uba.huaweicloud.com
 full:kdl.huaxinsp.cn
 full:huayi.top
 full:huayiav.cn
+full:snssdk.huazhu.com
 full:league-admin.huazhuanapp.com
 full:ad.huazirc.com
 full:inner-hw.huazirc.com
@@ -5009,6 +5072,7 @@ full:info.iciba.com
 full:report.iciba.com
 full:report2.iciba.com
 full:ads.icloseli.cn
+full:feedbackws.icloud.com.cn
 full:iconworkshop.cn
 full:file.icve.com.cn
 full:id6.me
@@ -5084,12 +5148,11 @@ full:api.ijunhai.com
 full:res.ijunhai.com
 full:e.ik20nd.cn
 full:m.ik20nd.cn
-full:a3.ikafan.com
-full:a4.ikafan.com
 full:www.ikesepsckslp.cn
 full:posthog.ikuai8.com
-full:static.ilclock.com
+full:smetrics.illumina.com.cn
 full:metrics.ilovematlab.cn
+full:smetrics.ilovematlab.cn
 full:imageter.com
 full:imazingchina.com
 full:log-h5.imdada.cn
@@ -5108,6 +5171,7 @@ full:live-api.immomo.com
 full:paas-push-api.immomo.com
 full:paas-push-api-log.immomo.com
 full:schedule-media.immomo.com
+full:sla-media.immomo.com
 full:atb-stats-api.imolive.tv
 full:imop.com
 full:m.imusic.cn
@@ -5147,6 +5211,7 @@ full:instreet.cn
 full:cane.intel.cn
 full:dogo.intel.cn
 full:intely.cn
+full:smetrics.marketing.interact-lighting.com.cn
 full:ads.inteyun.cn
 full:csbase-sentry-aws-online.intsig.net
 full:inveno.com
@@ -5231,6 +5296,7 @@ full:qosp.iqiyi.com
 full:scs-x.iqiyi.com
 full:search.video.iqiyi.com
 full:serv.vip.iqiyi.com
+full:sns-paopao.iqiyi.com
 full:sports.iqiyi.com
 full:static-d.iqiyi.com
 full:static-s.iqiyi.com
@@ -5331,7 +5397,6 @@ full:jab88.com
 full:jaccsz.com
 full:eventlog.jackpot.de
 full:s.jandan.com
-full:a3.jandan.net
 full:b3.jandan.net
 full:japheth.com.cn
 full:japps.cn
@@ -5393,6 +5458,9 @@ full:qdsdk.jd.com
 full:sdkfp.jd.com
 full:sgm-w.jd.com
 full:sh.jd.com
+full:skclick.jd.com
+full:skdisplay.jd.com
+full:smartopen.jd.com
 full:stat.m.jd.com
 full:tcd-log.m.jd.com
 full:u-x.jd.com
@@ -5458,6 +5526,7 @@ full:fasthuyitool.jidiandian.cn
 full:huyitool.jidiandian.cn
 full:jieanguoji.com
 full:jiedaibao.com
+full:soft.jiegeng.com
 full:jiehunmishu.com
 full:ad.jiemian.com
 full:jiezibook.cn
@@ -5513,7 +5582,6 @@ full:v.jntxst.cn
 full:jt.jnydyfd.com
 full:tp.jnydyfd.com
 full:jnyngg.cn
-full:job592.com
 full:bd3.jobui.com
 full:hiorange1.jobui.com
 full:yqg.jobui.com
@@ -5540,6 +5608,7 @@ full:jshbbs.cn
 full:buocoanhyferyv.jsjmgygs.com
 full:jsmxkj.com
 full:jspcdn.cn
+full:countly.jspp.com
 full:fpb1.jsq886.com
 full:jstm2m.cn
 full:jsxqhr.com
@@ -5608,6 +5677,7 @@ full:ad.k98y.cn
 full:k9o.cn
 full:log.kaayun.com
 full:wp.kaboss.cn
+full:kabviy.shop
 full:ds1.kaijia.com
 full:sdk.kaijia.com
 full:kaikai168.cn
@@ -5621,6 +5691,7 @@ full:chat-platform-open.kakamobi.cn
 full:jiaxiao-awd.kakamobi.cn
 full:scs.kakamobi.cn
 full:short-video.kakamobi.cn
+full:smart-789.kakamobi.cn
 full:swallow.kakamobi.cn
 full:js.kalvinbg.cn
 full:kandel.cn
@@ -5632,6 +5703,7 @@ full:dm.kantsuu.com
 full:kanuomei.com
 full:download.kaobeitu.com
 full:kaoyan365.cn
+full:smetrics.karcher.cn
 full:bee.kascend.com
 full:kashichang.cn
 full:oss.kazhifu.com
@@ -5687,6 +5759,7 @@ full:service-api.kingsoft-office-service.com
 full:up.wps.kingsoft.com
 full:kinleung.cn
 full:metrics.kioxia.com.cn
+full:smetrics.kioxia.com.cn
 full:kissfang.cn
 full:kivo.fun
 full:umami.kiz.ac.cn
@@ -5738,6 +5811,7 @@ full:kswk.kol.top
 full:kolisfmy.shop
 full:info.kollmorgen.cn
 full:dpi.networkorder.komect.com
+full:smetrics.kone.cn
 full:adsmart.konka.com
 full:sdkapi.kookong.com
 full:koolearn.com
@@ -5763,6 +5837,7 @@ full:lf6-imcloud-file-sign.bytetos.com.download.ks-cdn.com
 full:meawn5.innittapp.com.download.ks-cdn.com
 full:p3yw7u.innittapp.com.download.ks-cdn.com
 full:config-p2p-other.vcloud.ks-live.com
+full:slb-p2p.vcloud.ks-live.com
 full:ksapisrv.com
 full:jsd.v3-otschedule.ksc-test.com
 full:jxedtpartner.ksedt.com
@@ -5833,6 +5908,7 @@ full:multi-az-ad.kuaishou.com
 full:pay.ssl.kuaishou.com
 full:promotion-partner.kuaishou.com
 full:sentry.kuaishou.com
+full:sixinpic.kuaishou.com
 full:special.m.kuaishou.com
 full:traffic-monitor.kuaishou.com
 full:ug-fission.kuaishou.com
@@ -5922,6 +5998,9 @@ full:sdn.kugou.com
 full:searchrecommend.kugou.com
 full:sentry.kugou.com
 full:serveraddr.service.kugou.com
+full:singerimg.kugou.com
+full:singerimgretry.kugou.com
+full:softstart.kugou.com
 full:splashimgbssdl.yun.kugou.com
 full:splashimgretrybssdl.cloud.kugou.com
 full:tj.kugou.com
@@ -6329,6 +6408,7 @@ full:luping.net.cn
 full:luyouxia.net
 full:lvxingxian.cn
 full:lw6.cn
+full:lwdrdu.shop
 full:lwfw88.cn
 full:lwlqsgr.cn
 full:log.lxjjkj.com
@@ -6394,6 +6474,7 @@ full:markiapp.com
 full:sdk.markmedia.com.cn
 full:api3.matangame.com
 full:metrics.mathworks.cn
+full:smetrics.mathworks.cn
 full:max3d.cc
 full:maxreturn.cn
 full:mm.maxthon.cn
@@ -6588,6 +6669,7 @@ full:sa.tv.global.mi.com
 full:sdk-anti-addiction.g.mi.com
 full:se.tv.global.mi.com
 full:sentry.d.mi.com
+full:sk.tv.global.mi.com
 full:stat.youpin.mi.com
 full:th.tv.global.mi.com
 full:tk.d.mi.com
@@ -6674,6 +6756,7 @@ full:adv.l7.34.sec.miui.com
 full:adv.sec.miui.com
 full:adv.sec.intl.miui.com
 full:ams-howl.api.intl.miui.com
+full:analytics.ff.avast.sec.miui.com
 full:api-ipv4.browser.miui.com
 full:api-rec.stellar.intl.miui.com
 full:api.accelerator.intl.miui.com
@@ -6749,6 +6832,7 @@ full:r.browser.miui.com
 full:r.browser.intl.miui.com
 full:reader.browser.miui.com
 full:security.browser.miui.com
+full:sentry.sec.miui.com
 full:sgp-howl.api.intl.miui.com
 full:srv.greenguard.sec.miui.com
 full:stat.miui.com
@@ -6813,6 +6897,7 @@ full:logd.api.moji.com
 full:lvwhw.moji.com
 full:oss4bpc.moji.com
 full:oss4liview.moji.com
+full:sns.api.moji.com
 full:stat.moji.com
 full:uupt.api.moji.com
 full:vdo.api.moji.com
@@ -6922,8 +7007,11 @@ full:nsp-logservice-hiview-p05-dra.obs.ap-southeast-3.myhuaweicloud.com
 full:nsp-logservice-hiview-p06-dra.obs.ap-southeast-3.myhuaweicloud.com
 full:nsp-logservice-hiview-p07-dra.obs.ap-southeast-3.myhuaweicloud.com
 full:nsp-logservice-hiview-p08-dra.obs.ap-southeast-3.myhuaweicloud.com
+full:nsp-logservice-hiview-p40-drcn.obs.cn-north-2.myhuaweicloud.com
+full:nsp-logservice-hiview-p41-drcn.obs.cn-north-2.myhuaweicloud.com
 full:nsp-logservice-hiview-p43-drcn.obs.cn-north-2.myhuaweicloud.com
 full:nsp-logservice-hiview-p50-drcn.obs.cn-north-2.myhuaweicloud.com
+full:nsp-logservice-weardevice-p42-drcn.obs.cn-north-2.myhuaweicloud.com
 full:nsp-logservice-weardevice-p51-drcn.obs.cn-north-2.myhuaweicloud.com
 full:t7qmlfbt1hn9.obs.cn-north-1.myhuaweicloud.com
 full:myhug.cn
@@ -7071,6 +7159,8 @@ full:sentry.netease.com
 full:sentry.epay.ntes53.netease.com
 full:sentry2.lx.netease.com
 full:shark-tracer.netease.com
+full:sigma-agentlog-mumusdk.proxima.nie.netease.com
+full:silk.lx.netease.com
 full:statis.push.netease.com
 full:study-image.nos.netease.com
 full:vmonitor.ws.netease.com
@@ -7143,7 +7233,6 @@ full:nryqr.cn
 full:c.ns8d.com
 full:ntfsformac.cc
 full:ntfsformac.cn
-full:2.android.pool.ntp.org
 full:m3ukb6sy0p.ntpeovv.cn
 full:ntu6.cn
 full:log.ntyy888.com
@@ -7205,9 +7294,11 @@ full:oneapm.com
 full:oneliner.cn
 full:click.oneplus.cn
 full:apaff.oneplus.com
+full:uc-track-ru.oneplus.com
 full:open.oneplus.net
 full:data-ads.oneplusmobile.com
 full:natdetection.onethingpcs.com
+full:sms-account-box.onethingpcs.com
 full:adm.oneway.mobi
 full:ads.oneway.mobi
 full:ag-tk.oneway.mobi
@@ -7270,6 +7361,7 @@ full:img.oraohui.cn
 full:activity.sunlogin.oray.com
 full:hsk-api.oray.com
 full:hsk-api-v2.oray.com
+full:sl-log.oray.net
 full:orcaslicer.cn
 full:www.ordedr.com
 full:os22.cn
@@ -7384,6 +7476,7 @@ full:pepsico.com.cn
 full:pfhub.petitfute.cn
 full:pexnjio.cn
 full:pg88.cn
+full:smetrics.marketing.lighting.philips.com.cn
 full:phire.cn
 full:h5.phone-card.cn
 full:photozoomchina.com
@@ -7525,6 +7618,7 @@ full:pusidun.cn
 full:pusure.com
 full:20251217.pvdxy.com
 full:bugly.cros.wr.pvp.net
+full:smetrics.pwccn.com
 full:target.pwccn.com
 full:e.px69z.cn
 full:m.px69z.cn
@@ -7623,6 +7717,7 @@ full:res.qiguoread.com
 full:haostat.qihoo.com
 full:js.passport.qihucdn.com
 full:sdp.qihucdn.com
+full:sjws.ssl.qihucdn.com
 full:updateleak.qihucdn.com
 full:appi.qijizuopin.com
 full:qijpaih.cn
@@ -8036,6 +8131,10 @@ full:services.xiangji.qq.com
 full:setting.snswin.qq.com
 full:sh.preview.ftn.qq.com
 full:short.weixin.qq.com
+full:show-msgch.qq.com
+full:sngapm.qq.com
+full:sngmta.qq.com
+full:snowflake.qq.com
 full:soup.v.qq.com
 full:spark-static.gamecenter.qq.com
 full:sqsh.3g.qq.com
@@ -8309,7 +8408,6 @@ full:r6g.cn
 full:r7j.cn
 full:c.r9uqp.cn
 full:a2.rabbitpre.com
-full:data-ee807be806.radiokw.de
 full:inscname1.rae8438syt.com
 full:raeqqe.cn
 full:p.raidmedia.com.cn
@@ -8333,6 +8431,8 @@ full:iot-eu-logser.realme.com
 full:iot-in-logser.realme.com
 full:iot-logser.realme.com
 full:sentry.realme.net
+full:adx-ads.realmemobile.com
+full:adx-in-ads.realmemobile.com
 full:bdapi-ads.realmemobile.com
 full:bdapi-in-ads.realmemobile.com
 full:data-ads.realmemobile.com
@@ -8344,6 +8444,7 @@ full:a8cv.jp.redodopower.com
 full:api.redx.vip
 full:images.response.reedexpo.com.cn
 full:news.reedexpo.com.cn
+full:solutions.refinitiv.cn
 full:relish.com.cn
 full:www2.info.renesas.cn
 full:ebp.renren.com
@@ -8376,6 +8477,7 @@ full:crash.rnote.com
 full:tags.roberthalf.cn
 full:a.rohde-schwarz.com.cn
 full:metrics.rolex.cn
+full:smetrics.rolex.cn
 full:dualstack-collection.rong-edge.com
 full:stats.rong-edge.com
 full:rong360.com
@@ -8401,7 +8503,6 @@ full:sensorsdata.ruguoapp.com
 full:rumt-sg.com
 full:rumt-zh.com
 full:abc.ruodian360.com
-full:3pgapi1.ruyishangcheng.top
 full:rvbztg.cn
 full:rvzlobj.cn
 full:rwpt.top
@@ -8425,6 +8526,7 @@ full:404.safedog.cn
 full:saitef.cn
 full:salussaunasonline.shop
 full:cn-api.mcsvc.samsung.com.cn
+full:smetrics.samsung.com.cn
 full:samsungeshop.com.cn
 full:analytics-api.samsunghealthcn.com
 full:biz5.sandai.net
@@ -8583,6 +8685,7 @@ full:ks.shijiaostudy.com
 full:shilian168.cn
 full:shinedaily.cn
 full:ocpc-api.shinet.cn
+full:shua-music.shinet.cn
 full:metrics-v1.shiyue.com
 full:ad-pool.shiyuegame.com
 full:name.shkuiying.com
@@ -8590,9 +8693,12 @@ full:ad.shobo.cn
 full:1.shopit.cn
 full:sentry.shoplazza.com
 full:shopmaxusersatzteile.shop
+full:shoppkk.com
+full:shoujiawang.cn
 full:ads-shopping.shouqianba.com
 full:d1.showself.com
 full:colllog.shrkar.com
+full:shrobotics.cn
 full:res.shryou.com
 full:cloud.shtac.cn
 full:1178.shucong.com
@@ -8600,22 +8706,36 @@ full:common.shuhonggz.com
 full:sdk.shuhonggz.com
 full:stat.shuhonggz.com
 full:stg.shuhonggz.com
+full:shuidi5g.com
+full:shuiguo.com
+full:shujul.cn
 full:p2-sh-fdl.shukwai.com
 full:ad.shunchangzhixing.com
 full:report.shunchangzhixing.com
 full:js.shunqi.com
 full:imgxxx.shunxincar.cn
 full:adashx.ut.shuqi.com
+full:shuqw.com
 full:img.shurongdai.cn
 full:mprs.shurongdai.cn
 full:orion.shurongdai.cn
 full:adstracking.shuwenkeji.cn
 full:cdn-cbd-advert-prod.shuxinyc.com
+full:shuzilm.cn
+full:shxinjie.cn
 full:77rtetsl1uwn4i.shyaoxu.com
 full:xingya-ad-track.shytkjgs.com
 full:ads-monitoring.shziyi.com
 full:t.siemens.com.cn
+full:sifugu.cn
+full:sifuhe.cn
+full:sigmob.com
+full:smetrics.marketing.signify.com.cn
+full:siguatv.cn
 full:sdk.silanggame.com
+full:simengadx.com
+full:simicloud.com
+full:simonzody.com
 full:2016.sina.cn
 full:9ibbcq2d.sina.cn
 full:ad.cj.sina.cn
@@ -8646,6 +8766,7 @@ full:sax.sina.cn
 full:saxs.sina.cn
 full:sdkapp.mobile.sina.cn
 full:sdkclick.mobile.sina.cn
+full:slog.sina.cn
 full:taiji.sina.cn
 full:trends.mobile.sina.cn
 full:u1.img.mobile.sina.cn
@@ -8698,6 +8819,7 @@ full:sax9.sina.com.cn
 full:saxn.sina.com.cn
 full:saxs.sina.com.cn
 full:sbeacon.sina.com.cn
+full:slog.sina.com.cn
 full:woocall.sina.com.cn
 full:s3.pfp.sina.net
 full:adimg.gslb.sinaedge.com
@@ -8714,9 +8836,15 @@ full:d8.sinaimg.cn
 full:newspush.sinajs.cn
 full:rs.sinajs.cn
 full:tjs.sjs.sinajs.cn
+full:sinawap.com
+full:sirsplajp.com
 full:analytics.sixt.cn
+full:siyuanmall.com
 full:common.api.siyunyatwo.com
 full:1.sj33.net
+full:sjdjcn.cn
+full:sjds.net
+full:sjoy7rq.cn
 full:pay1.sjw588.com
 full:b4ce3fe9-9.sjxydc.com
 full:m.sjzhushou.com
@@ -8734,9 +8862,12 @@ full:push.skysrt.com
 full:static-us-img.skywork.ai
 full:update01.skyworth-cloud.com
 full:analytics.skywt.cn
+full:sm-tc.cn
+full:sm.cn
 full:cid-ks-click.smallfighter.com
 full:cid-landpage.smallfighter.com
 full:cid-materials-cdn.smallfighter.com
+full:smart-dmp.com
 full:data.aftersales.smart.com
 full:data.ajo-dev.notifications.future.smart.com
 full:data.ajo-dev.srv.smart.com
@@ -8751,6 +8882,11 @@ full:data.stage-notifications.future.smart.com
 full:form-submission-workspace.ajo-stage.srv.smart.com
 full:form-submission.marketing.smart.com
 full:raffle-entry.info.smart.com
+full:smetrics.future.smart.com
+full:sms.info.smart.com
+full:smartadserver.cn
+full:smarttrade.cn
+full:smucdn.com
 full:app-api.smzdm.com
 full:res-ga.smzdm.com
 full:rtx.smzdm.com
@@ -8760,14 +8896,23 @@ full:sensors.snappea.com
 full:misc.api.snaptube.app
 full:sensors.snaptube.app
 full:app.snipastekn.cn
+full:snmi.cn
+full:snssdk.com
+full:sntzq.com
 full:ttxyajs.data.snv1.com
+full:snyu.com
 full:1.snzfj.net
+full:snzsb.com
 full:mbrowser.news.so.com
 full:mbsug.ssl.so.com
 full:p.sug.so.com
 full:spro.so.com
 full:tran.news.so.com
 full:wenku.so.com
+full:soarfi.cn
+full:soarpower.com
+full:sobot.com
+full:social-touch.com
 full:wct.softonic.cn
 full:123.sogou.com
 full:files2.sogou.com
@@ -8831,6 +8976,9 @@ full:yule.sohu.com
 full:click.hd.sohu.com.cn
 full:pb.hd.sohu.com.cn
 full:cdn.sohucs.com
+full:smetrics.solidigmtech.com.cn
+full:smetrics.solidigmtechnology.cn
+full:solitaire47.com
 full:rtb-uswest-ak.solomath.com
 full:gg.sonhoo.com
 full:sc.sonystyle.com.cn
@@ -8892,12 +9040,14 @@ full:sdk.spstmind.com
 full:sq1005.cn
 full:sqcat.cn
 full:sr0.cn
+full:sracyn.shop
 full:srbzw.cn
 full:srgnmsrg.com
 full:srqxnvjdd.com
 full:tracking.ssab.cn
 full:www.ssgltl.cn
 full:data.ssports.com
+full:show.ssports.com
 full:3.ssqzj.com
 full:s2-111226.ssrcdn.com
 full:s2-11583.ssrcdn.com
@@ -8932,7 +9082,6 @@ full:suavasua.vn
 full:sucaibar.com
 full:www.sufeinet.com
 full:sugodeku.com
-full:a36.suguangxx.com
 full:uc9.suinidai.com.cn
 full:client-dmp.suishenyun.cn
 full:log-dmp.suishenyun.cn
@@ -8966,6 +9115,8 @@ full:bdunion1.suxiazai.com
 full:analytics.sve.cc
 full:api.sve.cc
 full:api.taboola.sve.cc
+full:181766evnh.svexagl.com
+full:181767evnh.svexagl.com
 full:ddos-3f992a7e3c604d3d8eef1b4da9aa8c28.svipgulr.com
 full:m-mall.svw-volkswagen.com
 full:swesz.cn
@@ -9135,6 +9286,11 @@ full:rj.m.taobao.com
 full:rtb.julang.taobao.com
 full:s.click.taobao.com
 full:sdkinit.taobao.com
+full:simaba.taobao.com
+full:simaba.m.taobao.com
+full:simba.taobao.com
+full:simba.m.taobao.com
+full:sjarvis.taobao.com
 full:taoquan.taobao.com
 full:temai.taobao.com
 full:tmallequity.taobao.com
@@ -9156,7 +9312,6 @@ full:taofen8.com
 full:taojike.com.cn
 full:taoroad.com.cn
 full:taou.cn
-full:app-sentry.taou.com
 full:qw2v.taoxiehui.cn
 full:adn.tapapis.cn
 full:gid.tapapis.cn
@@ -9194,6 +9349,7 @@ full:tchkcc.cn
 full:mo-8g9pada351d3608b-1370235136.ap-shanghai.app.tcloudbase.com
 full:qg-1gw5q2le2e96fbfc-1332757360.tcloudbaseapp.com
 full:apk-upgrade.tcsdzz.com
+full:snakeupload.tcsdzz.com
 full:trace.tctpwebank.com
 full:tracev6.tctpwebank.com
 full:tctp.tctpwebankcdn.net
@@ -9203,6 +9359,7 @@ full:2000.td0000.cn
 full:app.td2026.cn
 full:sg.tdatamaster.com
 full:tdataspace.com
+full:site.tdk.cn
 full:tracking.tdk.cn
 full:tdlop7tsme.com
 full:mb65wp01.sched.dma-dk.tdnsdl1.cn
@@ -9284,6 +9441,7 @@ full:shop-cdn.tenclass.com.cn
 full:wxadd6222c2c79117e.shop.tenclass.com.cn
 full:bbg-crm.tenclass.net.cn
 full:ip.tenclass.net.cn
+full:sj-producer.tenclass.net.cn
 full:study.tenclass.net.cn
 full:tendata.cn
 full:tendata.net
@@ -9356,7 +9514,6 @@ full:sdk.tianzongyouxi.com
 full:tiaosa.cn
 full:tiexing.com
 full:tiffany.cn
-full:lf0-ad-ba-private-sg.tiktok.com
 full:s2f.time.edu.cn
 full:lyric.tingmall.com
 full:tingmin.com.cn
@@ -9383,6 +9540,7 @@ full:tlsgq.cn
 full:err.tmall.com
 full:fans.m.tmall.com
 full:photo.tmrmixer.cn
+full:site-p2p-ads.tngdigital.com.my
 full:tnjvz.cn
 full:pxx.tnklrs.cn
 full:hbv.tobeacon.cn
@@ -9486,7 +9644,6 @@ full:copyapi.data.tryine.com
 full:img.tryineeditor.tryinegroup.com
 full:ts166.net
 full:001.tscopy.cn
-full:tsgyg.cn
 full:tslcyh.cn
 full:hm.tslyun.com
 full:tsyouto.cn
@@ -9522,6 +9679,7 @@ full:tumeite.cn
 full:analy.tuniu.cn
 full:pic-ad-ld.tupian1234.com
 full:unpkg.byted-static.com.w.alikunlun.com.t.tushuokeji.net
+full:smetrics.tuvsud.cn
 full:tuxi.com.cn
 full:bmglb.tuyoo.com
 full:open-fish3d.tuyoo.com
@@ -9529,6 +9687,7 @@ full:fishapp-hw.tuyougame.com
 full:tvabqt.cn
 full:tvdpebx.cn
 full:libs.tvmao.cn
+full:slib.tvmao.cn
 full:tvrom.cn
 full:b.tvsou.com
 full:md.tvzhe.com
@@ -9545,6 +9704,7 @@ full:m.txtxr.com
 full:ty.cn
 full:tj.tyanw.cn
 full:photo.tycwpx.cn
+full:typdm.tydevice.com
 full:ld.tyzjstzx.cn
 full:tzcfyre.cn
 full:tzdmp.com
@@ -9595,6 +9755,7 @@ full:navigis.uc.cn
 full:partner.uc.cn
 full:pixiu-sdk.uc.cn
 full:s-adashx.ut.uc.cn
+full:site.uc.cn
 full:ssp-sdk-config.uc.cn
 full:t.uc.cn
 full:track.uc.cn
@@ -9626,6 +9787,7 @@ full:puds.ucweb.com
 full:px-intl.ucweb.com
 full:safe.ucweb.com
 full:sea.napi.ucweb.com
+full:slot.union.ucweb.com
 full:uc.ucweb.com
 full:uc9.ucweb.com
 full:ucads.ucweb.com
@@ -9675,6 +9837,8 @@ full:a.umilu.com
 full:umiwi.com
 full:u.umm6.cn
 full:ccb.uncle-ad.com
+full:smp.uncletalk.com
+full:vhs.wwstat.com.eo.unicomcdn.com.cn
 full:unionli.com
 full:unionsky.cn
 full:unionsy.com
@@ -9720,7 +9884,6 @@ full:in1.feed.uu.cc
 full:jdlog.uu.cc
 full:ms-report.uu.cc
 full:sdklog.uu.cc
-full:uucm.cn
 full:land.uufan.com.cn
 full:uulucky.com
 full:tj.uuname.cn
@@ -9759,7 +9922,6 @@ full:v66v66.com
 full:m.v76rk.cn
 full:v84tz11w7.com
 full:va3yq7si6w.com
-full:vai1.top
 full:valuesponsor.com
 full:vamaker.com
 full:m.vandream.com
@@ -9808,6 +9970,7 @@ full:m.gdt.vip1790.cn
 full:vipads.cn
 full:in.vipliangmei.com
 full:stats.visaphotofast.com
+full:smetrics.visitsingapore.com.cn
 full:visvn.cn
 full:ppg.viviv.com
 full:adlog.vivo.com
@@ -9874,6 +10037,7 @@ full:pnrt-stsdk.vivo.com.cn
 full:prt-newdev-stsdk.vivo.com.cn
 full:prt-stsdk.vivo.com.cn
 full:risk-fp-openapi.vivo.com.cn
+full:skill-platform-prd.vivo.com.cn
 full:ssp.vivo.com.cn
 full:st-ads-jssdk.vivo.com.cn
 full:st-adsgame.vivo.com.cn
@@ -9942,6 +10106,7 @@ full:asia-vpushonrt-stsdk.vivoglobal.com
 full:asia-vpushort-stsdk.vivoglobal.com
 full:attr-asia.vivoglobal.com
 full:br-p.vivoglobal.com
+full:cl-monitor-stsdk.vivoglobal.com
 full:cl-vcode-api.vivoglobal.com
 full:cname-asia-comonrt-stsdk.vivoglobal.com
 full:cname-asia-st-exappupgrade.vivoglobal.com
@@ -9953,6 +10118,7 @@ full:cname-sin01-stsdk09.vivoglobal.com
 full:co-album-api.vivoglobal.com
 full:co-cota.vivoglobal.com
 full:co-domaincfg.vivoglobal.com
+full:co-monitor-stsdk.vivoglobal.com
 full:co-onrt-stsdk.vivoglobal.com
 full:co-ort-stsdk.vivoglobal.com
 full:co-romsp-unifyconfig.vivoglobal.com
@@ -9968,6 +10134,7 @@ full:eu-api-stsdk.vivoglobal.com
 full:eu-cota.vivoglobal.com
 full:eu-domaincfg.vivoglobal.com
 full:eu-errup.vivoglobal.com
+full:eu-monitor-stsdk.vivoglobal.com
 full:eu-nrt-stsdk.vivoglobal.com
 full:eu-onrt-stsdk.vivoglobal.com
 full:eu-ort-stsdk.vivoglobal.com
@@ -10023,6 +10190,7 @@ full:in-vpushort-stsdk.vivoglobal.com
 full:kz-cname-sin01-bigdata.vivoglobal.com
 full:kz-cota.vivoglobal.com
 full:kz-err-up.vivoglobal.com
+full:kz-monitor-stsdk.vivoglobal.com
 full:kz-onrt-stsdk.vivoglobal.com
 full:kz-ort-stsdk.vivoglobal.com
 full:kz-p.vivoglobal.com
@@ -10036,6 +10204,7 @@ full:kz-timesync.vivoglobal.com
 full:kz-vcode-api.vivoglobal.com
 full:kz-vcode-od.vivoglobal.com
 full:kz-vcode-or.vivoglobal.com
+full:monitor-stsdk.vivoglobal.com
 full:mx-album-api.vivoglobal.com
 full:mx-cota.vivoglobal.com
 full:mx-domaincfg.vivoglobal.com
@@ -10052,6 +10221,7 @@ full:mx-vcode-api.vivoglobal.com
 full:mx-vcode-od.vivoglobal.com
 full:mx-vcode-or.vivoglobal.com
 full:onrt-stsdk.vivoglobal.com
+full:pe-monitor-stsdk.vivoglobal.com
 full:ru-album-api.vivoglobal.com
 full:ru-analyzer-appstore.vivoglobal.com
 full:ru-api-stsdk.vivoglobal.com
@@ -10088,6 +10258,7 @@ full:tr-cota.vivoglobal.com
 full:tr-domaincfg.vivoglobal.com
 full:tr-err-up.vivoglobal.com
 full:tr-gdpr-vgc-datacenter.vivoglobal.com
+full:tr-monitor-stsdk.vivoglobal.com
 full:tr-onrt-stsdk.vivoglobal.com
 full:tr-ort-stsdk.vivoglobal.com
 full:tr-p.vivoglobal.com
@@ -10099,6 +10270,7 @@ full:tr-timesync.vivoglobal.com
 full:tr-vcode-api.vivoglobal.com
 full:tr-vcode-od.vivoglobal.com
 full:tr-vcode-or.vivoglobal.com
+full:uk-monitor-stsdk.vivoglobal.com
 full:uk-timesync.vivoglobal.com
 full:za-p.vivoglobal.com
 full:zasc-cota.vivoglobal.com
@@ -10193,6 +10365,7 @@ full:wanchuweilai.com
 full:adx-fb.wandoujia.com
 full:analytics.med.wanfangdata.com.cn
 full:wanfeng1.com
+full:wangbiaowangzhan.cn
 full:light-client-log.pro.wangdahn.com
 full:mlog.wangsu.com
 full:wangyouxs.cn
@@ -10291,6 +10464,7 @@ full:dsp.edm.weibo.cn
 full:game.weibo.cn
 full:huodong.weibo.cn
 full:promote.biz.weibo.cn
+full:shorturl.biz.weibo.cn
 full:ad.weibo.com
 full:alitui.weibo.com
 full:game.weibo.com
@@ -10336,6 +10510,7 @@ full:mtrace.wetvinfo.com
 full:whalecloud.com
 full:apix6.occhat1.win.whecloud.com
 full:whjzjx.cn
+full:whoami.akamai.net
 full:ml102.whpnd.cn
 full:w.whydqy.cn
 full:intl-sdklog.whyrtc.com
@@ -10603,6 +10778,7 @@ full:ads-video-al.xhscdn.com
 full:ads-video-qc.xhscdn.com
 full:ads-vp5.xhscdn.com
 full:fe-video-qc.xhscdn.com
+full:sns-img-qn.xhscdn.com
 full:xhslive-image.xhscdn.com
 full:xhxtdjx.com
 full:xhydrs.cn
@@ -10691,6 +10867,7 @@ full:box.pandora.xiaomi.com
 full:br-miuilog.sms.intl.xiaomi.com
 full:bsp.sasdc.pandora.xiaomi.com
 full:bss.pandora.xiaomi.com
+full:bugreport.pt.xiaomi.com
 full:c3-bgp.pandora.xiaomi.com
 full:c3mini.pandora.xiaomi.com
 full:callback.xmpush.xiaomi.com
@@ -10708,6 +10885,7 @@ full:dvb.pandora.xiaomi.com
 full:emq.xmpush.xiaomi.com
 full:extranet.ap-southeast-1.miui-l7-feedback.qkou0akepj.elb.xiaomi.com
 full:extranet.ap-southeast-1.miui-l7-feedback.s3hawgekth.elb.xiaomi.com
+full:extranet.c3.bigdata-l7-dp-lan.x0x8wmy6im.elb.xiaomi.com
 full:extranet.c3.feedback.2ddfrkx42q.elb.xiaomi.com
 full:f6.market.xiaomi.com
 full:file.cdn.mvideo.xiaomi.com
@@ -10734,6 +10912,8 @@ full:in-miuilog.sms.intl.xiaomi.com
 full:lg-bgp-misc.pandora.xiaomi.com
 full:lite.a.market.xiaomi.com
 full:live.miphone.pandora.xiaomi.com
+full:log.pt.xiaomi.com
+full:logs.n.xiaomi.com
 full:mantual.pandora.xiaomi.com
 full:media.pre.pandora.xiaomi.com
 full:mi4crawler.pandora.xiaomi.com
@@ -10746,6 +10926,7 @@ full:mishop.pandora.xiaomi.com
 full:mm-miuilog.sms.intl.xiaomi.com
 full:mob.pandora.xiaomi.com
 full:mon.be.xiaomi.com
+full:monitor.scf.pt.xiaomi.com
 full:mx-miuilog.sms.intl.xiaomi.com
 full:my-miuilog.sms.intl.xiaomi.com
 full:netcheck.pandora.xiaomi.com
@@ -10766,6 +10947,7 @@ full:pull.mitv.pandora.xiaomi.com
 full:qiye.xiaomi.com
 full:redirect.pandora.xiaomi.com
 full:register.xmpush.global.xiaomi.com
+full:report.n.xiaomi.com
 full:resolver.mi.xiaomi.com
 full:rtmpott.pandora.xiaomi.com
 full:ru-api.xmpush.global.xiaomi.com
@@ -10781,12 +10963,14 @@ full:sdkconfig.india.xiaomi.com
 full:sdkconfig.intl.xiaomi.com
 full:sdkconfig.rus.xiaomi.com
 full:secure.report.iss.xiaomi.com
+full:sentry.be.xiaomi.com
 full:sentry.pay.xiaomi.com
 full:sf0.market.xiaomi.com
 full:sgp-api.xmpush.global.xiaomi.com
 full:shoes.app-xae.xiaomi.com
 full:shop.pandora.xiaomi.com
 full:ssp.xiaomi.com
+full:staging.stat.pt.xiaomi.com
 full:stat.pandora.xiaomi.com
 full:stat.www.xiaomi.com
 full:static.game.xiaomi.com
@@ -11021,6 +11205,9 @@ full:mou.niu.xunlei.com
 full:play-record.lixian.vip.xunlei.com
 full:scene.vip.xunlei.com
 full:sentry.xunlei.com
+full:soa-vip-ssl.xunlei.com
+full:soagw-live-ssl.xunlei.com
+full:soagw.pw.xunlei.com
 full:stat-download-ssl.xunlei.com
 full:stat.download.xunlei.com
 full:static-xl9-ssl.xunlei.com
@@ -11114,6 +11301,7 @@ full:prism.ybaobx.com
 full:df101.yblar.cn
 full:ybren.com
 full:ych168.cn
+full:shu1.ycjfpt.com
 full:ycxjtd.com
 full:yd126.com
 full:cfjd8469.yd666cdn.com
@@ -11188,7 +11376,6 @@ full:applog.yiche.com
 full:d2.yiche.com
 full:log.ycapp.yiche.com
 full:api.yidaomobi.com
-full:0pfw.yide.com
 full:imagelx.yidianzixun.com
 full:l.yidianzixun.com
 full:lx-upload-log.yidianzixun.com
@@ -11404,6 +11591,7 @@ full:youzu.com
 full:yoyi.tv
 full:analysis.yozocloud.cn
 full:yppw666.cn
+full:yrsktq.shop
 full:yrxmr.com
 full:xinge3344.ys168.com
 full:ys630.com
@@ -11591,6 +11779,7 @@ full:zanox.com.cn
 full:zantainet.com
 full:ads.zaobao.com
 full:zapads.zapak.com
+full:zaqsfttz.shop
 full:zaxdcredit.cn
 full:zaxdcredit.com
 full:p3.zbjimg.com
@@ -11630,6 +11819,7 @@ full:zhangxinzhixun.com
 full:push.zhangyue.com
 full:sys.zhangyue.com
 full:saad.ms.zhangyue.net
+full:smad.ms.zhangyue.net
 full:zhantai.com
 full:zhanzhang.net
 full:www.zhaohainan.cn
@@ -11638,11 +11828,14 @@ full:api.zhaomishijie.com
 full:storage-public.zhaopin.cn
 full:mg09.zhaopin.com
 full:zhaozecheng.cn
+full:slotabrosdev.zharev.com
+full:slotabrosuat.zharev.com
 full:www.zheguankj.com
 full:zhenai.com
 full:mh1.zhengdongwuye.cn
 full:zhenxinet.com
 full:pv.zhiding.cn
+full:soft.zhifeng-3.cn
 full:zhigao5191.com
 full:zhihei.com
 full:adstatic.zhihu.com
@@ -11843,6 +12036,7 @@ full:zlongad.com
 full:zmdesf.cn
 full:zmg15qfvi.com
 full:zmhqhuq.cn
+full:zmoiupbp.shop
 full:oss.zmyiot.com
 full:5gn.znsker.com
 full:qy.znz888.com

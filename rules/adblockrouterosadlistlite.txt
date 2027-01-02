@@ -3,9 +3,9 @@
 # Description: 适用于 RouterOS AdList 的去广告合并规则，每 12 小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、jiekouAD、AWAvenue Ads Rule、anti-AD、HalfLife、DD-AD、晴雅广告拦截规则、SMAdHosts、那个谁520规则、TTDNS、茯苓广告规则、HG、DNS-Kuner拦截列表、SmartTV、DNS-Blocklists PRO mini、茯苓允许列表、不翻车小报告拦截、DD-AD允许列表、那个谁520广告白名单、DNS-Kuner放行列表、HG放行列表。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/dongone33/adblockfilters-modified
 # Source: https://raw.githubusercontent.com/dongone33/adblockfilters-modified/main/rules/adblockrouterosadlistlite.txt
-# Version: 20270101180008
-# Last modified: 2027/01/01 18:00:08
-# Blocked domains: 12149
+# Version: 20270102153754
+# Last modified: 2027/01/02 15:37:54
+# Blocked domains: 12148
 #
 0.0.0.0 localhost
 ::1 localhost
@@ -16,8 +16,6 @@
 :: sccdn.002lzj.com
 0.0.0.0 m.0033.com
 :: m.0033.com
-0.0.0.0 008k.com
-:: 008k.com
 0.0.0.0 010pj.com
 :: 010pj.com
 0.0.0.0 013572.cn
@@ -88,6 +86,8 @@
 :: a1.0s.net.cn
 0.0.0.0 0t6m.cn
 :: 0t6m.cn
+0.0.0.0 25w.0tzp8c.cn
+:: 25w.0tzp8c.cn
 0.0.0.0 m.0uk9e.cn
 :: m.0uk9e.cn
 0.0.0.0 e.0v15b.cn
@@ -354,6 +354,8 @@
 :: 14198.com
 0.0.0.0 14x.cn
 :: 14x.cn
+0.0.0.0 d.14yaa.com
+:: d.14yaa.com
 0.0.0.0 1503.net
 :: 1503.net
 0.0.0.0 159uhvip.cn
@@ -720,6 +722,8 @@
 :: 3.cn
 0.0.0.0 ad.23.107.112.30.cn
 :: ad.23.107.112.30.cn
+0.0.0.0 static.3001.net
+:: static.3001.net
 0.0.0.0 analytics.300624.com
 :: analytics.300624.com
 0.0.0.0 jvod.300hu.com
@@ -810,10 +814,6 @@
 :: cc.push.dc.360.cn
 0.0.0.0 cdn.daikuan.360.cn
 :: cdn.daikuan.360.cn
-0.0.0.0 cdn.weather.hao.360.cn
-:: cdn.weather.hao.360.cn
-0.0.0.0 click.stat.hao.360.cn
-:: click.stat.hao.360.cn
 0.0.0.0 commercial.shouji.360.cn
 :: commercial.shouji.360.cn
 0.0.0.0 conf.wsm.360.cn
@@ -860,6 +860,8 @@
 :: gw.shouji.360.cn
 0.0.0.0 h.safe.360.cn
 :: h.safe.360.cn
+0.0.0.0 hao.360.cn
+:: hao.360.cn
 0.0.0.0 huabao.360.cn
 :: huabao.360.cn
 0.0.0.0 huid.ad.360.cn
@@ -1088,8 +1090,6 @@
 :: app.3987.com
 0.0.0.0 m.3987.com
 :: m.3987.com
-0.0.0.0 3990.tv
-:: 3990.tv
 0.0.0.0 newapi.39center.com
 :: newapi.39center.com
 0.0.0.0 39d83s.com
@@ -1162,8 +1162,6 @@
 :: a-xbsm1.3xbx.com
 0.0.0.0 eo.3y4n.cn
 :: eo.3y4n.cn
-0.0.0.0 i1tq4bgq3xg.3yjt.com
-:: i1tq4bgq3xg.3yjt.com
 0.0.0.0 40017.cn
 :: 40017.cn
 0.0.0.0 4009997658.com
@@ -1534,8 +1532,6 @@
 :: 60999.cn
 0.0.0.0 609999.xyz
 :: 609999.xyz
-0.0.0.0 ppcds.60ssq.com
-:: ppcds.60ssq.com
 0.0.0.0 xzcds.60ssq.com
 :: xzcds.60ssq.com
 0.0.0.0 ee.60w3s.cn
@@ -1670,8 +1666,6 @@
 :: 75ww.com
 0.0.0.0 7631.com
 :: 7631.com
-0.0.0.0 api.76aca206c0e2134956dc03c144fe7ad2.com
-:: api.76aca206c0e2134956dc03c144fe7ad2.com
 0.0.0.0 res1.76aca206c0e2134956dc03c144fe7ad2.com
 :: res1.76aca206c0e2134956dc03c144fe7ad2.com
 0.0.0.0 77-club.com
@@ -1728,10 +1722,10 @@
 :: game.7youxi.com
 0.0.0.0 7zr.cn
 :: 7zr.cn
-0.0.0.0 a.80982.org
-:: a.80982.org
 0.0.0.0 80vn.cn
 :: 80vn.cn
+0.0.0.0 l.811yx.com
+:: l.811yx.com
 0.0.0.0 m1.81312.com
 :: m1.81312.com
 0.0.0.0 8181zx.com
@@ -1792,8 +1786,6 @@
 :: 89757.net
 0.0.0.0 8989u.com
 :: 8989u.com
-0.0.0.0 8gl.com.cn
-:: 8gl.com.cn
 0.0.0.0 ee.8i1xc.cn
 :: ee.8i1xc.cn
 0.0.0.0 m.8i1xc.cn
@@ -2034,8 +2026,8 @@
 :: a2pfs5k90i.com
 0.0.0.0 api.a3733.com
 :: api.a3733.com
-0.0.0.0 a3p4.net
-:: a3p4.net
+0.0.0.0 a5wlr2yplf.com
+:: a5wlr2yplf.com
 0.0.0.0 sdk.a79h.cn
 :: sdk.a79h.cn
 0.0.0.0 aafanke.cc
@@ -2540,6 +2532,8 @@
 :: tracker-prd.aldi.com.cn
 0.0.0.0 apis.alenable.com
 :: apis.alenable.com
+0.0.0.0 alexa-mobile-analytics-configuration-prod.s3.us-east-1.amazonaws.com
+:: alexa-mobile-analytics-configuration-prod.s3.us-east-1.amazonaws.com
 0.0.0.0 smetrics.alfalaval.cn
 :: smetrics.alfalaval.cn
 0.0.0.0 ali-vg-track.algogear.com
@@ -3144,6 +3138,8 @@
 :: user-event-log.aminer.cn
 0.0.0.0 amino-cn.com
 :: amino-cn.com
+0.0.0.0 ams-pageview-public.s3.amazonaws.com
+:: ams-pageview-public.s3.amazonaws.com
 0.0.0.0 anaksosial.com
 :: anaksosial.com
 0.0.0.0 aa.analog.com
@@ -4250,6 +4246,8 @@
 :: beigedi.com
 0.0.0.0 ad.beihai365.com
 :: ad.beihai365.com
+0.0.0.0 mgr.beinarun.com
+:: mgr.beinarun.com
 0.0.0.0 beizi.biz
 :: beizi.biz
 0.0.0.0 bendibao.com
@@ -4620,8 +4618,6 @@
 :: lyftykpahggn.busss.cn
 0.0.0.0 butou.cn
 :: butou.cn
-0.0.0.0 sdn2.buyusdt.me
-:: sdn2.buyusdt.me
 0.0.0.0 bvmlt.top
 :: bvmlt.top
 0.0.0.0 bweqfmuy.shop
@@ -4632,18 +4628,16 @@
 :: init.bwljgy.cn
 0.0.0.0 ad.bwton.com
 :: ad.bwton.com
-0.0.0.0 adimage.bwton.com
-:: adimage.bwton.com
 0.0.0.0 dlogs.bwton.com
 :: dlogs.bwton.com
 0.0.0.0 bxsnews.com
 :: bxsnews.com
 0.0.0.0 analytics1.bybanking.com
 :: analytics1.bybanking.com
-0.0.0.0 metrics.izzi1m3i.bybanking.com
-:: metrics.izzi1m3i.bybanking.com
-0.0.0.0 posthog-izzi1m3i.bybanking.com
-:: posthog-izzi1m3i.bybanking.com
+0.0.0.0 metrics2.bybanking.com
+:: metrics2.bybanking.com
+0.0.0.0 metrics2.izzi1m3i.bybanking.com
+:: metrics2.izzi1m3i.bybanking.com
 0.0.0.0 s3a.bytecdn.cn
 :: s3a.bytecdn.cn
 0.0.0.0 lf-leads-fe-scm.bytecdn.com
@@ -4884,8 +4878,6 @@
 :: tracking.cat898.com
 0.0.0.0 prodapi.catwj.com.cn
 :: prodapi.catwj.com.cn
-0.0.0.0 caziww.shop
-:: caziww.shop
 0.0.0.0 cb07whvmx.com
 :: cb07whvmx.com
 0.0.0.0 cbh.hl.cn
@@ -5108,8 +5100,6 @@
 :: hcdnd101.sme.foreign.cdnhwcaoc115.cn
 0.0.0.0 hcdnd101.sme.foreignv6.cdnhwcaoc115.cn
 :: hcdnd101.sme.foreignv6.cdnhwcaoc115.cn
-0.0.0.0 hcdnw101.sme.foreign.cdnhwcaoc115.cn
-:: hcdnw101.sme.foreign.cdnhwcaoc115.cn
 0.0.0.0 hcdnw101.sme.foreignv6.cdnhwcaoc115.cn
 :: hcdnw101.sme.foreignv6.cdnhwcaoc115.cn
 0.0.0.0 hcdnwsa120.sme.foreign.global.cdnhwcaoc115.cn
@@ -5326,6 +5316,8 @@
 :: adq.chinaso.com
 0.0.0.0 ads.chinaums.com
 :: ads.chinaums.com
+0.0.0.0 a2put.chinaz.com
+:: a2put.chinaz.com
 0.0.0.0 ip.chinaz.com
 :: ip.chinaz.com
 0.0.0.0 stats.chinaz.com
@@ -5624,8 +5616,6 @@
 :: code222.com
 0.0.0.0 codenow.cn
 :: codenow.cn
-0.0.0.0 1.codesdq.com
-:: 1.codesdq.com
 0.0.0.0 codesoftchina.com
 :: codesoftchina.com
 0.0.0.0 reportwest-midas.codmwest.com
@@ -6630,6 +6620,8 @@
 :: 2481d401.gjuzgsa.com.cdn.dnsv1.com
 0.0.0.0 4fd174f9.tx1.amoywine.com.cdn.dnsv1.com
 :: 4fd174f9.tx1.amoywine.com.cdn.dnsv1.com
+0.0.0.0 a48162d8.tyzjstzx.cn.cdn.dnsv1.com
+:: a48162d8.tyzjstzx.cn.cdn.dnsv1.com
 0.0.0.0 b9731fb0.openinstalls.net.cdn.dnsv1.com
 :: b9731fb0.openinstalls.net.cdn.dnsv1.com
 0.0.0.0 beacon.cdn.qq.com.cdn.dnsv1.com
@@ -6866,8 +6858,6 @@
 :: bigdata.downza.com
 0.0.0.0 res.doyea.cn
 :: res.doyea.cn
-0.0.0.0 s.doyo.cn
-:: s.doyo.cn
 0.0.0.0 dpurl.cn
 :: dpurl.cn
 0.0.0.0 daqi.dqapi.cn
@@ -7198,8 +7188,6 @@
 :: egrowads.com
 0.0.0.0 m.ei4f.cn
 :: m.ei4f.cn
-0.0.0.0 eigdeutschland.de
-:: eigdeutschland.de
 0.0.0.0 gz.ejnjyc.cn
 :: gz.ejnjyc.cn
 0.0.0.0 p10528-ad-server.ejoy.com
@@ -7318,12 +7306,6 @@
 :: wlsj.esbpftu.cn
 0.0.0.0 global.esport001.com
 :: global.esport001.com
-0.0.0.0 xjkf1.esszqw.com
-:: xjkf1.esszqw.com
-0.0.0.0 xjkf3.esszqw.com
-:: xjkf3.esszqw.com
-0.0.0.0 xjkf7.esszqw.com
-:: xjkf7.esszqw.com
 0.0.0.0 eteun.cn
 :: eteun.cn
 0.0.0.0 ad.etnetchina.cn
@@ -7358,8 +7340,6 @@
 :: evoqueebikeshop.shop
 0.0.0.0 mt0348134492.evpfiiq.cn
 :: mt0348134492.evpfiiq.cn
-0.0.0.0 ewclqe.shop
-:: ewclqe.shop
 0.0.0.0 a.exam58.com
 :: a.exam58.com
 0.0.0.0 drovs.excelliance.cn
@@ -7502,6 +7482,8 @@
 :: fastcache.com.cn
 0.0.0.0 17f769980.cc.fastliii.com
 :: 17f769980.cc.fastliii.com
+0.0.0.0 cdn-260-cdn-260-b34-ws.fastliii.com
+:: cdn-260-cdn-260-b34-ws.fastliii.com
 0.0.0.0 cdn-264-cdn-264-a18-ws.fastliii.com
 :: cdn-264-cdn-264-a18-ws.fastliii.com
 0.0.0.0 cdn-264-cdn-264-a23-ws.fastliii.com
@@ -7516,6 +7498,8 @@
 :: cdn-577-cdn-577-a04-ss.fastliii.com
 0.0.0.0 cdn-577-cdn-577-a05-as.fastliii.com
 :: cdn-577-cdn-577-a05-as.fastliii.com
+0.0.0.0 www.tbq4fy.vip.fastliii.com
+:: www.tbq4fy.vip.fastliii.com
 0.0.0.0 matomo.fatda.cn
 :: matomo.fatda.cn
 0.0.0.0 fawiad-dv.faw.cn
@@ -7944,8 +7928,6 @@
 :: fy14.cn
 0.0.0.0 nr.fymc.space
 :: nr.fymc.space
-0.0.0.0 fzeyvg.shop
-:: fzeyvg.shop
 0.0.0.0 fzqfoil.cn
 :: fzqfoil.cn
 0.0.0.0 nb.fzyyjy.cn
@@ -8604,6 +8586,8 @@
 :: googletraveladservices.com
 0.0.0.0 googlevads-cn.com
 :: googlevads-cn.com
+0.0.0.0 pagead2.googlevideo.com
+:: pagead2.googlevideo.com
 0.0.0.0 gostats.cn
 :: gostats.cn
 0.0.0.0 apm.gotokeep.com
@@ -8636,8 +8620,6 @@
 :: backend.gravity-engine.com
 0.0.0.0 gbmshvac.gree.com
 :: gbmshvac.gree.com
-0.0.0.0 gresknka.shop
-:: gresknka.shop
 0.0.0.0 gridsum.com
 :: gridsum.com
 0.0.0.0 gridsumdissector.com
@@ -9574,8 +9556,6 @@
 :: hkhfg.cn
 0.0.0.0 hkt.kim
 :: hkt.kim
-0.0.0.0 live-api.hktvmall.com
-:: live-api.hktvmall.com
 0.0.0.0 hktyp.cn
 :: hktyp.cn
 0.0.0.0 hld9.cn
@@ -9750,8 +9730,6 @@
 :: htftds.com
 0.0.0.0 htggcy.com
 :: htggcy.com
-0.0.0.0 htkhyq.shop
-:: htkhyq.shop
 0.0.0.0 htpm.com.cn
 :: htpm.com.cn
 0.0.0.0 jklhgfg.htst273h.com
@@ -9974,6 +9952,8 @@
 :: themis.hupu.com
 0.0.0.0 hupuzhibo.cn
 :: hupuzhibo.cn
+0.0.0.0 g.hutao1.cn
+:: g.hutao1.cn
 0.0.0.0 hutaojie.com
 :: hutaojie.com
 0.0.0.0 ad-sdk.huxiu.com
@@ -10292,10 +10272,14 @@
 :: e.ik20nd.cn
 0.0.0.0 m.ik20nd.cn
 :: m.ik20nd.cn
+0.0.0.0 a3.ikafan.com
+:: a3.ikafan.com
 0.0.0.0 www.ikesepsckslp.cn
 :: www.ikesepsckslp.cn
 0.0.0.0 posthog.ikuai8.com
 :: posthog.ikuai8.com
+0.0.0.0 static.ilclock.com
+:: static.ilclock.com
 0.0.0.0 smetrics.illumina.com.cn
 :: smetrics.illumina.com.cn
 0.0.0.0 metrics.ilovematlab.cn
@@ -10790,6 +10774,8 @@
 :: eventlog.jackpot.de
 0.0.0.0 s.jandan.com
 :: s.jandan.com
+0.0.0.0 a3.jandan.net
+:: a3.jandan.net
 0.0.0.0 b3.jandan.net
 :: b3.jandan.net
 0.0.0.0 japheth.com.cn
@@ -11266,8 +11252,6 @@
 :: jushiwangedu.net.cn
 0.0.0.0 1.jushtong.com
 :: 1.jushtong.com
-0.0.0.0 juunutel.shop
-:: juunutel.shop
 0.0.0.0 juzi.cn
 :: juzi.cn
 0.0.0.0 juzifenqi.com
@@ -11350,8 +11334,6 @@
 :: log.kaayun.com
 0.0.0.0 wp.kaboss.cn
 :: wp.kaboss.cn
-0.0.0.0 kabviy.shop
-:: kabviy.shop
 0.0.0.0 ds1.kaijia.com
 :: ds1.kaijia.com
 0.0.0.0 sdk.kaijia.com
@@ -11486,6 +11468,8 @@
 :: p3fx.kgimg.com
 0.0.0.0 s4fx.kgimg.com
 :: s4fx.kgimg.com
+0.0.0.0 mnzkaiuauigyerht.khebnt.cn
+:: mnzkaiuauigyerht.khebnt.cn
 0.0.0.0 khgj.cn
 :: khgj.cn
 0.0.0.0 telemetry-logs.kimi.ai
@@ -12360,6 +12344,8 @@
 :: adsbid.leadmoad.com
 0.0.0.0 cdn.leadmoad.com
 :: cdn.leadmoad.com
+0.0.0.0 lean.com
+:: lean.com
 0.0.0.0 adeng.lebo.cn
 :: adeng.lebo.cn
 0.0.0.0 devicemgr.lebo.cn
@@ -12674,8 +12660,6 @@
 :: sentry.lkcoffee.com
 0.0.0.0 lkme.cc
 :: lkme.cc
-0.0.0.0 llaxl.com
-:: llaxl.com
 0.0.0.0 lltckjyxgs.com
 :: lltckjyxgs.com
 0.0.0.0 apiyq996.lltgm.com
@@ -12812,8 +12796,6 @@
 :: lvxingxian.cn
 0.0.0.0 lw6.cn
 :: lw6.cn
-0.0.0.0 lwdrdu.shop
-:: lwdrdu.shop
 0.0.0.0 lwfw88.cn
 :: lwfw88.cn
 0.0.0.0 lwlqsgr.cn
@@ -14264,6 +14246,8 @@
 :: nequal.com
 0.0.0.0 a.nstool.ntes53.netease.com
 :: a.nstool.ntes53.netease.com
+0.0.0.0 a29.gdl.netease.com
+:: a29.gdl.netease.com
 0.0.0.0 ad-tj-gorgon.ntes53.netease.com
 :: ad-tj-gorgon.ntes53.netease.com
 0.0.0.0 ad.bn.netease.com
@@ -14902,6 +14886,8 @@
 :: video4-1.pddugc.com
 0.0.0.0 video4-2.pddugc.com
 :: video4-2.pddugc.com
+0.0.0.0 download.pdf00.cn
+:: download.pdf00.cn
 0.0.0.0 download.pdf00.com
 :: download.pdf00.com
 0.0.0.0 xieyi.pdf00.com
@@ -15332,6 +15318,8 @@
 :: qdzilh.cn
 0.0.0.0 sad.qeo.cn
 :: sad.qeo.cn
+0.0.0.0 qevcxo.cn
+:: qevcxo.cn
 0.0.0.0 qf51ho9qtz.com
 :: qf51ho9qtz.com
 0.0.0.0 qfedu.com
@@ -15510,8 +15498,6 @@
 :: mallapi2.qinlinkeji.com
 0.0.0.0 kf1.qinzhe.com
 :: kf1.qinzhe.com
-0.0.0.0 qipskd.cn
-:: qipskd.cn
 0.0.0.0 kbae.qiqqh.cn
 :: kbae.qiqqh.cn
 0.0.0.0 qishui-douyln.com.cn
@@ -16364,8 +16350,6 @@
 :: ug.qbimg.qq.com
 0.0.0.0 ugc-upload.3g.qq.com
 :: ugc-upload.3g.qq.com
-0.0.0.0 ugccsy.qq.com
-:: ugccsy.qq.com
 0.0.0.0 ugcup.music.qq.com
 :: ugcup.music.qq.com
 0.0.0.0 union.qq.com
@@ -17044,6 +17028,8 @@
 :: 404.safedog.cn
 0.0.0.0 saitef.cn
 :: saitef.cn
+0.0.0.0 api.salesmartly.com
+:: api.salesmartly.com
 0.0.0.0 salussaunasonline.shop
 :: salussaunasonline.shop
 0.0.0.0 cn-api.mcsvc.samsung.com.cn
@@ -18076,8 +18062,6 @@
 :: sqcat.cn
 0.0.0.0 sr0.cn
 :: sr0.cn
-0.0.0.0 sracyn.shop
-:: sracyn.shop
 0.0.0.0 srbzw.cn
 :: srbzw.cn
 0.0.0.0 srgnmsrg.com
@@ -18226,10 +18210,6 @@
 :: api.sve.cc
 0.0.0.0 api.taboola.sve.cc
 :: api.taboola.sve.cc
-0.0.0.0 181766evnh.svexagl.com
-:: 181766evnh.svexagl.com
-0.0.0.0 181767evnh.svexagl.com
-:: 181767evnh.svexagl.com
 0.0.0.0 ddos-3f992a7e3c604d3d8eef1b4da9aa8c28.svipgulr.com
 :: ddos-3f992a7e3c604d3d8eef1b4da9aa8c28.svipgulr.com
 0.0.0.0 m-mall.svw-volkswagen.com
@@ -19102,6 +19082,8 @@
 :: adsapi.togothermany.cn
 0.0.0.0 adscfg.togothermany.cn
 :: adscfg.togothermany.cn
+0.0.0.0 metadata88.toguallagy.net
+:: metadata88.toguallagy.net
 0.0.0.0 a.tn.token-ad.com
 :: a.tn.token-ad.com
 0.0.0.0 track.tom.com
@@ -19272,6 +19254,14 @@
 :: ubt-sin.tripcdn.com
 0.0.0.0 ta.trs.cn
 :: ta.trs.cn
+0.0.0.0 truly0-illum26.cfd
+:: truly0-illum26.cfd
+0.0.0.0 truly1-sunt23.cfd
+:: truly1-sunt23.cfd
+0.0.0.0 truly6-consequatur1.cfd
+:: truly6-consequatur1.cfd
+0.0.0.0 truly9-consectetur89.cfd
+:: truly9-consectetur89.cfd
 0.0.0.0 trumerholz-store.shop
 :: trumerholz-store.shop
 0.0.0.0 trustutn.org
@@ -19882,6 +19872,8 @@
 :: veredloanweb.com
 0.0.0.0 g.analytics.versa-ai.com
 :: g.analytics.versa-ai.com
+0.0.0.0 veryboys.com
+:: veryboys.com
 0.0.0.0 web.m182.vhostgo.com
 :: web.m182.vhostgo.com
 0.0.0.0 web.w300.vhostgo.com
@@ -21064,6 +21056,8 @@
 :: wjgglm.com
 0.0.0.0 wjxcdn.com
 :: wjxcdn.com
+0.0.0.0 h1.wk2.com
+:: h1.wk2.com
 0.0.0.0 kandian.wkandian.com
 :: kandian.wkandian.com
 0.0.0.0 wkanx.com
@@ -21096,6 +21090,8 @@
 :: wm4.cn
 0.0.0.0 asfsgfbjn556.wmhdk.com
 :: asfsgfbjn556.wmhdk.com
+0.0.0.0 wmrmm.com
+:: wmrmm.com
 0.0.0.0 rm.wmvideo.cn
 :: rm.wmvideo.cn
 0.0.0.0 wndj.net
@@ -22238,6 +22234,8 @@
 :: baodao1011210500.0neqlzgt.xmqvtl.cn
 0.0.0.0 data.xmseeyouyima.com
 :: data.xmseeyouyima.com
+0.0.0.0 img.xmshengchao.com
+:: img.xmshengchao.com
 0.0.0.0 hd.xmy5g.cn
 :: hd.xmy5g.cn
 0.0.0.0 ad.xmydch.cn
@@ -22330,6 +22328,8 @@
 :: xtjpdfr.cn
 0.0.0.0 xtwjx.cn
 :: xtwjx.cn
+0.0.0.0 3.sb.xtzszy.cn
+:: 3.sb.xtzszy.cn
 0.0.0.0 xuan5.com
 :: xuan5.com
 0.0.0.0 ad.xuanheng03.cn
@@ -24128,8 +24128,6 @@
 :: wappv.zol.com.cn
 0.0.0.0 ydjs.zol.com.cn
 :: ydjs.zol.com.cn
-0.0.0.0 static.zongheng.com
-:: static.zongheng.com
 0.0.0.0 zonglanlan.cn
 :: zonglanlan.cn
 0.0.0.0 zongzuhulian.com
